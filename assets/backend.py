@@ -647,18 +647,24 @@ def get_stock_analysis(symbol: str):
 
 @app.get("/api/health")
 def health_check():
-    """Check backend health and a live ping of Ollama."""
+    """Check backend health and the configured AI provider."""
     import os
     import urllib.request
-    base = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
-    try:
-        with urllib.request.urlopen(f"{base}/api/tags", timeout=3) as resp:
-            ollama = "ok" if resp.status == 200 else "unavailable"
-    except Exception:
-        ollama = "unavailable"
+    provider = os.getenv("LLM_PROVIDER", "gemini" if os.getenv("GEMINI_API_KEY") else "ollama").lower()
+    if provider == "gemini":
+        ai_status = "configured" if os.getenv("GEMINI_API_KEY") else "missing_api_key"
+    else:
+        base = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
+        try:
+            with urllib.request.urlopen(f"{base}/api/tags", timeout=3) as resp:
+                ai_status = "ok" if resp.status == 200 else "unavailable"
+        except Exception:
+            ai_status = "unavailable"
     return {
         "backend": "ok",
-        "ollama": ollama,
+        "ai_provider": provider,
+        "ai": ai_status,
+        "ollama": ai_status if provider == "ollama" else "not_used",
         "asOf": datetime.datetime.now().isoformat()
     }
 
@@ -1839,8 +1845,8 @@ async def enrich_conviction(limit: int = 50, symbols: str = None):
         # Use asyncio directly instead of run_enrichment to avoid nested event loops
         try:
             import asyncio
-            from ollama_conviction_engine import enrich_stocks_batch, OLLAMA_MODELS
-            results = await enrich_stocks_batch(stocks, batch_size=len(OLLAMA_MODELS))
+            from ollama_conviction_engine import enrich_stocks_batch, ANALYSIS_MODELS
+            results = await enrich_stocks_batch(stocks, batch_size=len(ANALYSIS_MODELS))
         except Exception as e:
             logging.error(f"Conviction enrichment failed: {e}")
             return {"ok": False, "error": str(e)}

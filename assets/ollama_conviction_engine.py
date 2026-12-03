@@ -30,6 +30,13 @@ OLLAMA_API_KEY = os.getenv("OLLAMA_API_KEY", "")
 # 0 means no option is sent (Ollama default). The weekly job sets this.
 OLLAMA_NUM_CTX = int(os.getenv("OLLAMA_NUM_CTX", "0"))
 
+# Gemini Flash-Lite avoids running a model on the small EC2 host. Ollama remains
+# available as a fallback whenever no Gemini key is configured.
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "gemini" if GEMINI_API_KEY else "ollama").lower()
+ANALYSIS_MODELS = [GEMINI_MODEL] if LLM_PROVIDER == "gemini" else OLLAMA_MODELS
+
 # Quality thresholds (must match conviction_tracker.py)
 MIN_MARKET_CAP_CR = 500
 MIN_VOLUME = 500000
@@ -177,19 +184,37 @@ ANALYZE:
 RESPOND IN JSON:
 {{"conviction": <0-100>, "trend": "<trend>", "verdict": "<verdict>", "reasoning": "<one sentence>"}}"""
 
-        # Call Ollama
-        headers = {"Authorization": f"Bearer {OLLAMA_API_KEY}"} if OLLAMA_API_KEY else None
+        # Use Gemini when it is configured; otherwise retain the existing Ollama flow.
+        if LLM_PROVIDER == "gemini":
+            if not GEMINI_API_KEY:
+                return {
+                    "symbol": symbol,
+                    "quality_score": min(100, quality_score),
+                    "reasoning": None,
+                    "model": GEMINI_MODEL,
+                    "status": "error_missing_gemini_api_key",
+                }
+            request_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            headers = {"x-goog-api-key": GEMINI_API_KEY}
+            request_body = {
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
+            }
+        else:
+            request_url = f"{OLLAMA_BASE_URL}/api/generate"
+            headers = {"Authorization": f"Bearer {OLLAMA_API_KEY}"} if OLLAMA_API_KEY else None
+            request_body = {
+                "model": model,
+                "prompt": prompt,
+                "stream": False,
+                "format": "json",
+                "temperature": 0.3,
+                **({"options": {"num_ctx": OLLAMA_NUM_CTX}} if OLLAMA_NUM_CTX > 0 else {}),
+            }
         async with aiohttp.ClientSession(headers=headers) as session:
             async with session.post(
-                f"{OLLAMA_BASE_URL}/api/generate",
-                json={
-                    "model": model,
-                    "prompt": prompt,
-                    "stream": False,
-                    "format": "json",  # Ollama returns valid JSON only (fewer parse failures)
-                    "temperature": 0.3,  # Low temperature = factual, not creative
-                    **({"options": {"num_ctx": OLLAMA_NUM_CTX}} if OLLAMA_NUM_CTX > 0 else {}),
-                },
+                request_url,
+                json=request_body,
                 timeout=aiohttp.ClientTimeout(total=OLLAMA_TIMEOUT_SEC)
             ) as resp:
                 if resp.status != 200:
@@ -202,7 +227,15 @@ RESPOND IN JSON:
                     }
 
                 result = await resp.json()
-                response_text = result.get("response", "")
+                if LLM_PROVIDER == "gemini":
+                    response_text = (
+                        result.get("candidates", [{}])[0]
+                        .get("content", {})
+                        .get("parts", [{}])[0]
+                        .get("text", "")
+                    )
+                else:
+                    response_text = result.get("response", "")
 
                 # Parse JSON response with fallback strategies
                 parsed = None
@@ -381,7 +414,7 @@ async def enrich_stocks_batch(
                 low_52w=stock.get("low52w", 0),
                 volume=stock.get("volume", 0),
                 market_cap=stock.get("market_cap_cr", 0),
-                model=OLLAMA_MODELS[model_idx % len(OLLAMA_MODELS)],
+                model=ANALYSIS_MODELS[model_idx % len(ANALYSIS_MODELS)],
                 fundamentals=stock.get("fundamentals"),
                 technicals=stock.get("technicals")
             )
@@ -389,7 +422,7 @@ async def enrich_stocks_batch(
 
     # Create all tasks upfront (true parallelism, not sequential batches)
     start_time = asyncio.get_event_loop().time()
-    n = len(OLLAMA_MODELS)
+    n = len(ANALYSIS_MODELS)
 
     async def score_stock(stock):
         # Both models for this stock, combined, then reported right away (progress per stock)
@@ -425,4 +458,4 @@ async def enrich_stocks_batch(
 
 def run_enrichment(stocks: List[Dict]) -> List[Dict]:
     """Non-async wrapper for enrichment."""
-    return asyncio.run(enrich_stocks_batch(stocks, batch_size=len(OLLAMA_MODELS)))
+    return asyncio.run(enrich_stocks_batch(stocks, batch_size=len(ANALYSIS_MODELS)))
