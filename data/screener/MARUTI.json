@@ -1,0 +1,1230 @@
+{
+ "symbol": "MARUTI",
+ "url": "https://www.screener.in/company/MARUTI/",
+ "fetched_at": "2026-10-12T19:16:16.630Z",
+ "status": "ok",
+ "data": {
+  "analysis": {
+   "pros": [
+    "Company is almost debt free.",
+    "Company is expected to give good quarter",
+    "Company has delivered good profit growth of 46.8% CAGR over last 5 years",
+    "Company has been maintaining a healthy dividend payout of 30.0%"
+   ],
+   "cons": []
+  },
+  "quarters": {
+   "headers": [
+    "Jun 2023",
+    "Sep 2023",
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Sales": {
+     "Jun 2023": 32327,
+     "Sep 2023": 37062,
+     "Dec 2023": 33309,
+     "Mar 2024": 38235,
+     "Jun 2024": 35531,
+     "Sep 2024": 37203,
+     "Dec 2024": 38752,
+     "Mar 2025": 40910,
+     "Jun 2025": 38593,
+     "Sep 2025": 42332,
+     "Dec 2025": 49892,
+     "Mar 2026": 52449,
+     "Jun 2026": 52456
+    },
+    "Expenses": {
+     "Jun 2023": 29344,
+     "Sep 2023": 32278,
+     "Dec 2023": 29401,
+     "Mar 2024": 33550,
+     "Jun 2024": 31029,
+     "Sep 2024": 32786,
+     "Dec 2024": 33688,
+     "Mar 2025": 36067,
+     "Jun 2025": 33972,
+     "Sep 2025": 37248,
+     "Dec 2025": 44320,
+     "Mar 2026": 46292,
+     "Jun 2026": 48145
+    },
+    "Operating Profit": {
+     "Jun 2023": 2983,
+     "Sep 2023": 4784,
+     "Dec 2023": 3908,
+     "Mar 2024": 4685,
+     "Jun 2024": 4502,
+     "Sep 2024": 4417,
+     "Dec 2024": 5065,
+     "Mar 2025": 4843,
+     "Jun 2025": 4621,
+     "Sep 2025": 5085,
+     "Dec 2025": 5572,
+     "Mar 2026": 6157,
+     "Jun 2026": 4311
+    },
+    "OPM %": {
+     "Jun 2023": "9%",
+     "Sep 2023": "13%",
+     "Dec 2023": "12%",
+     "Mar 2024": "12%",
+     "Jun 2024": "13%",
+     "Sep 2024": "12%",
+     "Dec 2024": "13%",
+     "Mar 2025": "12%",
+     "Jun 2025": "12%",
+     "Sep 2025": "12%",
+     "Dec 2025": "11%",
+     "Mar 2026": "12%",
+     "Jun 2026": "8%"
+    },
+    "Other Income": {
+     "Jun 2023": 1001,
+     "Sep 2023": 844,
+     "Dec 2023": 933,
+     "Mar 2024": 1118,
+     "Jun 2024": 975,
+     "Sep 2024": 1475,
+     "Dec 2024": 1067,
+     "Mar 2025": 1528,
+     "Jun 2025": 1888,
+     "Sep 2025": 966,
+     "Dec 2025": 1054,
+     "Mar 2026": 500,
+     "Jun 2026": 1874
+    },
+    "Interest": {
+     "Jun 2023": 46,
+     "Sep 2023": 35,
+     "Dec 2023": 35,
+     "Mar 2024": 76,
+     "Jun 2024": 57,
+     "Sep 2024": 40,
+     "Dec 2024": 46,
+     "Mar 2025": 48,
+     "Jun 2025": 47,
+     "Sep 2025": 57,
+     "Dec 2025": 62,
+     "Mar 2026": 73,
+     "Jun 2026": 64
+    },
+    "Depreciation": {
+     "Jun 2023": 748,
+     "Sep 2023": 794,
+     "Dec 2023": 752,
+     "Mar 2024": 729,
+     "Jun 2024": 731,
+     "Sep 2024": 751,
+     "Dec 2024": 1429,
+     "Mar 2025": 1461,
+     "Jun 2025": 1556,
+     "Sep 2025": 1703,
+     "Dec 2025": 1734,
+     "Mar 2026": 1748,
+     "Jun 2026": 1780
+    },
+    "Profit before tax": {
+     "Jun 2023": 3190,
+     "Sep 2023": 4799,
+     "Dec 2023": 4054,
+     "Mar 2024": 4998,
+     "Jun 2024": 4689,
+     "Sep 2024": 5100,
+     "Dec 2024": 4657,
+     "Mar 2025": 4862,
+     "Jun 2025": 4906,
+     "Sep 2025": 4291,
+     "Dec 2025": 4830,
+     "Mar 2026": 4836,
+     "Jun 2026": 4341
+    },
+    "Tax %": {
+     "Jun 2023": "22%",
+     "Sep 2023": "23%",
+     "Dec 2023": "23%",
+     "Mar 2024": "22%",
+     "Jun 2024": "22%",
+     "Sep 2024": "40%",
+     "Dec 2024": "21%",
+     "Mar 2025": "21%",
+     "Jun 2025": "23%",
+     "Sep 2025": "23%",
+     "Dec 2025": "21%",
+     "Mar 2026": "26%",
+     "Jun 2026": "23%"
+    },
+    "Net Profit": {
+     "Jun 2023": 2485,
+     "Sep 2023": 3716,
+     "Dec 2023": 3130,
+     "Mar 2024": 3878,
+     "Jun 2024": 3650,
+     "Sep 2024": 3069,
+     "Dec 2024": 3659,
+     "Mar 2025": 3857,
+     "Jun 2025": 3758,
+     "Sep 2025": 3303,
+     "Dec 2025": 3794,
+     "Mar 2026": 3590,
+     "Jun 2026": 3352
+    },
+    "EPS in Rs": {
+     "Jun 2023": 82.27,
+     "Sep 2023": 123.03,
+     "Dec 2023": 99.55,
+     "Mar 2024": 123.34,
+     "Jun 2024": 116.09,
+     "Sep 2024": 97.62,
+     "Dec 2024": 116.39,
+     "Mar 2025": 122.69,
+     "Jun 2025": 119.53,
+     "Sep 2025": 105.05,
+     "Dec 2025": 120.67,
+     "Mar 2026": 114.2,
+     "Jun 2026": 106.62
+    }
+   }
+  },
+  "profitLoss": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "TTM"
+   ],
+   "data": {
+    "Sales": {
+     "Mar 2015": 49971,
+     "Mar 2016": 57538,
+     "Mar 2017": 68035,
+     "Mar 2018": 79763,
+     "Mar 2019": 86020,
+     "Mar 2020": 75611,
+     "Mar 2021": 70332,
+     "Mar 2022": 88296,
+     "Mar 2023": 117523,
+     "Mar 2024": 140933,
+     "Mar 2025": 152868,
+     "Mar 2026": 183266,
+     "TTM": 197129
+    },
+    "Expenses": {
+     "Mar 2015": 43209,
+     "Mar 2016": 48518,
+     "Mar 2017": 57620,
+     "Mar 2018": 67647,
+     "Mar 2019": 74968,
+     "Mar 2020": 68266,
+     "Mar 2021": 64928,
+     "Mar 2022": 82549,
+     "Mar 2023": 106504,
+     "Mar 2024": 124483,
+     "Mar 2025": 132651,
+     "Mar 2026": 161742,
+     "TTM": 176004
+    },
+    "Operating Profit": {
+     "Mar 2015": 6761,
+     "Mar 2016": 9020,
+     "Mar 2017": 10415,
+     "Mar 2018": 12116,
+     "Mar 2019": 11052,
+     "Mar 2020": 7345,
+     "Mar 2021": 5404,
+     "Mar 2022": 5747,
+     "Mar 2023": 11019,
+     "Mar 2024": 16449,
+     "Mar 2025": 20217,
+     "Mar 2026": 21524,
+     "TTM": 21124
+    },
+    "OPM %": {
+     "Mar 2015": "14%",
+     "Mar 2016": "16%",
+     "Mar 2017": "15%",
+     "Mar 2018": "15%",
+     "Mar 2019": "13%",
+     "Mar 2020": "10%",
+     "Mar 2021": "8%",
+     "Mar 2022": "7%",
+     "Mar 2023": "9%",
+     "Mar 2024": "12%",
+     "Mar 2025": "13%",
+     "Mar 2026": "12%",
+     "TTM": "11%"
+    },
+    "Other Income": {
+     "Mar 2015": 783,
+     "Mar 2016": 1326,
+     "Mar 2017": 2237,
+     "Mar 2018": 1991,
+     "Mar 2019": 2508,
+     "Mar 2020": 3378,
+     "Mar 2021": 2887,
+     "Mar 2022": 1748,
+     "Mar 2023": 2150,
+     "Mar 2024": 3807,
+     "Mar 2025": 4997,
+     "Mar 2026": 4318,
+     "TTM": 4394
+    },
+    "Interest": {
+     "Mar 2015": 206,
+     "Mar 2016": 82,
+     "Mar 2017": 89,
+     "Mar 2018": 346,
+     "Mar 2019": 76,
+     "Mar 2020": 133,
+     "Mar 2021": 101,
+     "Mar 2022": 126,
+     "Mar 2023": 187,
+     "Mar 2024": 193,
+     "Mar 2025": 194,
+     "Mar 2026": 239,
+     "TTM": 255
+    },
+    "Depreciation": {
+     "Mar 2015": 2470,
+     "Mar 2016": 2820,
+     "Mar 2017": 2602,
+     "Mar 2018": 2758,
+     "Mar 2019": 3019,
+     "Mar 2020": 3526,
+     "Mar 2021": 3032,
+     "Mar 2022": 2786,
+     "Mar 2023": 2823,
+     "Mar 2024": 3022,
+     "Mar 2025": 5607,
+     "Mar 2026": 6740,
+     "TTM": 6965
+    },
+    "Profit before tax": {
+     "Mar 2015": 4868,
+     "Mar 2016": 7444,
+     "Mar 2017": 9960,
+     "Mar 2018": 11003,
+     "Mar 2019": 10466,
+     "Mar 2020": 7065,
+     "Mar 2021": 5159,
+     "Mar 2022": 4582,
+     "Mar 2023": 10159,
+     "Mar 2024": 17040,
+     "Mar 2025": 19413,
+     "Mar 2026": 18863,
+     "TTM": 18298
+    },
+    "Tax %": {
+     "Mar 2015": "24%",
+     "Mar 2016": "28%",
+     "Mar 2017": "26%",
+     "Mar 2018": "30%",
+     "Mar 2019": "28%",
+     "Mar 2020": "20%",
+     "Mar 2021": "18%",
+     "Mar 2022": "18%",
+     "Mar 2023": "21%",
+     "Mar 2024": "22%",
+     "Mar 2025": "26%",
+     "Mar 2026": "23%"
+    },
+    "Net Profit": {
+     "Mar 2015": 3711,
+     "Mar 2016": 5364,
+     "Mar 2017": 7350,
+     "Mar 2018": 7722,
+     "Mar 2019": 7501,
+     "Mar 2020": 5651,
+     "Mar 2021": 4230,
+     "Mar 2022": 3766,
+     "Mar 2023": 8049,
+     "Mar 2024": 13209,
+     "Mar 2025": 14298,
+     "Mar 2026": 14445,
+     "TTM": 14039
+    },
+    "EPS in Rs": {
+     "Mar 2015": 122.85,
+     "Mar 2016": 177.58,
+     "Mar 2017": 243.32,
+     "Mar 2018": 255.62,
+     "Mar 2019": 248.3,
+     "Mar 2020": 187.06,
+     "Mar 2021": 140.02,
+     "Mar 2022": 124.68,
+     "Mar 2023": 266.46,
+     "Mar 2024": 420.14,
+     "Mar 2025": 454.75,
+     "Mar 2026": 459.46,
+     "TTM": 446.54
+    },
+    "Dividend Payout %": {
+     "Mar 2015": "20%",
+     "Mar 2016": "20%",
+     "Mar 2017": "31%",
+     "Mar 2018": "31%",
+     "Mar 2019": "32%",
+     "Mar 2020": "32%",
+     "Mar 2021": "32%",
+     "Mar 2022": "48%",
+     "Mar 2023": "34%",
+     "Mar 2024": "30%",
+     "Mar 2025": "30%",
+     "Mar 2026": "30%"
+    }
+   }
+  },
+  "balanceSheet": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Equity Capital": {
+     "Mar 2015": 151,
+     "Mar 2016": 151,
+     "Mar 2017": 151,
+     "Mar 2018": 151,
+     "Mar 2019": 151,
+     "Mar 2020": 151,
+     "Mar 2021": 151,
+     "Mar 2022": 151,
+     "Mar 2023": 151,
+     "Mar 2024": 157,
+     "Mar 2025": 157,
+     "Mar 2026": 157
+    },
+    "Reserves": {
+     "Mar 2015": 23553,
+     "Mar 2016": 29733,
+     "Mar 2017": 36280,
+     "Mar 2018": 41606,
+     "Mar 2019": 45990,
+     "Mar 2020": 48286,
+     "Mar 2021": 51216,
+     "Mar 2022": 53935,
+     "Mar 2023": 60231,
+     "Mar 2024": 83825,
+     "Mar 2025": 94270,
+     "Mar 2026": 104953
+    },
+    "Borrowings": {
+     "Mar 2015": 516,
+     "Mar 2016": 231,
+     "Mar 2017": 484,
+     "Mar 2018": 111,
+     "Mar 2019": 150,
+     "Mar 2020": 171,
+     "Mar 2021": 531,
+     "Mar 2022": 419,
+     "Mar 2023": 1247,
+     "Mar 2024": 119,
+     "Mar 2025": 87,
+     "Mar 2026": 102
+    },
+    "Other Liabilities": {
+     "Mar 2015": 9330,
+     "Mar 2016": 11825,
+     "Mar 2017": 14336,
+     "Mar 2018": 17502,
+     "Mar 2019": 16641,
+     "Mar 2020": 13944,
+     "Mar 2021": 18170,
+     "Mar 2022": 18889,
+     "Mar 2023": 21549,
+     "Mar 2024": 26184,
+     "Mar 2025": 34618,
+     "Mar 2026": 41530
+    },
+    "Total Liabilities": {
+     "Mar 2015": 33549,
+     "Mar 2016": 41940,
+     "Mar 2017": 51251,
+     "Mar 2018": 59370,
+     "Mar 2019": 62932,
+     "Mar 2020": 62552,
+     "Mar 2021": 70067,
+     "Mar 2022": 73394,
+     "Mar 2023": 83179,
+     "Mar 2024": 110285,
+     "Mar 2025": 129133,
+     "Mar 2026": 146742
+    },
+    "Fixed Assets": {
+     "Mar 2015": 12259,
+     "Mar 2016": 12510,
+     "Mar 2017": 13293,
+     "Mar 2018": 13359,
+     "Mar 2019": 15408,
+     "Mar 2020": 15781,
+     "Mar 2021": 14957,
+     "Mar 2022": 13717,
+     "Mar 2023": 17805,
+     "Mar 2024": 18495,
+     "Mar 2025": 32971,
+     "Mar 2026": 34512
+    },
+    "CWIP": {
+     "Mar 2015": 1883,
+     "Mar 2016": 1007,
+     "Mar 2017": 1252,
+     "Mar 2018": 2126,
+     "Mar 2019": 1600,
+     "Mar 2020": 1337,
+     "Mar 2021": 1490,
+     "Mar 2022": 2929,
+     "Mar 2023": 2897,
+     "Mar 2024": 6534,
+     "Mar 2025": 7929,
+     "Mar 2026": 9838
+    },
+    "Investments": {
+     "Mar 2015": 12814,
+     "Mar 2016": 19932,
+     "Mar 2017": 28481,
+     "Mar 2018": 35290,
+     "Mar 2019": 36515,
+     "Mar 2020": 36468,
+     "Mar 2021": 41787,
+     "Mar 2022": 40763,
+     "Mar 2023": 47756,
+     "Mar 2024": 68514,
+     "Mar 2025": 64442,
+     "Mar 2026": 74766
+    },
+    "Other Assets": {
+     "Mar 2015": 6593,
+     "Mar 2016": 8491,
+     "Mar 2017": 8225,
+     "Mar 2018": 8595,
+     "Mar 2019": 9409,
+     "Mar 2020": 8966,
+     "Mar 2021": 11834,
+     "Mar 2022": 15984,
+     "Mar 2023": 14720,
+     "Mar 2024": 16742,
+     "Mar 2025": 23790,
+     "Mar 2026": 27627
+    },
+    "Total Assets": {
+     "Mar 2015": 33549,
+     "Mar 2016": 41940,
+     "Mar 2017": 51251,
+     "Mar 2018": 59370,
+     "Mar 2019": 62932,
+     "Mar 2020": 62552,
+     "Mar 2021": 70067,
+     "Mar 2022": 73394,
+     "Mar 2023": 83179,
+     "Mar 2024": 110285,
+     "Mar 2025": 129133,
+     "Mar 2026": 146742
+    }
+   }
+  },
+  "cashFlow": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Cash from Operating Activity": {
+     "Mar 2015": 6321,
+     "Mar 2016": 8484,
+     "Mar 2017": 10279,
+     "Mar 2018": 11785,
+     "Mar 2019": 6593,
+     "Mar 2020": 3405,
+     "Mar 2021": 8839,
+     "Mar 2022": 1791,
+     "Mar 2023": 9228,
+     "Mar 2024": 15167,
+     "Mar 2025": 16131,
+     "Mar 2026": 19063
+    },
+    "Cash from Investing Activity": {
+     "Mar 2015": -4410,
+     "Mar 2016": -7227,
+     "Mar 2017": -9178,
+     "Mar 2018": -8282,
+     "Mar 2019": -3538,
+     "Mar 2020": -464,
+     "Mar 2021": -7284,
+     "Mar 2022": -189,
+     "Mar 2023": -8018,
+     "Mar 2024": -10683,
+     "Mar 2025": -14452,
+     "Mar 2026": -14696
+    },
+    "Cash from Financing Activity": {
+     "Mar 2015": -1962,
+     "Mar 2016": -1236,
+     "Mar 2017": -1129,
+     "Mar 2018": -3446,
+     "Mar 2019": -2948,
+     "Mar 2020": -3100,
+     "Mar 2021": -1541,
+     "Mar 2022": -1602,
+     "Mar 2023": -1208,
+     "Mar 2024": -4062,
+     "Mar 2025": -4155,
+     "Mar 2026": -4484
+    },
+    "Net Cash Flow": {
+     "Mar 2015": -51,
+     "Mar 2016": 21,
+     "Mar 2017": -28,
+     "Mar 2018": 57,
+     "Mar 2019": 107,
+     "Mar 2020": -159,
+     "Mar 2021": 14,
+     "Mar 2022": 0,
+     "Mar 2023": 1,
+     "Mar 2024": 422,
+     "Mar 2025": -2476,
+     "Mar 2026": -117
+    },
+    "Free Cash Flow": {
+     "Mar 2015": 3172,
+     "Mar 2016": 6030,
+     "Mar 2017": 6907,
+     "Mar 2018": 7920,
+     "Mar 2019": 1893,
+     "Mar 2020": 6,
+     "Mar 2021": 6511,
+     "Mar 2022": -1532,
+     "Mar 2023": 2981,
+     "Mar 2024": 8203,
+     "Mar 2025": 5552,
+     "Mar 2026": 8719
+    },
+    "CFO/OP": {
+     "Mar 2015": "109%",
+     "Mar 2016": "115%",
+     "Mar 2017": "121%",
+     "Mar 2018": "122%",
+     "Mar 2019": "88%",
+     "Mar 2020": "66%",
+     "Mar 2021": "182%",
+     "Mar 2022": "52%",
+     "Mar 2023": "104%",
+     "Mar 2024": "114%",
+     "Mar 2025": "99%",
+     "Mar 2026": "109%"
+    }
+   }
+  },
+  "ratios": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Debtor Days": {
+     "Mar 2015": 8,
+     "Mar 2016": 8,
+     "Mar 2017": 6,
+     "Mar 2018": 7,
+     "Mar 2019": 10,
+     "Mar 2020": 10,
+     "Mar 2021": 7,
+     "Mar 2022": 8,
+     "Mar 2023": 10,
+     "Mar 2024": 12,
+     "Mar 2025": 16,
+     "Mar 2026": 11
+    },
+    "Inventory Days": {
+     "Mar 2015": 28,
+     "Mar 2016": 30,
+     "Mar 2017": 25,
+     "Mar 2018": 21,
+     "Mar 2019": 20,
+     "Mar 2020": 22,
+     "Mar 2021": 22,
+     "Mar 2022": 20,
+     "Mar 2023": 18,
+     "Mar 2024": 15,
+     "Mar 2025": 23,
+     "Mar 2026": 31
+    },
+    "Days Payable": {
+     "Mar 2015": 56,
+     "Mar 2016": 70,
+     "Mar 2017": 65,
+     "Mar 2018": 70,
+     "Mar 2019": 59,
+     "Mar 2020": 51,
+     "Mar 2021": 73,
+     "Mar 2022": 54,
+     "Mar 2023": 50,
+     "Mar 2024": 53,
+     "Mar 2025": 57,
+     "Mar 2026": 61
+    },
+    "Cash Conversion Cycle": {
+     "Mar 2015": -21,
+     "Mar 2016": -32,
+     "Mar 2017": -33,
+     "Mar 2018": -42,
+     "Mar 2019": -29,
+     "Mar 2020": -19,
+     "Mar 2021": -44,
+     "Mar 2022": -26,
+     "Mar 2023": -21,
+     "Mar 2024": -26,
+     "Mar 2025": -18,
+     "Mar 2026": -19
+    },
+    "Working Capital Days": {
+     "Mar 2015": -27,
+     "Mar 2016": -27,
+     "Mar 2017": -36,
+     "Mar 2018": -40,
+     "Mar 2019": -30,
+     "Mar 2020": -20,
+     "Mar 2021": -47,
+     "Mar 2022": -30,
+     "Mar 2023": -27,
+     "Mar 2024": -25,
+     "Mar 2025": -24,
+     "Mar 2026": -29
+    },
+    "ROCE %": {
+     "Mar 2015": "19%",
+     "Mar 2016": "23%",
+     "Mar 2017": "24%",
+     "Mar 2018": "24%",
+     "Mar 2019": "19%",
+     "Mar 2020": "9%",
+     "Mar 2021": "5%",
+     "Mar 2022": "6%",
+     "Mar 2023": "15%",
+     "Mar 2024": "24%",
+     "Mar 2025": "22%",
+     "Mar 2026": "19%"
+    }
+   }
+  },
+  "shareholding": {
+   "headers": [
+    "Sep 2023",
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026",
+    "",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Promoters": {
+     "Sep 2023": "56.21%",
+     "Dec 2023": "56.21%",
+     "Mar 2024": "56.21%",
+     "Jun 2024": "56.28%",
+     "Sep 2024": "56.37%",
+     "Dec 2024": "56.37%",
+     "Mar 2025": "56.48%",
+     "Jun 2025": "58.19%",
+     "Sep 2025": "58.28%",
+     "Dec 2025": "58.53%",
+     "Mar 2026": "58.65%"
+    },
+    "FIIs": {
+     "Sep 2023": "24.55%",
+     "Dec 2023": "25.19%",
+     "Mar 2024": "22.30%",
+     "Jun 2024": "21.63%",
+     "Sep 2024": "23.11%",
+     "Dec 2024": "22.57%",
+     "Mar 2025": "21.11%",
+     "Jun 2025": "19.64%",
+     "Sep 2025": "14.96%",
+     "Dec 2025": "14.12%",
+     "Mar 2026": "12.82%"
+    },
+    "DIIs": {
+     "Sep 2023": "12.27%",
+     "Dec 2023": "11.46%",
+     "Mar 2024": "13.41%",
+     "Jun 2024": "16.69%",
+     "Sep 2024": "15.08%",
+     "Dec 2024": "16.25%",
+     "Mar 2025": "18.57%",
+     "Jun 2025": "18.86%",
+     "Sep 2025": "23.56%",
+     "Dec 2025": "24.09%",
+     "Mar 2026": "25.09%"
+    },
+    "Government": {
+     "Sep 2023": "0.00%",
+     "Dec 2023": "0.00%",
+     "Mar 2024": "0.00%",
+     "Jun 2024": "0.00%",
+     "Sep 2024": "0.00%",
+     "Dec 2024": "0.00%",
+     "Mar 2025": "0.06%",
+     "Jun 2025": "0.06%",
+     "Sep 2025": "0.08%",
+     "Dec 2025": "0.08%",
+     "Mar 2026": "0.08%"
+    },
+    "Public": {
+     "Sep 2023": "6.98%",
+     "Dec 2023": "7.15%",
+     "Mar 2024": "8.09%",
+     "Jun 2024": "5.40%",
+     "Sep 2024": "5.44%",
+     "Dec 2024": "4.81%",
+     "Mar 2025": "3.78%",
+     "Jun 2025": "3.24%",
+     "Sep 2025": "3.12%",
+     "Dec 2025": "3.18%",
+     "Mar 2026": "3.35%"
+    },
+    "No. of Shareholders": {
+     "Sep 2023": 175076,
+     "Dec 2023": 283738,
+     "Mar 2024": 438699,
+     "Jun 2024": 406100,
+     "Sep 2024": 461379,
+     "Dec 2024": 431889,
+     "Mar 2025": 415127,
+     "Jun 2025": 364375,
+     "Sep 2025": 378893,
+     "Dec 2025": 400860,
+     "Mar 2026": 411238
+    }
+   }
+  },
+  "documents": {
+   "announcements": [
+    {
+     "title": "Intimation Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=55f7d5e9-5331-4fb0-8bc5-b6328e1d413c.pdf"
+    },
+    {
+     "title": "Board Meeting Intimation for Considering The Unaudited Financial Results For The Quarter Ended On 30Th September 2026",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dffff6e0-f880-4fdf-b8a2-97c4bd57b630.pdf"
+    },
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fa58c293-a8a9-4657-9122-a1876a3e3b92.pdf"
+    },
+    {
+     "title": "Maruti Suzuki Production Volume: September 2026",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ec203c3a-23cc-4263-8cbd-ad43e9df1aa0.pdf"
+    },
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0cd6b739-c532-4492-b7a9-b6cb4917d085.pdf"
+    }
+   ],
+   "annualReports": [
+    {
+     "year": "Annual Report 2026",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/09d38ee6-9c30-4892-b483-8d7c34697a7a.pdf"
+    },
+    {
+     "year": "Annual Report 2025",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b6b3feef-628a-443c-9e63-665a5e057547.pdf"
+    },
+    {
+     "year": "Annual Report 2024",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4b14c577-1d8d-4eb0-a79e-f94640af8a67.pdf"
+    },
+    {
+     "year": "Annual Report 2023",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/68f18376-59dd-4bc2-9aee-48e50ec97f27.pdf"
+    },
+    {
+     "year": "Annual Report 2022",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/74208532500.pdf"
+    },
+    {
+     "year": "Annual Report 2021",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/69235532500.pdf"
+    },
+    {
+     "year": "Annual Report 2020",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000320.pdf"
+    },
+    {
+     "year": "Annual Report 2019",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000319.pdf"
+    },
+    {
+     "year": "Annual Report 2018",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000318.pdf"
+    },
+    {
+     "year": "Annual Report 2017",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000317.pdf"
+    },
+    {
+     "year": "Annual Report 2016",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000316.pdf"
+    },
+    {
+     "year": "Annual Report 2015",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000315.pdf"
+    },
+    {
+     "year": "Annual Report 2014",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000314.pdf"
+    },
+    {
+     "year": "Annual Report 2013",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_898_MARUTI_2012_2013_07082013140623.zip"
+    },
+    {
+     "year": "Annual Report 2013",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/532500/5325000313.pdf"
+    }
+   ],
+   "creditRatings": [
+    {
+     "title": "Rating update",
+     "date": "19 Nov 2025",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/MarutiSuzukiIndiaLimited_November 19_ 2025_RR_383293.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "9 Jan 2025",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/MarutiSuzukiIndiaLimited_January 09_ 2025_RR_359879.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "5 Dec 2023",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/MarutiSuzukiIndiaLimited_December 05, 2023_RR_331868.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "11 Aug 2023",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/MarutiSuzukiIndiaLimited_August 11, 2023_RR_325632.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "30 Mar 2023",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/MarutiSuzukiIndiaLimited_March 30, 2023_RR_315935.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "15 Sep 2022",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/MarutiSuzukiIndiaLimited_September 15, 2022_RR_301571.html"
+    }
+   ],
+   "concalls": [
+    {
+     "month": "Jul 2026",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4b7f0db8-b33e-4a14-bb96-542978860d78.pdf",
+     "recording": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/pdf/company-reports/2026-2027/Audio-Recording-Q1-FY-2026-27-financial-results-investor-and-analyst-con-call-31st-July-2026.mp3"
+    },
+    {
+     "month": "Apr 2026",
+     "transcript": "https://az-ci-afde-prd-arena-03-efddeyfchzf9akbb.z01.azurefd.net/msilintiwebpdfcopyfromdefault/Transcript_earnings_call_Maruti_Suzuki_Q4_FY_26.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b8ced1ab-d385-4f8c-bcc9-90a186b40275.pdf",
+     "recording": "https://youtu.be/W2x9oyMVzCs"
+    },
+    {
+     "month": "Mar 2026",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5e535086-f03f-40be-97bd-e966c116c483.pdf"
+    },
+    {
+     "month": "Jan 2026",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q3_FY_26.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7d203cd4-51c6-4795-a58f-b784adfca9a0.pdf",
+     "recording": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Audio-Recording-Q3-FY-2025-26-financial-results-investor-and-analyst-con-call-28th-January-2026.mp3"
+    },
+    {
+     "month": "Oct 2025",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q2_FY_26.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=de8ce513-a808-453e-9b3b-94328ebe6e0c.pdf",
+     "recording": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Audio-Recording-Q2-FY-2025-26-financial-results-investor-and-analyst-con-call-31st-October-2025.mp3"
+    },
+    {
+     "month": "Aug 2025",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q1_FY_26.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fb1d3824-d661-4143-b061-9964bf79d1b3.pdf",
+     "recording": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Audio_Recording_Q1_FY_2025_26_financial_results_investor_and_analyst_con_call_31st_July_2025.mp3"
+    },
+    {
+     "month": "May 2025",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q4_FY_25.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe4b9735-c370-47bc-b884-b16ba0b45689.pdf",
+     "recording": "https://www.youtube.com/watch?v=fuTZjfg2dZM"
+    },
+    {
+     "month": "Jan 2025",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q3_FY_25.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=61a166ec-37a8-42f6-b5d3-5168529c73a3.pdf",
+     "recording": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Audio-Recording-Q3-FY-2024-25-financial-results-investor-and-analyst-con-call-29th-January-2025.mp3?s=08"
+    },
+    {
+     "month": "Oct 2024",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q2_FY_25.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=04f99f6b-4fc0-4493-88df-33c93345272f.pdf",
+     "recording": "https://youtu.be/cer6aaSgYH4?si=rZZyZAry6R7pUD5K"
+    },
+    {
+     "month": "Jul 2024",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q1_FY_25.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=759f552a-69ee-4a40-92b6-2bcb6f2690b1.pdf"
+    },
+    {
+     "month": "Apr 2024",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q4_FY_24.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc92b5fa-9912-4dd5-8649-5a7767b7714b.pdf",
+     "recording": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Audio-Recording-Q4-FY-2023-24-financial-results-investor-and-analyst-con-call-31st-March-2024.mp3"
+    },
+    {
+     "month": "Jan 2024",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q3_FY_24.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e9acec2-5971-42ff-952b-bf5002f0d612.pdf"
+    },
+    {
+     "month": "Oct 2023",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q2_FY24.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=381628ec-6f81-4bb9-a800-fa59cb7f5fbd.pdf"
+    },
+    {
+     "month": "Oct 2023",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=25fd3811-3e9d-44b1-b62c-44c8e000ea59.pdf"
+    },
+    {
+     "month": "Oct 2023",
+     "ppt": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Presentation_Acquisition_of_SMG.pdf"
+    },
+    {
+     "month": "Jul 2023",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q1_FY24.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a1a98a12-592a-4d04-9a62-8448987b030c.pdf"
+    },
+    {
+     "month": "May 2023",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call-Maruti_Suzuki_Q4_FY23_New.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a90ec056-59e5-4f04-b3dc-49a3807d238b.pdf"
+    },
+    {
+     "month": "Feb 2023",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call-Maruti_Suzuki_Q3_FY_23.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7d583d26-07f3-4eb5-9cd5-c77db2ee22d5.pdf"
+    },
+    {
+     "month": "Nov 2022",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q2_FY_23.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d23816e-08c1-46e5-9b1d-401c456bc690.pdf"
+    },
+    {
+     "month": "Jul 2022",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q1_FY23.pdf"
+    },
+    {
+     "month": "Jan 2022",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call-Maruti_Suzuki_Q3_FY22.pdf"
+    },
+    {
+     "month": "Aug 2021",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/MSIL_Final_transcript_2021.pdf"
+    },
+    {
+     "month": "Jul 2021",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call-Maruti_Suzuki_Q1_FY'22.pdf"
+    },
+    {
+     "month": "Mar 2021",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript-earnings-call-Maruti-Suzuki-Q4-FY-21.pdf"
+    },
+    {
+     "month": "Jan 2021",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q3_FY'21.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7e0eac5e-4341-46c8-9402-4fbe608acabb.pdf"
+    },
+    {
+     "month": "Oct 2020",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call_Maruti_Suzuki_Q2_FY'21.pdf"
+    },
+    {
+     "month": "Jul 2020",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call-Maruti_Suzuki_Q1FY'21.pdf"
+    },
+    {
+     "month": "May 2020",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcript_earnings_call-Maruti_Suzuki_Q4F_20_and_full_year_FY20.pdf"
+    },
+    {
+     "month": "Oct 2019",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti%20Suzuki_Q2FY20_and_H1FY20_Transcript.pdf"
+    },
+    {
+     "month": "Jul 2019",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Q1FY20_Transcript.pdf"
+    },
+    {
+     "month": "Apr 2019",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Q4FY19_Transcript.pdf"
+    },
+    {
+     "month": "Jan 2019",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Q3FY19_Transcript.pdf"
+    },
+    {
+     "month": "Oct 2018",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Q2FY19_and_H1FY19_Investor_Conference_Call_Transcript.pdf"
+    },
+    {
+     "month": "Jul 2018",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Q1FY19_Investor_Concall_Transcript.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=358b1f48-a0ff-4ee1-9ae4-617f2205db1e.pdf"
+    },
+    {
+     "month": "Jan 2018",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Transcript-for-Q3FY18-Concall.pdf"
+    },
+    {
+     "month": "Jul 2017",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Q2FY18_Transcript.pdf"
+    },
+    {
+     "month": "Apr 2017",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Q4FY17-Transcript.pdf"
+    },
+    {
+     "month": "Jan 2017",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Maruti_Suzuki_Q3FY17_Transcript.pdf"
+    },
+    {
+     "month": "Jul 2016",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcription_of_Maruti_Suzuki-Q1_FY_17.pdf"
+    },
+    {
+     "month": "Apr 2016",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcription_of_Maruti_Suzuki-26th_April_2016.pdf"
+    },
+    {
+     "month": "Jan 2016",
+     "transcript": "https://marutistoragenew.blob.core.windows.net/msilintiwebpdf/Transcription_of_Maruti-28th_Jan_2016_final.pdf"
+    }
+   ]
+  },
+  "CAGRs": {
+   "Compounded Sales Growth": {
+    "10 Years": "12%",
+    "5 Years": "21%",
+    "3 Years": "16%",
+    "TTM": "27%"
+   },
+   "Compounded Profit Growth": {
+    "10 Years": "12%",
+    "5 Years": "47%",
+    "3 Years": "29%",
+    "TTM": "-2%"
+   },
+   "Stock Price CAGR": {
+    "10 Years": "7%",
+    "5 Years": "9%",
+    "3 Years": "2%",
+    "1 Year": "-30%"
+   },
+   "Return on Equity": {
+    "10 Years": "13%",
+    "5 Years": "14%",
+    "3 Years": "16%",
+    "Last Year": "14%"
+   }
+  }
+ }
+}

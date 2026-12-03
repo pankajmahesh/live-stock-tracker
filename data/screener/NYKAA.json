@@ -1,0 +1,981 @@
+{
+ "symbol": "NYKAA",
+ "url": "https://www.screener.in/company/NYKAA/",
+ "fetched_at": "2026-10-12T20:14:09.486Z",
+ "status": "ok",
+ "data": {
+  "analysis": {
+   "pros": [],
+   "cons": [
+    "Stock is trading at 54.0 times its book value",
+    "Though the company is reporting repeated profits, it is not paying out dividend",
+    "Company has a low return on equity of 6.38% over last 3 years.",
+    "Earnings include an other income of Rs.199 Cr."
+   ]
+  },
+  "quarters": {
+   "headers": [
+    "Jun 2023",
+    "Sep 2023",
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Sales": {
+     "Jun 2023": 63.68,
+     "Sep 2023": 66.24,
+     "Dec 2023": 80.19,
+     "Mar 2024": 102.41,
+     "Jun 2024": 102.83,
+     "Sep 2024": 109.41,
+     "Dec 2024": 119.14,
+     "Mar 2025": 88.57,
+     "Jun 2025": 81.83,
+     "Sep 2025": 76.97,
+     "Dec 2025": 95.67,
+     "Mar 2026": 102.03,
+     "Jun 2026": 75.42
+    },
+    "Expenses": {
+     "Jun 2023": 92.68,
+     "Sep 2023": 89.65,
+     "Dec 2023": 98.33,
+     "Mar 2024": 106.97,
+     "Jun 2024": 113.9,
+     "Sep 2024": 122.87,
+     "Dec 2024": 123.3,
+     "Mar 2025": 100.35,
+     "Jun 2025": 98.94,
+     "Sep 2025": 94.53,
+     "Dec 2025": 105.44,
+     "Mar 2026": 103.34,
+     "Jun 2026": 103.78
+    },
+    "Operating Profit": {
+     "Jun 2023": -29,
+     "Sep 2023": -23.41,
+     "Dec 2023": -18.14,
+     "Mar 2024": -4.56,
+     "Jun 2024": -11.07,
+     "Sep 2024": -13.46,
+     "Dec 2024": -4.16,
+     "Mar 2025": -11.78,
+     "Jun 2025": -17.11,
+     "Sep 2025": -17.56,
+     "Dec 2025": -9.77,
+     "Mar 2026": -1.31,
+     "Jun 2026": -28.36
+    },
+    "OPM %": {
+     "Jun 2023": "-45.54%",
+     "Sep 2023": "-35.34%",
+     "Dec 2023": "-22.62%",
+     "Mar 2024": "-4.45%",
+     "Jun 2024": "-10.77%",
+     "Sep 2024": "-12.30%",
+     "Dec 2024": "-3.49%",
+     "Mar 2025": "-13.30%",
+     "Jun 2025": "-20.91%",
+     "Sep 2025": "-22.81%",
+     "Dec 2025": "-10.21%",
+     "Mar 2026": "-1.28%",
+     "Jun 2026": "-37.60%"
+    },
+    "Other Income": {
+     "Jun 2023": 38.92,
+     "Sep 2023": 39.16,
+     "Dec 2023": 45.12,
+     "Mar 2024": 61.45,
+     "Jun 2024": 39.18,
+     "Sep 2024": 39.81,
+     "Dec 2024": 41.01,
+     "Mar 2025": 37.34,
+     "Jun 2025": 40.1,
+     "Sep 2025": 40.56,
+     "Dec 2025": 45.4,
+     "Mar 2026": 61.13,
+     "Jun 2026": 52.27
+    },
+    "Interest": {
+     "Jun 2023": 1.77,
+     "Sep 2023": 1.75,
+     "Dec 2023": 1.71,
+     "Mar 2024": 1.66,
+     "Jun 2024": 1.86,
+     "Sep 2024": 1.56,
+     "Dec 2024": 2.5,
+     "Mar 2025": 1.98,
+     "Jun 2025": 2.35,
+     "Sep 2025": 2.5,
+     "Dec 2025": 2.67,
+     "Mar 2026": 4.65,
+     "Jun 2026": 4.79
+    },
+    "Depreciation": {
+     "Jun 2023": 2.14,
+     "Sep 2023": 2.06,
+     "Dec 2023": 2.23,
+     "Mar 2024": 2.29,
+     "Jun 2024": 2.32,
+     "Sep 2024": 3,
+     "Dec 2024": 2.87,
+     "Mar 2025": 3.38,
+     "Jun 2025": 3.2,
+     "Sep 2025": 3.98,
+     "Dec 2025": 3.71,
+     "Mar 2026": 5.43,
+     "Jun 2026": 6.34
+    },
+    "Profit before tax": {
+     "Jun 2023": 6.01,
+     "Sep 2023": 11.94,
+     "Dec 2023": 23.04,
+     "Mar 2024": 52.94,
+     "Jun 2024": 23.93,
+     "Sep 2024": 21.79,
+     "Dec 2024": 31.48,
+     "Mar 2025": 20.2,
+     "Jun 2025": 17.44,
+     "Sep 2025": 16.52,
+     "Dec 2025": 29.25,
+     "Mar 2026": 49.74,
+     "Jun 2026": 12.78
+    },
+    "Tax %": {
+     "Jun 2023": "13.31%",
+     "Sep 2023": "10.64%",
+     "Dec 2023": "18.23%",
+     "Mar 2024": "-63.03%",
+     "Jun 2024": "-76.47%",
+     "Sep 2024": "25.84%",
+     "Dec 2024": "22.30%",
+     "Mar 2025": "27.62%",
+     "Jun 2025": "25.92%",
+     "Sep 2025": "25.85%",
+     "Dec 2025": "25.88%",
+     "Mar 2026": "17.49%",
+     "Jun 2026": "25.12%"
+    },
+    "Net Profit": {
+     "Jun 2023": 5.21,
+     "Sep 2023": 10.67,
+     "Dec 2023": 18.84,
+     "Mar 2024": 86.31,
+     "Jun 2024": 42.23,
+     "Sep 2024": 16.16,
+     "Dec 2024": 24.46,
+     "Mar 2025": 14.62,
+     "Jun 2025": 12.92,
+     "Sep 2025": 12.25,
+     "Dec 2025": 21.68,
+     "Mar 2026": 41.04,
+     "Jun 2026": 9.57
+    },
+    "EPS in Rs": {
+     "Jun 2023": 0.02,
+     "Sep 2023": 0.04,
+     "Dec 2023": 0.07,
+     "Mar 2024": 0.3,
+     "Jun 2024": 0.15,
+     "Sep 2024": 0.06,
+     "Dec 2024": 0.09,
+     "Mar 2025": 0.05,
+     "Jun 2025": 0.05,
+     "Sep 2025": 0.04,
+     "Dec 2025": 0.08,
+     "Mar 2026": 0.14,
+     "Jun 2026": 0.03
+    }
+   }
+  },
+  "profitLoss": {
+   "headers": [
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "TTM"
+   ],
+   "data": {
+    "Sales": {
+     "Mar 2018": 27,
+     "Mar 2019": 102,
+     "Mar 2020": 204,
+     "Mar 2021": 146,
+     "Mar 2022": 188,
+     "Mar 2023": 275,
+     "Mar 2024": 313,
+     "Mar 2025": 420,
+     "Mar 2026": 357,
+     "TTM": 350
+    },
+    "Expenses": {
+     "Mar 2018": 42,
+     "Mar 2019": 113,
+     "Mar 2020": 201,
+     "Mar 2021": 149,
+     "Mar 2022": 171,
+     "Mar 2023": 313,
+     "Mar 2024": 388,
+     "Mar 2025": 460,
+     "Mar 2026": 402,
+     "TTM": 407
+    },
+    "Operating Profit": {
+     "Mar 2018": -16,
+     "Mar 2019": -11,
+     "Mar 2020": 4,
+     "Mar 2021": -3,
+     "Mar 2022": 17,
+     "Mar 2023": -38,
+     "Mar 2024": -75,
+     "Mar 2025": -40,
+     "Mar 2026": -46,
+     "TTM": -57
+    },
+    "OPM %": {
+     "Mar 2018": "-58%",
+     "Mar 2019": "-11%",
+     "Mar 2020": "1.7%",
+     "Mar 2021": "-1.9%",
+     "Mar 2022": "9%",
+     "Mar 2023": "-14%",
+     "Mar 2024": "-24%",
+     "Mar 2025": "-10%",
+     "Mar 2026": "-13%",
+     "TTM": "-16%"
+    },
+    "Other Income": {
+     "Mar 2018": 6,
+     "Mar 2019": 17,
+     "Mar 2020": 30,
+     "Mar 2021": 60,
+     "Mar 2022": 116,
+     "Mar 2023": 129,
+     "Mar 2024": 185,
+     "Mar 2025": 157,
+     "Mar 2026": 187,
+     "TTM": 199
+    },
+    "Interest": {
+     "Mar 2018": 0,
+     "Mar 2019": 3,
+     "Mar 2020": 5,
+     "Mar 2021": 4,
+     "Mar 2022": 6,
+     "Mar 2023": 8,
+     "Mar 2024": 7,
+     "Mar 2025": 8,
+     "Mar 2026": 12,
+     "TTM": 15
+    },
+    "Depreciation": {
+     "Mar 2018": 1,
+     "Mar 2019": 4,
+     "Mar 2020": 7,
+     "Mar 2021": 8,
+     "Mar 2022": 5,
+     "Mar 2023": 7,
+     "Mar 2024": 9,
+     "Mar 2025": 12,
+     "Mar 2026": 16,
+     "TTM": 19
+    },
+    "Profit before tax": {
+     "Mar 2018": -11,
+     "Mar 2019": 0,
+     "Mar 2020": 22,
+     "Mar 2021": 45,
+     "Mar 2022": 122,
+     "Mar 2023": 76,
+     "Mar 2024": 94,
+     "Mar 2025": 97,
+     "Mar 2026": 113,
+     "TTM": 108
+    },
+    "Tax %": {
+     "Mar 2018": "-26%",
+     "Mar 2019": "-286%",
+     "Mar 2020": "31%",
+     "Mar 2021": "19%",
+     "Mar 2022": "15%",
+     "Mar 2023": "25%",
+     "Mar 2024": "-29%",
+     "Mar 2025": "-0%",
+     "Mar 2026": "22%"
+    },
+    "Net Profit": {
+     "Mar 2018": -8,
+     "Mar 2019": 1,
+     "Mar 2020": 15,
+     "Mar 2021": 36,
+     "Mar 2022": 104,
+     "Mar 2023": 57,
+     "Mar 2024": 121,
+     "Mar 2025": 97,
+     "Mar 2026": 88,
+     "TTM": 85
+    },
+    "EPS in Rs": {
+     "Mar 2018": -0.97,
+     "Mar 2019": 0.09,
+     "Mar 2020": 1.73,
+     "Mar 2021": 4.01,
+     "Mar 2022": 0.36,
+     "Mar 2023": 0.2,
+     "Mar 2024": 0.42,
+     "Mar 2025": 0.34,
+     "Mar 2026": 0.31,
+     "TTM": 0.29
+    },
+    "Dividend Payout %": {
+     "Mar 2018": "0%",
+     "Mar 2019": "0%",
+     "Mar 2020": "0%",
+     "Mar 2021": "0%",
+     "Mar 2022": "0%",
+     "Mar 2023": "0%",
+     "Mar 2024": "0%",
+     "Mar 2025": "0%",
+     "Mar 2026": "0%"
+    }
+   }
+  },
+  "balanceSheet": {
+   "headers": [
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Equity Capital": {
+     "Mar 2018": 14,
+     "Mar 2019": 14,
+     "Mar 2020": 15,
+     "Mar 2021": 15,
+     "Mar 2022": 47,
+     "Mar 2023": 285,
+     "Mar 2024": 286,
+     "Mar 2025": 286,
+     "Mar 2026": 286
+    },
+    "Reserves": {
+     "Mar 2018": 130,
+     "Mar 2019": 279,
+     "Mar 2020": 404,
+     "Mar 2021": 546,
+     "Mar 2022": 1503,
+     "Mar 2023": 1170,
+     "Mar 2024": 1249,
+     "Mar 2025": 1374,
+     "Mar 2026": 1517
+    },
+    "Borrowings": {
+     "Mar 2018": 8,
+     "Mar 2019": 30,
+     "Mar 2020": 40,
+     "Mar 2021": 46,
+     "Mar 2022": 51,
+     "Mar 2023": 55,
+     "Mar 2024": 87,
+     "Mar 2025": 86,
+     "Mar 2026": 208
+    },
+    "Other Liabilities": {
+     "Mar 2018": 13,
+     "Mar 2019": 30,
+     "Mar 2020": 39,
+     "Mar 2021": 40,
+     "Mar 2022": 89,
+     "Mar 2023": 325,
+     "Mar 2024": 245,
+     "Mar 2025": 144,
+     "Mar 2026": 151
+    },
+    "Total Liabilities": {
+     "Mar 2018": 165,
+     "Mar 2019": 354,
+     "Mar 2020": 498,
+     "Mar 2021": 647,
+     "Mar 2022": 1690,
+     "Mar 2023": 1836,
+     "Mar 2024": 1868,
+     "Mar 2025": 1890,
+     "Mar 2026": 2162
+    },
+    "Fixed Assets": {
+     "Mar 2018": 6,
+     "Mar 2019": 14,
+     "Mar 2020": 18,
+     "Mar 2021": 13,
+     "Mar 2022": 16,
+     "Mar 2023": 29,
+     "Mar 2024": 30,
+     "Mar 2025": 39,
+     "Mar 2026": 82
+    },
+    "CWIP": {
+     "Mar 2018": 0,
+     "Mar 2019": 0,
+     "Mar 2020": 1,
+     "Mar 2021": 0,
+     "Mar 2022": 0,
+     "Mar 2023": 1,
+     "Mar 2024": 9,
+     "Mar 2025": 19,
+     "Mar 2026": 0
+    },
+    "Investments": {
+     "Mar 2018": 22,
+     "Mar 2019": 169,
+     "Mar 2020": 52,
+     "Mar 2021": 70,
+     "Mar 2022": 379,
+     "Mar 2023": 461,
+     "Mar 2024": 641,
+     "Mar 2025": 935,
+     "Mar 2026": 944
+    },
+    "Other Assets": {
+     "Mar 2018": 137,
+     "Mar 2019": 171,
+     "Mar 2020": 427,
+     "Mar 2021": 564,
+     "Mar 2022": 1294,
+     "Mar 2023": 1345,
+     "Mar 2024": 1187,
+     "Mar 2025": 897,
+     "Mar 2026": 1137
+    },
+    "Total Assets": {
+     "Mar 2018": 165,
+     "Mar 2019": 354,
+     "Mar 2020": 498,
+     "Mar 2021": 647,
+     "Mar 2022": 1690,
+     "Mar 2023": 1836,
+     "Mar 2024": 1868,
+     "Mar 2025": 1890,
+     "Mar 2026": 2162
+    }
+   }
+  },
+  "cashFlow": {
+   "headers": [
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Cash from Operating Activity": {
+     "Mar 2018": -62,
+     "Mar 2019": -56,
+     "Mar 2020": -90,
+     "Mar 2021": -84,
+     "Mar 2022": 72,
+     "Mar 2023": 0,
+     "Mar 2024": -31,
+     "Mar 2025": 143,
+     "Mar 2026": 63
+    },
+    "Cash from Investing Activity": {
+     "Mar 2018": 55,
+     "Mar 2019": -91,
+     "Mar 2020": 69,
+     "Mar 2021": -67,
+     "Mar 2022": -944,
+     "Mar 2023": -41,
+     "Mar 2024": -26,
+     "Mar 2025": -146,
+     "Mar 2026": -194
+    },
+    "Cash from Financing Activity": {
+     "Mar 2018": 40,
+     "Mar 2019": 134,
+     "Mar 2020": 102,
+     "Mar 2021": 87,
+     "Mar 2022": 873,
+     "Mar 2023": 21,
+     "Mar 2024": 47,
+     "Mar 2025": 8,
+     "Mar 2026": 130
+    },
+    "Net Cash Flow": {
+     "Mar 2018": 32,
+     "Mar 2019": -13,
+     "Mar 2020": 81,
+     "Mar 2021": -64,
+     "Mar 2022": 0,
+     "Mar 2023": -21,
+     "Mar 2024": -10,
+     "Mar 2025": 4,
+     "Mar 2026": -1
+    },
+    "Free Cash Flow": {
+     "Mar 2018": -67,
+     "Mar 2019": -63,
+     "Mar 2020": -96,
+     "Mar 2021": -86,
+     "Mar 2022": 67,
+     "Mar 2023": -16,
+     "Mar 2024": -46,
+     "Mar 2025": 124,
+     "Mar 2026": 25
+    },
+    "CFO/OP": {
+     "Mar 2018": "401%",
+     "Mar 2019": "516%",
+     "Mar 2020": "-2,473%",
+     "Mar 2021": "2,905%",
+     "Mar 2022": "474%",
+     "Mar 2023": "-37%",
+     "Mar 2024": "6%",
+     "Mar 2025": "-412%",
+     "Mar 2026": "-152%"
+    }
+   }
+  },
+  "ratios": {
+   "headers": [
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Debtor Days": {
+     "Mar 2018": 22,
+     "Mar 2019": 25,
+     "Mar 2020": 46,
+     "Mar 2021": 160,
+     "Mar 2022": 40,
+     "Mar 2023": 95,
+     "Mar 2024": 135,
+     "Mar 2025": 41,
+     "Mar 2026": 98
+    },
+    "Inventory Days": {
+     "Mar 2018": 167,
+     "Mar 2019": 265,
+     "Mar 2020": 203,
+     "Mar 2021": 188,
+     "Mar 2022": 450,
+     "Mar 2023": 251,
+     "Mar 2024": 287,
+     "Mar 2025": 164,
+     "Mar 2026": 186
+    },
+    "Days Payable": {
+     "Mar 2018": 137,
+     "Mar 2019": 168,
+     "Mar 2020": 75,
+     "Mar 2021": 64,
+     "Mar 2022": 103,
+     "Mar 2023": 50,
+     "Mar 2024": 84,
+     "Mar 2025": 80,
+     "Mar 2026": 47
+    },
+    "Cash Conversion Cycle": {
+     "Mar 2018": 52,
+     "Mar 2019": 123,
+     "Mar 2020": 173,
+     "Mar 2021": 283,
+     "Mar 2022": 387,
+     "Mar 2023": 295,
+     "Mar 2024": 338,
+     "Mar 2025": 125,
+     "Mar 2026": 237
+    },
+    "Working Capital Days": {
+     "Mar 2018": -9,
+     "Mar 2019": -17,
+     "Mar 2020": 29,
+     "Mar 2021": 136,
+     "Mar 2022": 1227,
+     "Mar 2023": 950,
+     "Mar 2024": 444,
+     "Mar 2025": 151,
+     "Mar 2026": 194
+    },
+    "ROCE %": {
+     "Mar 2019": "1%",
+     "Mar 2020": "7%",
+     "Mar 2021": "9%",
+     "Mar 2022": "12%",
+     "Mar 2023": "5%",
+     "Mar 2024": "6%",
+     "Mar 2025": "6%",
+     "Mar 2026": "7%"
+    }
+   }
+  },
+  "shareholding": {
+   "headers": [
+    "Sep 2023",
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026",
+    "",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Promoters": {
+     "Sep 2023": "52.43%",
+     "Dec 2023": "52.28%",
+     "Mar 2024": "52.22%",
+     "Jun 2024": "52.16%",
+     "Sep 2024": "52.09%",
+     "Dec 2024": "52.07%"
+    },
+    "FIIs": {
+     "Sep 2023": "5.98%",
+     "Dec 2023": "12.26%",
+     "Mar 2024": "10.32%",
+     "Jun 2024": "8.83%",
+     "Sep 2024": "12.40%",
+     "Dec 2024": "13.73%"
+    },
+    "DIIs": {
+     "Sep 2023": "3.12%",
+     "Dec 2023": "7.86%",
+     "Mar 2024": "17.16%",
+     "Jun 2024": "25.20%",
+     "Sep 2024": "25.35%",
+     "Dec 2024": "24.08%"
+    },
+    "Public": {
+     "Sep 2023": "38.47%",
+     "Dec 2023": "27.62%",
+     "Mar 2024": "20.31%",
+     "Jun 2024": "13.81%",
+     "Sep 2024": "10.15%",
+     "Dec 2024": "10.12%"
+    },
+    "No. of Shareholders": {
+     "Sep 2023": 324164,
+     "Dec 2023": 577953,
+     "Mar 2024": 520788,
+     "Jun 2024": 472462,
+     "Sep 2024": 395677,
+     "Dec 2024": 383806
+    }
+   }
+  },
+  "documents": {
+   "announcements": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=adf2eaec-5a30-4dd9-b70a-81cc323cf77f.pdf"
+    },
+    {
+     "title": "Nykaa Quarterly Revenue Update - Q2 FY2027",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23119087-f0b6-4218-bc5e-9d8e815c4137.pdf"
+    },
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Updates on Acquisition",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b02daee6-3795-4d51-880c-96343f716249.pdf"
+    },
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e259d004-8395-4d0f-a063-09bd3de65b16.pdf"
+    },
+    {
+     "title": "Closure of Trading Window",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3d472173-7466-4e48-989b-5652c5283870.pdf"
+    }
+   ],
+   "annualReports": [
+    {
+     "year": "Annual Report 2026",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e96ee6b3-76bd-448f-aba2-15ac8c042994.pdf"
+    },
+    {
+     "year": "Annual Report 2025",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3025af94-ff0a-4ef0-a5fd-c190e961a60c.pdf"
+    },
+    {
+     "year": "Annual Report 2024",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/316c7dec-30ff-437b-8fe1-8f515bebcaf8.pdf"
+    },
+    {
+     "year": "Annual Report 2023",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9eef219d-bd49-49f3-9709-e7403015e1e1.pdf"
+    },
+    {
+     "year": "Annual Report 2022",
+     "source": "",
+     "link": "https://www.bseindia.com/bseplus/AnnualReport/543384/73761543384.pdf"
+    }
+   ],
+   "creditRatings": [
+    {
+     "title": "Rating update",
+     "date": "7 May",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/FSNE_CommerceVenturesLimited_May 07_ 2026_RR_389085.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "9 Apr 2025",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/FSNE_CommerceVenturesLimited_April 09_ 2025_RR_366793.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "6 Feb 2025",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/FSNE_CommerceVenturesLimited_February 06_ 2025_RR_359449.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "7 Feb 2024",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/FSNE-CommerceVenturesLimited_February 07, 2024_RR_320332.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "28 Dec 2023",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/FSN E-Commerce Ventures Limited-RU-28-12-2023.pdf"
+    },
+    {
+     "title": "Rating update",
+     "date": "7 Feb 2023",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/FSNE-CommerceVenturesLimited_February 07, 2023_RR_311775.html"
+    }
+   ],
+   "concalls": [
+    {
+     "month": "Aug 2026",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50ac9939-0883-4bf6-af9d-39dec9ab2d22.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cc19e8a-c6e0-4594-ae73-70da885ede70.pdf",
+     "recording": "https://www.nykaa.com/media/wysiwyg/uiTools/2026-8/Video-Recording-Analyst-Investor-Conference-Call-Q1-FY27.mp4"
+    },
+    {
+     "month": "Jun 2026",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cbd22a6b-9be4-4c32-8c44-e34f197c63a0.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2185cecd-af1f-41c1-9f72-0d73882d42e7.pdf",
+     "recording": "https://www.nykaa.com/media/wysiwyg/uiTools/2026-5/Audio-Recording-Q4FY26-Earnings-Call.mp3"
+    },
+    {
+     "month": "May 2026",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5660d460-b01c-4498-9198-11722215c5cb.pdf"
+    },
+    {
+     "month": "Feb 2026",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=132004f5-80ca-47e1-91ec-36190368640f.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fab8629b-fb3a-45be-bd2a-b2d978c04eff.pdf",
+     "recording": "https://youtu.be/Xa5m8B0PxMc"
+    },
+    {
+     "month": "Nov 2025",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=71b68f70-2dad-4f26-aa59-f46894b68a5f.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=34989f87-8d6c-42fc-bfac-41d99de19e13.pdf"
+    },
+    {
+     "month": "Aug 2025",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97243765-41ea-4efc-bf20-05bc2990b76d.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=71b90272-ae4c-484c-872c-3a9b1d351c1c.pdf",
+     "recording": "https://youtu.be/aiN9W-yQNec"
+    },
+    {
+     "month": "Aug 2025",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b1e9c635-840b-477e-aa9c-4d1ae5c4456f.pdf"
+    },
+    {
+     "month": "Jun 2025",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=433af8a0-de01-4c73-8319-b98e54db1967.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f6925091-2162-498c-8c7f-d4a2cb4cbea7.pdf"
+    },
+    {
+     "month": "May 2025",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ff1ce27-5c3d-4a02-b033-6e87ccbd00da.pdf"
+    },
+    {
+     "month": "Feb 2025",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68bebf60-faf6-488c-8745-8ac4b6c6bb30.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a1d610cb-fe11-4bc5-b0a0-5406e53e856f.pdf",
+     "recording": "https://www.nykaa.com/media/wysiwyg/2025/IR/Q3-FY25-Earnings-Call-Audio-Recording.mp3"
+    },
+    {
+     "month": "Nov 2024",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3120dd18-2f7d-43f7-b910-e5dd9aff1376.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=48df3410-732e-48f3-9627-7e908207008a.pdf"
+    },
+    {
+     "month": "Sep 2024",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9058bc0c-c8a8-4a06-b4c8-87b0c534b0d5.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3a2d9285-b340-49b1-8ea6-77691dbe3c19.pdf"
+    },
+    {
+     "month": "Aug 2024",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5790f45d-2374-43fd-a009-3b927fa3f353.pdf",
+     "recording": "https://images-static.naikaa.com/media/wysiwyg/uiTools/2024-8/Video-Recording-Analyst-Investor-Conference-Call-Q1-FY25.mp4"
+    },
+    {
+     "month": "Jun 2024",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=94c9a256-a266-4860-bcf1-5ebe5978aa7a.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ecbb0b43-9883-478a-93c3-424baab281a0.pdf",
+     "recording": "https://images-static.naikaa.com/media/wysiwyg/uiTools/2024-5/Audio-Recording-Analyst-Investor-Conference-Call-Q4-FY24.mp3"
+    },
+    {
+     "month": "May 2024",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d57ee441-5999-454d-8cc7-19e43961e7e9.pdf"
+    },
+    {
+     "month": "Feb 2024",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bb8a6a27-1493-41cf-9526-d6c35e1f43a8.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b83e59c5-0a1b-4774-89b4-780b0eb38d92.pdf"
+    },
+    {
+     "month": "Nov 2023",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=863aa457-e70c-4220-82d6-097fcb9e8d55.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d171861b-7cb8-45d6-a68b-1603ea10549d.pdf"
+    },
+    {
+     "month": "Sep 2023",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d99bd09d-157b-40aa-bfe9-626b62faef55.pdf"
+    },
+    {
+     "month": "Sep 2023",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aba146cf-e4e7-4849-b16c-cea7f3844b46.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=27f727a5-b215-477d-ba19-58c68ed92581.pdf"
+    },
+    {
+     "month": "Aug 2023",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b343a2c3-52ae-4885-a88d-b643caa182fe.pdf"
+    },
+    {
+     "month": "Jun 2023",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f229dba-d4f1-46d1-bad6-913f7e1e0a13.pdf"
+    },
+    {
+     "month": "Jun 2023",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bdd14b97-8b0c-4c97-98c7-95f9b1695eb3.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=209302d2-9492-4789-99c4-95f6316c2531.pdf"
+    },
+    {
+     "month": "May 2023",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4759ffbf-8301-46c5-9a7e-7eb275186272.pdf"
+    },
+    {
+     "month": "Feb 2023",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4678b386-4f25-4510-9575-d2d511474c32.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8c178fab-fb61-4bbb-927e-210a896e7b59.pdf"
+    },
+    {
+     "month": "Nov 2022",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe87bccf-ef1d-455b-939a-c5c737fd5fd2.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b3df6f52-29fa-42f0-8dd2-2659948ef5d5.pdf"
+    },
+    {
+     "month": "Nov 2022",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ad57072b-87be-40c0-94cd-3f264cb5b0f5.pdf"
+    },
+    {
+     "month": "Aug 2022",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23a1ecfa-40c1-4a6e-a4ad-5180607adbe0.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a159374c-de98-4015-95cc-77c7bffb108f.pdf"
+    },
+    {
+     "month": "Jun 2022",
+     "transcript": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=57b78329-64d2-4bd2-9409-8d362fc88dd1.pdf",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dd2458a1-6b8c-425a-a9ce-7d229b94baa3.pdf"
+    },
+    {
+     "month": "May 2022",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=099e7f3c-82b5-4bf4-898a-54285420ffb0.pdf"
+    },
+    {
+     "month": "Feb 2022",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b0c6d542-db4b-4221-8274-8145e49adcd7.pdf"
+    },
+    {
+     "month": "Nov 2021",
+     "ppt": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8295da56-b852-4430-9fe0-3fe3bb1e7875.pdf"
+    }
+   ]
+  },
+  "CAGRs": {
+   "Compounded Sales Growth": {
+    "10 Years": "%",
+    "5 Years": "20%",
+    "3 Years": "9%",
+    "TTM": "-12%"
+   },
+   "Compounded Profit Growth": {
+    "10 Years": "%",
+    "5 Years": "20%",
+    "3 Years": "16%",
+    "TTM": "26%"
+   },
+   "Stock Price CAGR": {
+    "10 Years": "%",
+    "5 Years": "%",
+    "3 Years": "32%",
+    "1 Year": "28%"
+   },
+   "Return on Equity": {
+    "10 Years": "%",
+    "5 Years": "6%",
+    "3 Years": "6%",
+    "Last Year": "5%"
+   }
+  }
+ }
+}

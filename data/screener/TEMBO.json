@@ -1,0 +1,1025 @@
+{
+ "symbol": "TEMBO",
+ "url": "https://www.screener.in/company/TEMBO/",
+ "fetched_at": "2026-10-13T00:06:36.620Z",
+ "status": "ok",
+ "data": {
+  "analysis": {
+   "pros": [
+    "Company is expected to give good quarter",
+    "Company has delivered good profit growth of 92.9% CAGR over last 5 years",
+    "Company has a good return on equity (ROE) track record: 3 Years ROE 26.4%",
+    "Promoter holding has increased by 2.66% over last quarter.",
+    "Company's median sales growth is 37.8% of last 10 years"
+   ],
+   "cons": [
+    "Promoters have pledged 40.6% of their holding.",
+    "Debtor days have increased from 52.2 to 75.5 days.",
+    "Promoter holding has decreased over last 3 years: -16.4%"
+   ]
+  },
+  "quarters": {
+   "headers": [
+    "Jun 2023",
+    "Sep 2023",
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Sales": {
+     "Jun 2023": 80,
+     "Sep 2023": 109,
+     "Dec 2023": 113,
+     "Mar 2024": 131,
+     "Jun 2024": 128,
+     "Sep 2024": 164,
+     "Dec 2024": 135,
+     "Mar 2025": 218,
+     "Jun 2025": 230,
+     "Sep 2025": 224,
+     "Dec 2025": 232,
+     "Mar 2026": 342,
+     "Jun 2026": 263
+    },
+    "Expenses": {
+     "Jun 2023": 76,
+     "Sep 2023": 101,
+     "Dec 2023": 108,
+     "Mar 2024": 128,
+     "Jun 2024": 120,
+     "Sep 2024": 149,
+     "Dec 2024": 121,
+     "Mar 2025": 193,
+     "Jun 2025": 206,
+     "Sep 2025": 198,
+     "Dec 2025": 197,
+     "Mar 2026": 303,
+     "Jun 2026": 218
+    },
+    "Operating Profit": {
+     "Jun 2023": 4,
+     "Sep 2023": 8,
+     "Dec 2023": 5,
+     "Mar 2024": 3,
+     "Jun 2024": 8,
+     "Sep 2024": 15,
+     "Dec 2024": 14,
+     "Mar 2025": 25,
+     "Jun 2025": 25,
+     "Sep 2025": 26,
+     "Dec 2025": 35,
+     "Mar 2026": 39,
+     "Jun 2026": 46
+    },
+    "OPM %": {
+     "Jun 2023": "4.8%",
+     "Sep 2023": "7%",
+     "Dec 2023": "4.2%",
+     "Mar 2024": "2.1%",
+     "Jun 2024": "7%",
+     "Sep 2024": "9%",
+     "Dec 2024": "11%",
+     "Mar 2025": "12%",
+     "Jun 2025": "11%",
+     "Sep 2025": "12%",
+     "Dec 2025": "15%",
+     "Mar 2026": "11%",
+     "Jun 2026": "17%"
+    },
+    "Other Income": {
+     "Jun 2023": 0,
+     "Sep 2023": 0,
+     "Dec 2023": 3,
+     "Mar 2024": 4,
+     "Jun 2024": 1,
+     "Sep 2024": 9,
+     "Dec 2024": 1,
+     "Mar 2025": 2,
+     "Jun 2025": 0,
+     "Sep 2025": 3,
+     "Dec 2025": 2,
+     "Mar 2026": 6,
+     "Jun 2026": 4
+    },
+    "Interest": {
+     "Jun 2023": 1,
+     "Sep 2023": 1,
+     "Dec 2023": 1,
+     "Mar 2024": 2,
+     "Jun 2024": 2,
+     "Sep 2024": 4,
+     "Dec 2024": 5,
+     "Mar 2025": 6,
+     "Jun 2025": 5,
+     "Sep 2025": 6,
+     "Dec 2025": 6,
+     "Mar 2026": 8,
+     "Jun 2026": 6
+    },
+    "Depreciation": {
+     "Jun 2023": 1,
+     "Sep 2023": 1,
+     "Dec 2023": 1,
+     "Mar 2024": 1,
+     "Jun 2024": 1,
+     "Sep 2024": 1,
+     "Dec 2024": 1,
+     "Mar 2025": 0,
+     "Jun 2025": 1,
+     "Sep 2025": 1,
+     "Dec 2025": 3,
+     "Mar 2026": 2,
+     "Jun 2026": 3
+    },
+    "Profit before tax": {
+     "Jun 2023": 2,
+     "Sep 2023": 6,
+     "Dec 2023": 6,
+     "Mar 2024": 4,
+     "Jun 2024": 7,
+     "Sep 2024": 19,
+     "Dec 2024": 10,
+     "Mar 2025": 20,
+     "Jun 2025": 19,
+     "Sep 2025": 23,
+     "Dec 2025": 28,
+     "Mar 2026": 34,
+     "Jun 2026": 41
+    },
+    "Tax %": {
+     "Jun 2023": "25%",
+     "Sep 2023": "26%",
+     "Dec 2023": "25%",
+     "Mar 2024": "26%",
+     "Jun 2024": "26%",
+     "Sep 2024": "26%",
+     "Dec 2024": "23%",
+     "Mar 2025": "33%",
+     "Jun 2025": "24%",
+     "Sep 2025": "27%",
+     "Dec 2025": "25%",
+     "Mar 2026": "24%",
+     "Jun 2026": "29%"
+    },
+    "Net Profit": {
+     "Jun 2023": 2,
+     "Sep 2023": 5,
+     "Dec 2023": 4,
+     "Mar 2024": 3,
+     "Jun 2024": 5,
+     "Sep 2024": 14,
+     "Dec 2024": 8,
+     "Mar 2025": 13,
+     "Jun 2025": 15,
+     "Sep 2025": 17,
+     "Dec 2025": 21,
+     "Mar 2026": 26,
+     "Jun 2026": 29
+    },
+    "EPS in Rs": {
+     "Jun 2023": 0.15,
+     "Sep 2023": 0.43,
+     "Dec 2023": 0.39,
+     "Mar 2024": 0.28,
+     "Jun 2024": 0.48,
+     "Sep 2024": 1.26,
+     "Dec 2024": 0.71,
+     "Mar 2025": 0.87,
+     "Jun 2025": 0.96,
+     "Sep 2025": 1.07,
+     "Dec 2025": 1.15,
+     "Mar 2026": 1.38,
+     "Jun 2026": 1.58
+    }
+   }
+  },
+  "profitLoss": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "TTM"
+   ],
+   "data": {
+    "Sales": {
+     "Mar 2015": 37,
+     "Mar 2016": 47,
+     "Mar 2017": 51,
+     "Mar 2018": 62,
+     "Mar 2019": 62,
+     "Mar 2020": 79,
+     "Mar 2021": 103,
+     "Mar 2022": 173,
+     "Mar 2023": 249,
+     "Mar 2024": 439,
+     "Mar 2025": 655,
+     "Mar 2026": 1028,
+     "TTM": 1061
+    },
+    "Expenses": {
+     "Mar 2015": 36,
+     "Mar 2016": 44,
+     "Mar 2017": 48,
+     "Mar 2018": 58,
+     "Mar 2019": 56,
+     "Mar 2020": 73,
+     "Mar 2021": 95,
+     "Mar 2022": 165,
+     "Mar 2023": 236,
+     "Mar 2024": 413,
+     "Mar 2025": 583,
+     "Mar 2026": 904,
+     "TTM": 916
+    },
+    "Operating Profit": {
+     "Mar 2015": 2,
+     "Mar 2016": 2,
+     "Mar 2017": 3,
+     "Mar 2018": 4,
+     "Mar 2019": 5,
+     "Mar 2020": 6,
+     "Mar 2021": 8,
+     "Mar 2022": 8,
+     "Mar 2023": 13,
+     "Mar 2024": 25,
+     "Mar 2025": 72,
+     "Mar 2026": 124,
+     "TTM": 145
+    },
+    "OPM %": {
+     "Mar 2015": "4.3%",
+     "Mar 2016": "5%",
+     "Mar 2017": "6%",
+     "Mar 2018": "7%",
+     "Mar 2019": "8%",
+     "Mar 2020": "8%",
+     "Mar 2021": "8%",
+     "Mar 2022": "4.7%",
+     "Mar 2023": "5%",
+     "Mar 2024": "6%",
+     "Mar 2025": "11%",
+     "Mar 2026": "12%",
+     "TTM": "14%"
+    },
+    "Other Income": {
+     "Mar 2015": 0,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 0,
+     "Mar 2019": 0,
+     "Mar 2020": 0,
+     "Mar 2021": 0,
+     "Mar 2022": 2,
+     "Mar 2023": 0,
+     "Mar 2024": 1,
+     "Mar 2025": 4,
+     "Mar 2026": 12,
+     "TTM": 15
+    },
+    "Interest": {
+     "Mar 2015": 1,
+     "Mar 2016": 1,
+     "Mar 2017": 1,
+     "Mar 2018": 2,
+     "Mar 2019": 2,
+     "Mar 2020": 2,
+     "Mar 2021": 2,
+     "Mar 2022": 4,
+     "Mar 2023": 3,
+     "Mar 2024": 5,
+     "Mar 2025": 17,
+     "Mar 2026": 25,
+     "TTM": 26
+    },
+    "Depreciation": {
+     "Mar 2015": 0,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 1,
+     "Mar 2019": 1,
+     "Mar 2020": 1,
+     "Mar 2021": 2,
+     "Mar 2022": 2,
+     "Mar 2023": 3,
+     "Mar 2024": 3,
+     "Mar 2025": 2,
+     "Mar 2026": 7,
+     "TTM": 9
+    },
+    "Profit before tax": {
+     "Mar 2015": 1,
+     "Mar 2016": 1,
+     "Mar 2017": 1,
+     "Mar 2018": 2,
+     "Mar 2019": 3,
+     "Mar 2020": 3,
+     "Mar 2021": 4,
+     "Mar 2022": 5,
+     "Mar 2023": 8,
+     "Mar 2024": 19,
+     "Mar 2025": 57,
+     "Mar 2026": 104,
+     "TTM": 126
+    },
+    "Tax %": {
+     "Mar 2015": "30%",
+     "Mar 2016": "32%",
+     "Mar 2017": "33%",
+     "Mar 2018": "27%",
+     "Mar 2019": "29%",
+     "Mar 2020": "27%",
+     "Mar 2021": "28%",
+     "Mar 2022": "25%",
+     "Mar 2023": "26%",
+     "Mar 2024": "25%",
+     "Mar 2025": "28%",
+     "Mar 2026": "25%"
+    },
+    "Net Profit": {
+     "Mar 2015": 0,
+     "Mar 2016": 1,
+     "Mar 2017": 1,
+     "Mar 2018": 1,
+     "Mar 2019": 2,
+     "Mar 2020": 2,
+     "Mar 2021": 3,
+     "Mar 2022": 3,
+     "Mar 2023": 6,
+     "Mar 2024": 14,
+     "Mar 2025": 41,
+     "Mar 2026": 78,
+     "TTM": 93
+    },
+    "EPS in Rs": {
+     "Mar 2015": 0.07,
+     "Mar 2016": 0.14,
+     "Mar 2017": 0.18,
+     "Mar 2018": 0.11,
+     "Mar 2019": 0.15,
+     "Mar 2020": 0.18,
+     "Mar 2021": 0.21,
+     "Mar 2022": 0.25,
+     "Mar 2023": 0.52,
+     "Mar 2024": 1.25,
+     "Mar 2025": 2.63,
+     "Mar 2026": 4.22,
+     "TTM": 5.18
+    },
+    "Dividend Payout %": {
+     "Mar 2015": "0%",
+     "Mar 2016": "0%",
+     "Mar 2017": "0%",
+     "Mar 2018": "0%",
+     "Mar 2019": "0%",
+     "Mar 2020": "31%",
+     "Mar 2021": "34%",
+     "Mar 2022": "0%",
+     "Mar 2023": "29%",
+     "Mar 2024": "8%",
+     "Mar 2025": "4%",
+     "Mar 2026": "0%"
+    }
+   }
+  },
+  "balanceSheet": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Equity Capital": {
+     "Mar 2015": 2,
+     "Mar 2016": 2,
+     "Mar 2017": 2,
+     "Mar 2018": 4,
+     "Mar 2019": 5,
+     "Mar 2020": 5,
+     "Mar 2021": 10,
+     "Mar 2022": 10,
+     "Mar 2023": 11,
+     "Mar 2024": 11,
+     "Mar 2025": 15,
+     "Mar 2026": 19
+    },
+    "Reserves": {
+     "Mar 2015": 1,
+     "Mar 2016": 2,
+     "Mar 2017": 3,
+     "Mar 2018": 4,
+     "Mar 2019": 14,
+     "Mar 2020": 16,
+     "Mar 2021": 13,
+     "Mar 2022": 15,
+     "Mar 2023": 29,
+     "Mar 2024": 55,
+     "Mar 2025": 186,
+     "Mar 2026": 411
+    },
+    "Borrowings": {
+     "Mar 2015": 7,
+     "Mar 2016": 9,
+     "Mar 2017": 12,
+     "Mar 2018": 20,
+     "Mar 2019": 11,
+     "Mar 2020": 16,
+     "Mar 2021": 35,
+     "Mar 2022": 40,
+     "Mar 2023": 42,
+     "Mar 2024": 48,
+     "Mar 2025": 235,
+     "Mar 2026": 233
+    },
+    "Other Liabilities": {
+     "Mar 2015": 8,
+     "Mar 2016": 3,
+     "Mar 2017": 7,
+     "Mar 2018": 10,
+     "Mar 2019": 9,
+     "Mar 2020": 13,
+     "Mar 2021": 21,
+     "Mar 2022": 25,
+     "Mar 2023": 26,
+     "Mar 2024": 46,
+     "Mar 2025": 65,
+     "Mar 2026": 386
+    },
+    "Total Liabilities": {
+     "Mar 2015": 18,
+     "Mar 2016": 16,
+     "Mar 2017": 24,
+     "Mar 2018": 37,
+     "Mar 2019": 38,
+     "Mar 2020": 50,
+     "Mar 2021": 80,
+     "Mar 2022": 90,
+     "Mar 2023": 109,
+     "Mar 2024": 160,
+     "Mar 2025": 502,
+     "Mar 2026": 1049
+    },
+    "Fixed Assets": {
+     "Mar 2015": 2,
+     "Mar 2016": 3,
+     "Mar 2017": 4,
+     "Mar 2018": 4,
+     "Mar 2019": 5,
+     "Mar 2020": 7,
+     "Mar 2021": 17,
+     "Mar 2022": 20,
+     "Mar 2023": 22,
+     "Mar 2024": 22,
+     "Mar 2025": 26,
+     "Mar 2026": 109
+    },
+    "CWIP": {
+     "Mar 2015": 0,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 0,
+     "Mar 2019": 0,
+     "Mar 2020": 0,
+     "Mar 2021": 0,
+     "Mar 2022": 0,
+     "Mar 2023": 3,
+     "Mar 2024": 8,
+     "Mar 2025": 59,
+     "Mar 2026": 0
+    },
+    "Investments": {
+     "Mar 2015": 1,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 0,
+     "Mar 2019": 0,
+     "Mar 2020": 0,
+     "Mar 2021": 1,
+     "Mar 2022": 1,
+     "Mar 2023": 1,
+     "Mar 2024": 0,
+     "Mar 2025": 11,
+     "Mar 2026": 132
+    },
+    "Other Assets": {
+     "Mar 2015": 15,
+     "Mar 2016": 13,
+     "Mar 2017": 20,
+     "Mar 2018": 33,
+     "Mar 2019": 33,
+     "Mar 2020": 43,
+     "Mar 2021": 61,
+     "Mar 2022": 69,
+     "Mar 2023": 82,
+     "Mar 2024": 130,
+     "Mar 2025": 405,
+     "Mar 2026": 808
+    },
+    "Total Assets": {
+     "Mar 2015": 18,
+     "Mar 2016": 16,
+     "Mar 2017": 24,
+     "Mar 2018": 37,
+     "Mar 2019": 38,
+     "Mar 2020": 50,
+     "Mar 2021": 80,
+     "Mar 2022": 90,
+     "Mar 2023": 109,
+     "Mar 2024": 160,
+     "Mar 2025": 502,
+     "Mar 2026": 1049
+    }
+   }
+  },
+  "cashFlow": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Cash from Operating Activity": {
+     "Mar 2015": 0,
+     "Mar 2016": -1,
+     "Mar 2017": 0,
+     "Mar 2018": -5,
+     "Mar 2019": 5,
+     "Mar 2020": 0,
+     "Mar 2021": -3,
+     "Mar 2022": 3,
+     "Mar 2023": 2,
+     "Mar 2024": 32,
+     "Mar 2025": -99
+    },
+    "Cash from Investing Activity": {
+     "Mar 2015": -1,
+     "Mar 2016": 0,
+     "Mar 2017": -1,
+     "Mar 2018": -1,
+     "Mar 2019": -2,
+     "Mar 2020": -3,
+     "Mar 2021": -12,
+     "Mar 2022": -5,
+     "Mar 2023": -7,
+     "Mar 2024": -40,
+     "Mar 2025": -167
+    },
+    "Cash from Financing Activity": {
+     "Mar 2015": 1,
+     "Mar 2016": 1,
+     "Mar 2017": 2,
+     "Mar 2018": 7,
+     "Mar 2019": -3,
+     "Mar 2020": 4,
+     "Mar 2021": 15,
+     "Mar 2022": 2,
+     "Mar 2023": 6,
+     "Mar 2024": 8,
+     "Mar 2025": 268
+    },
+    "Net Cash Flow": {
+     "Mar 2015": 0,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 1,
+     "Mar 2019": 0,
+     "Mar 2020": 1,
+     "Mar 2021": 0,
+     "Mar 2022": 0,
+     "Mar 2023": 0,
+     "Mar 2024": 0,
+     "Mar 2025": 1
+    },
+    "Free Cash Flow": {
+     "Mar 2015": 0,
+     "Mar 2016": -2,
+     "Mar 2017": -2,
+     "Mar 2018": -7,
+     "Mar 2019": 3,
+     "Mar 2020": -3,
+     "Mar 2021": -14,
+     "Mar 2022": -2,
+     "Mar 2023": -5,
+     "Mar 2024": 24,
+     "Mar 2025": -156
+    },
+    "CFO/OP": {
+     "Mar 2015": "4%",
+     "Mar 2016": "-18%",
+     "Mar 2017": "14%",
+     "Mar 2018": "-104%",
+     "Mar 2019": "103%",
+     "Mar 2020": "13%",
+     "Mar 2021": "-31%",
+     "Mar 2022": "59%",
+     "Mar 2023": "26%",
+     "Mar 2024": "134%",
+     "Mar 2025": "-128%"
+    }
+   }
+  },
+  "ratios": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Debtor Days": {
+     "Mar 2015": 103,
+     "Mar 2016": 76,
+     "Mar 2017": 82,
+     "Mar 2018": 123,
+     "Mar 2019": 101,
+     "Mar 2020": 94,
+     "Mar 2021": 108,
+     "Mar 2022": 57,
+     "Mar 2023": 34,
+     "Mar 2024": 26,
+     "Mar 2025": 56,
+     "Mar 2026": 75
+    },
+    "Inventory Days": {
+     "Mar 2015": 18,
+     "Mar 2016": 9,
+     "Mar 2017": 48,
+     "Mar 2018": 59,
+     "Mar 2019": 72,
+     "Mar 2020": 87,
+     "Mar 2021": 94,
+     "Mar 2022": 72,
+     "Mar 2023": 59,
+     "Mar 2024": 42,
+     "Mar 2025": 72,
+     "Mar 2026": 115
+    },
+    "Days Payable": {
+     "Mar 2015": 77,
+     "Mar 2016": 20,
+     "Mar 2017": 63,
+     "Mar 2018": 72,
+     "Mar 2019": 65,
+     "Mar 2020": 74,
+     "Mar 2021": 81,
+     "Mar 2022": 44,
+     "Mar 2023": 22,
+     "Mar 2024": 35,
+     "Mar 2025": 29,
+     "Mar 2026": 74
+    },
+    "Cash Conversion Cycle": {
+     "Mar 2015": 44,
+     "Mar 2016": 65,
+     "Mar 2017": 67,
+     "Mar 2018": 110,
+     "Mar 2019": 108,
+     "Mar 2020": 107,
+     "Mar 2021": 121,
+     "Mar 2022": 85,
+     "Mar 2023": 71,
+     "Mar 2024": 33,
+     "Mar 2025": 98,
+     "Mar 2026": 116
+    },
+    "Working Capital Days": {
+     "Mar 2015": 72,
+     "Mar 2016": 77,
+     "Mar 2017": 10,
+     "Mar 2018": 39,
+     "Mar 2019": 76,
+     "Mar 2020": 74,
+     "Mar 2021": 62,
+     "Mar 2022": 49,
+     "Mar 2023": 20,
+     "Mar 2024": 22,
+     "Mar 2025": 38,
+     "Mar 2026": 49
+    },
+    "ROCE %": {
+     "Mar 2015": "16%",
+     "Mar 2016": "18%",
+     "Mar 2017": "20%",
+     "Mar 2018": "18%",
+     "Mar 2019": "16%",
+     "Mar 2020": "15%",
+     "Mar 2021": "13%",
+     "Mar 2022": "11%",
+     "Mar 2023": "15%",
+     "Mar 2024": "24%",
+     "Mar 2025": "27%",
+     "Mar 2026": "24%"
+    }
+   }
+  },
+  "shareholding": {
+   "headers": [
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026",
+    "Jul 2026",
+    "",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "Jul 2026"
+   ],
+   "data": {
+    "Promoters": {
+     "Dec 2023": "72.77%",
+     "Mar 2024": "72.77%",
+     "Jun 2024": "72.77%",
+     "Sep 2024": "72.77%",
+     "Dec 2024": "55.43%",
+     "Mar 2025": "55.41%",
+     "Jun 2025": "43.62%",
+     "Sep 2025": "36.38%",
+     "Dec 2025": "39.04%"
+    },
+    "FIIs": {
+     "Dec 2023": "0.00%",
+     "Mar 2024": "0.00%",
+     "Jun 2024": "0.00%",
+     "Sep 2024": "0.00%",
+     "Dec 2024": "1.94%",
+     "Mar 2025": "1.64%",
+     "Jun 2025": "0.01%",
+     "Sep 2025": "8.58%",
+     "Dec 2025": "8.25%"
+    },
+    "DIIs": {
+     "Dec 2023": "0.00%",
+     "Mar 2024": "0.00%",
+     "Jun 2024": "0.52%",
+     "Sep 2024": "2.50%",
+     "Dec 2024": "0.00%",
+     "Mar 2025": "0.00%",
+     "Jun 2025": "0.00%",
+     "Sep 2025": "0.95%",
+     "Dec 2025": "1.56%"
+    },
+    "Public": {
+     "Dec 2023": "27.23%",
+     "Mar 2024": "27.24%",
+     "Jun 2024": "26.71%",
+     "Sep 2024": "24.73%",
+     "Dec 2024": "42.62%",
+     "Mar 2025": "42.95%",
+     "Jun 2025": "56.37%",
+     "Sep 2025": "54.09%",
+     "Dec 2025": "51.15%"
+    },
+    "No. of Shareholders": {
+     "Dec 2023": 87,
+     "Mar 2024": 70,
+     "Jun 2024": 176,
+     "Sep 2024": 1420,
+     "Dec 2024": 3816,
+     "Mar 2025": 6029,
+     "Jun 2025": 19007,
+     "Sep 2025": 17469,
+     "Dec 2025": 18491
+    }
+   }
+  },
+  "documents": {
+   "announcements": [
+    {
+     "title": "Resignation",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/TEMBO_09102026160924_Intimation_to_NSE_Resignation_of_CS1_SD.pdf"
+    },
+    {
+     "title": "Updates",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/TEMBO_08102026110730_Intimation_to_nse-tembo__2__SD.pdf"
+    },
+    {
+     "title": "Shareholders meeting",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/TEMBO_01102026162552_Voting_Results_and_Scrutinizer_Report-SD.pdf"
+    },
+    {
+     "title": "Updates",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/TEMBO_30092026201553_Announcement_of_Credit_Rating_Agency_sd.pdf"
+    },
+    {
+     "title": "Shareholders meeting",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/TEMBO_30092026172839_Outcome_of_AGM_SD.pdf"
+    }
+   ],
+   "annualReports": [
+    {
+     "year": "Annual Report 2026",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_31977_TEMBO_2025_2026_A_144747826_08092026222537.pdf"
+    },
+    {
+     "year": "Annual Report 2025",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_29207_TEMBO_2024_2025_A_3670922_08122025180509.pdf"
+    },
+    {
+     "year": "Annual Report 2024",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_26203_TEMBO_2023_2024_08092024162121.pdf"
+    },
+    {
+     "year": "Annual Report 2023",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_23971_TEMBO_2022_2023_30112023104614_11302023110000.zip"
+    },
+    {
+     "year": "Annual Report 2022",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_20121_TEMBO_2021_2022_28062022140335_06282022150002.zip"
+    },
+    {
+     "year": "Annual Report 2021",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_19847_TEMBO_2020_2021_01122021144749_12012021150003.zip"
+    }
+   ],
+   "creditRatings": [
+    {
+     "title": "Rating update",
+     "date": "29 Sep",
+     "source": "care",
+     "link": "https://www.careratings.com/upload/CompanyFiles/PR/202609120944_Tembo_Global_Industries_Limited.pdf"
+    },
+    {
+     "title": "Rating update",
+     "date": "3 Jul",
+     "source": "infomerics",
+     "link": "https://www.infomerics.com/admin/uploads/Pr-Tembo-Glo03Jul26.pdf"
+    },
+    {
+     "title": "Rating update",
+     "date": "3 Oct 2025",
+     "source": "care",
+     "link": "https://www.careratings.com/upload/CompanyFiles/PR/202510141038_Tembo_Global_Industries_Limited.pdf"
+    },
+    {
+     "title": "Rating update",
+     "date": "4 Jul 2024",
+     "source": "care",
+     "link": "https://www.careratings.com/upload/CompanyFiles/PR/202407130740_Tembo_Global_Industries_Limited.pdf"
+    },
+    {
+     "title": "Rating update",
+     "date": "9 May 2023",
+     "source": "care",
+     "link": "https://www.careratings.com/upload/CompanyFiles/PR/202305120521_Tembo_Global_Industries_Limited.pdf"
+    },
+    {
+     "title": "Rating update",
+     "date": "30 Nov 2019",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/Saketh_Exim_Limited_November_30_2019_RR.html"
+    }
+   ],
+   "concalls": [
+    {
+     "month": "Aug 2026",
+     "transcript": "https://nsearchives.nseindia.com/corporate/TEMBO_25082026171822_Transcriptfinal_sd.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_18082026105620_Tembo_global_presentation_Q1_FY27_SD.pdf",
+     "recording": "https://tembo.in/wp-content/uploads/2026/08/Listen-to-concall-%E2%80%93-Q1FY27-%E2%80%93-August-19-2026.mp3"
+    },
+    {
+     "month": "Jun 2026",
+     "transcript": "https://nsearchives.nseindia.com/corporate/TEMBO_11062026172927_Transcript_of_concall_sd.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_28052026083648_Tembo_global_-presentation-sd280526.pdf",
+     "recording": "https://tembo.in/wp-content/uploads/2026/06/Concall-Tembo-Global-Industries-Ltd-05062026.mp3"
+    },
+    {
+     "month": "Feb 2026",
+     "transcript": "https://nsearchives.nseindia.com/corporate/TEMBO_11022026150819_Announucement_transcript_sd.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_05022026161533_Temboglobalpresentationsigned.pdf",
+     "recording": "https://youtu.be/aBE7dTG5jac"
+    },
+    {
+     "month": "Nov 2025",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_18112025150413_TemboInvestorpre.pdf"
+    },
+    {
+     "month": "Aug 2025",
+     "transcript": "https://nsearchives.nseindia.com/corporate/TEMBO_20082025164421_concallscript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_17082025122106_ilovepdf.pdf",
+     "recording": "https://tembo.in/wp-content/uploads/2025/08/Investor-Concall.mp3"
+    },
+    {
+     "month": "May 2025",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_30052025151211_TGIL_Investor_Presentation.pdf"
+    },
+    {
+     "month": "Feb 2025",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_14022025152941_ppt.pdf"
+    },
+    {
+     "month": "Oct 2024",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_28102024182103_Presentation.pdf"
+    },
+    {
+     "month": "Sep 2024",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_02092024102245_Invetor.pdf"
+    },
+    {
+     "month": "Sep 2024",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_02092024125905_Invetor.pdf"
+    },
+    {
+     "month": "Jun 2024",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_04062024143210_Investor.pdf"
+    },
+    {
+     "month": "Jan 2024",
+     "ppt": "https://nsearchives.nseindia.com/corporate/TEMBO_08012024134155_investor_presentation.pdf"
+    }
+   ]
+  },
+  "CAGRs": {
+   "Compounded Sales Growth": {
+    "10 Years": "36%",
+    "5 Years": "58%",
+    "3 Years": "60%",
+    "TTM": "42%"
+   },
+   "Compounded Profit Growth": {
+    "10 Years": "59%",
+    "5 Years": "93%",
+    "3 Years": "138%",
+    "TTM": "85%"
+   },
+   "Stock Price CAGR": {
+    "10 Years": "%",
+    "5 Years": "13%",
+    "3 Years": "33%",
+    "1 Year": "-4%"
+   },
+   "Return on Equity": {
+    "10 Years": "24%",
+    "5 Years": "25%",
+    "3 Years": "26%",
+    "Last Year": "25%"
+   }
+  }
+ }
+}
