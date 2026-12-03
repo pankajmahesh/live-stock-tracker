@@ -52,7 +52,12 @@ export default function LiveSystemStatus() {
       setJobs(live.jobs || []);
       setMetrics(live.metrics || []);
       if (actRes.ok) setActivity((await actRes.json()).events || []);
-      setSystemRunning(health.backend === 'ok' && health.ollama === 'ok');
+      // Gemini is the deployed AI provider; Ollama is only required for a
+      // local-model installation. Treat either configured provider as online.
+      setSystemRunning(
+        health.backend === 'ok' &&
+        (health.ai === 'configured' || health.ollama === 'ok')
+      );
       setLastUpdate(new Date().toLocaleTimeString());
       setError('');
     } catch (err: any) {
