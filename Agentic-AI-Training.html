@@ -1,0 +1,833 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Agentic AI Training</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: a syllabus rail of six phase nodes joined by a line, like the nodes and edges of a graph, beside one working pane: goal, watch list, quiz, build check. */
+:root {
+  --bg: #ECEFF4;
+  --surface: #FFFFFF;
+  --surface-2: #F3F5F9;
+  --ink: #111A25;
+  --ink-2: #485568;
+  --line: #D2D9E3;
+  --accent: #2F4BD8;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #E4E9FC;
+  --good: #18794A;
+  --good-soft: #DCF2E5;
+  --bad: #B3261E;
+  --bad-soft: #FBE3E0;
+  --head: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0D131B;
+    --surface: #151D28;
+    --surface-2: #1B2531;
+    --ink: #E8EEF5;
+    --ink-2: #9CA9BA;
+    --line: #27323F;
+    --accent: #8FA3FF;
+    --accent-ink: #0D131B;
+    --accent-soft: #1E2A52;
+    --good: #5CC38D;
+    --good-soft: #163526;
+    --bad: #FF8F86;
+    --bad-soft: #3B1B19;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0D131B;
+  --surface: #151D28;
+  --surface-2: #1B2531;
+  --ink: #E8EEF5;
+  --ink-2: #9CA9BA;
+  --line: #27323F;
+  --accent: #8FA3FF;
+  --accent-ink: #0D131B;
+  --accent-soft: #1E2A52;
+  --good: #5CC38D;
+  --good-soft: #163526;
+  --bad: #FF8F86;
+  --bad-soft: #3B1B19;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.app {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+
+/* Top bar */
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding-bottom: 22px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--line);
+}
+.brand { min-width: 0; }
+.brand h1 {
+  margin: 0;
+  font: 700 clamp(1.7rem, 3.4vw, 2.3rem)/1.08 var(--head);
+  letter-spacing: -0.02em;
+}
+.brand p { margin: 8px 0 0; color: var(--ink-2); max-width: 56ch; }
+.meter { width: min(100%, 280px); }
+.meter-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  font: 500 12px var(--mono);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.segs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.seg { height: 6px; border-radius: 3px; background: var(--line); }
+.seg.on { background: var(--good); }
+
+/* Layout */
+.layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 44px; align-items: start; }
+.rail { position: sticky; top: 16px; }
+.rail ol { list-style: none; margin: 0; padding: 0; }
+.rail li { position: relative; }
+.rail li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 38px;
+  bottom: -10px;
+  width: 2px;
+  background: var(--line);
+}
+.phase {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  padding: 10px 6px 10px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.node {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  background: var(--bg);
+  color: var(--ink-2);
+  font: 600 12px var(--mono);
+}
+.node svg { width: 14px; height: 14px; }
+.ptext { display: grid; align-content: center; min-width: 0; }
+.pname { font: 600 15px/1.25 var(--head); }
+.psub { font-size: 12.5px; color: var(--ink-2); }
+.phase:hover .pname { color: var(--accent); }
+.phase.active .node { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.phase.active .pname { color: var(--accent); }
+.phase.passed .node { border-color: var(--good); background: var(--good); color: var(--surface); }
+.rail li:has(.passed):not(:last-child)::before { background: var(--good); }
+
+/* Main pane */
+main { min-width: 0; }
+.eyebrow {
+  font: 500 12px var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.head h2 {
+  margin: 8px 0 10px;
+  font: 700 clamp(1.5rem, 3vw, 2rem)/1.15 var(--head);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.goal { margin: 0; color: var(--ink-2); max-width: 62ch; }
+.sec { margin-top: 38px; }
+.sec h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  font: 600 1.1rem var(--head);
+}
+.tag {
+  padding: 2px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: 500 11px var(--mono);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* Resources */
+.res {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 16px;
+  align-items: center;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+}
+.res + .res { margin-top: 8px; }
+.res:hover { border-color: var(--accent); }
+.res .t { font-weight: 600; overflow-wrap: anywhere; }
+.res .m { font: 500 12px var(--mono); color: var(--ink-2); }
+.res .f { font-size: 14px; color: var(--ink-2); }
+.res .stack { display: grid; gap: 2px; min-width: 0; }
+.open {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+.open svg { width: 14px; height: 14px; }
+
+/* Quiz */
+.card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.card p { margin: 0 0 14px; }
+.qhead {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  font: 500 12px var(--mono);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.qbar { height: 4px; margin-bottom: 20px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.qbar span { display: block; height: 100%; background: var(--accent); }
+.q { margin: 0; font: 600 1.2rem/1.35 var(--head); text-wrap: balance; }
+.opts { display: grid; gap: 8px; margin-top: 18px; }
+.opt {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-2);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.opt .k {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font: 600 12px var(--mono);
+}
+.opt:hover:not([aria-disabled="true"]) { border-color: var(--accent); }
+.opt[aria-disabled="true"] { cursor: default; }
+.opt.correct { border-color: var(--good); background: var(--good-soft); }
+.opt.correct .k { border-color: var(--good); background: var(--good); color: var(--surface); }
+.opt.wrong { border-color: var(--bad); background: var(--bad-soft); }
+.opt.wrong .k { border-color: var(--bad); background: var(--bad); color: var(--surface); }
+.why {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+}
+.why strong { display: block; margin-bottom: 2px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.btn {
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 14px var(--body);
+  cursor: pointer;
+}
+.btn:hover { border-color: var(--accent); }
+.btn.primary { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { filter: brightness(1.06); }
+.hint { margin: 14px 0 0; font-size: 13px; color: var(--ink-2); }
+
+/* Result */
+.score { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 6px; }
+.score b { font: 700 clamp(2.4rem, 7vw, 3.2rem)/1 var(--head); letter-spacing: -0.03em; }
+.score span { font: 500 13px var(--mono); letter-spacing: 0.05em; text-transform: uppercase; }
+.score .ok { color: var(--good); }
+.score .no { color: var(--bad); }
+.review { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 8px; }
+.rv { padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); }
+.rv .row { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; align-items: start; }
+.rv svg { width: 18px; height: 18px; margin-top: 2px; }
+.rv.right svg { color: var(--good); }
+.rv.miss svg { color: var(--bad); }
+.rv .detail { margin: 8px 0 0 30px; font-size: 14px; color: var(--ink-2); }
+.rv .detail b { color: var(--ink); }
+
+/* Build check */
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.checks label {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  cursor: pointer;
+}
+.checks input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--accent); }
+.foot { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-2); }
+.foot p { margin: 0 0 6px; max-width: 70ch; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .rail { position: static; overflow-x: auto; padding-bottom: 6px; }
+  .rail ol { display: flex; gap: 8px; }
+  .rail li { flex: 0 0 auto; }
+  .rail li::before { display: none; }
+  .phase {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: auto;
+    padding: 8px 14px 8px 8px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    white-space: nowrap;
+  }
+  .phase.active { border-color: var(--accent); }
+  .psub { display: none; }
+  .card { padding: 18px 16px; }
+}
+@media (max-width: 520px) {
+  .res { grid-template-columns: minmax(0, 1fr); }
+  .open { justify-self: start; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <h1>Agentic AI Training</h1>
+      <p>Six phases from tool calling to a deployed agent. Watch the videos, answer ten questions per phase, then check off the build milestone.</p>
+    </div>
+    <div class="meter" role="group" aria-label="Overall progress">
+      <div class="meter-label"><span id="meterText">0 of 6 phases passed</span><span>Pass at 8 of 10</span></div>
+      <div class="segs" id="segs"></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="rail" aria-label="Phases"><ol id="rail"></ol></nav>
+    <main id="main"></main>
+  </div>
+
+  <footer class="foot">
+    <p>Progress is saved in this browser only, so it may be missing on another device or after clearing site data. Videos and courses open in a new tab. Course contents and free-tier limits change, so check each page before you rely on it.</p>
+    <p><a href="https://claude.ai/artifact/AvRNbmuy5pynmFC6H9hcuL" target="_blank" rel="noopener">Open the full learning plan</a></p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var PASS = 8;
+  var KEY = 'agentic-training-v1';
+  var ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>';
+  var CHECK = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>';
+  var CROSS = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>';
+
+  function Q(q, o, a, e) { return { q: q, o: o, a: a, e: e }; }
+
+  var PHASES = [
+    {
+      id: 1, name: 'Foundations', weeks: 'Weeks 1 to 2',
+      goal: 'Call a model through an API, run a tool-calling loop you wrote yourself, and know when an agent is the right choice and when a fixed workflow is better.',
+      resources: [
+        { title: 'Anthropic Academy: Building with the Claude API', kind: 'Course', len: 'Self-paced', url: 'https://anthropic.skilljar.com/claude-with-the-anthropic-api/287749', focus: 'Watch the tool use lessons: tool schemas, handling tool results, multi-turn tool conversations. Run the exercises on Ollama or Groq. Registration may be required.' },
+        { title: 'Building effective agents', kind: 'Article', len: 'About 20 min', url: 'https://anthropic.com/engineering/building-effective-agents', focus: 'Workflows versus agents, and why to start with the simplest solution.' }
+      ],
+      checks: [
+        'My tool loop calls a tool, returns the result and finishes',
+        'The loop has a step limit and retries with backoff',
+        'Model output is validated with Pydantic',
+        'Switching provider needs only a new base_url, key and model name'
+      ],
+      quiz: [
+        Q('A model returns a tool call. What does your code do next?', ['Nothing. The model runs the function itself.', 'Run the function, send the result back as a tool result, and call the model again.', 'Delete the message and ask again.', 'Switch to a larger model.'], 1, 'The model only requests a call with arguments. Your code runs the function, adds the result to the conversation, and calls the model again so it can use it.'),
+        Q('What does a tool schema tell the model?', ['Which GPU to use', 'The user\'s API key', 'The tool name, what it does and which arguments it accepts', 'How many tokens are left'], 2, 'A schema, usually JSON Schema, names the tool, describes it and defines its arguments. The model uses it to decide when and how to call the tool.'),
+        Q('According to Anthropic\'s guide to building effective agents, where should you start?', ['The simplest solution, often direct LLM API calls', 'The most complex multi-agent framework', 'Fine-tuning a model', 'A vector database'], 0, 'The guide recommends the simplest solution and adding complexity only when needed. Many patterns take only a few lines against the API directly.'),
+        Q('Which description fits an agent, as opposed to a workflow?', ['Steps run in a fixed order written in code', 'A single prompt with no tools', 'A scheduled script', 'The model decides its own steps and which tools to use'], 3, 'In Anthropic\'s terms, workflows follow predefined code paths, while agents let the model direct its own process and tool use.'),
+        Q('Why validate model output with Pydantic?', ['It makes the model faster', 'It catches malformed or wrongly typed output before your code uses it', 'It lowers the token price', 'It trains the model'], 1, 'Models sometimes return broken or unexpected JSON. Validation turns that into a clear error you can retry or handle.'),
+        Q('What does a step limit protect you from?', ['Slow internet', 'Large files', 'An agent that loops forever or burns through a free quota', 'A wrong Python version'], 2, 'Without a cap, a confused agent can keep calling tools and models. A limit stops the run and lets you escalate.'),
+        Q('A free provider returns HTTP 429. What should the loop do?', ['Wait with backoff and retry, or fall back to another provider', 'Crash and print the error', 'Repeat the request instantly in a tight loop', 'Delete the API key'], 0, '429 means you hit a rate limit. Backing off and retrying, or switching to a fallback provider, keeps the run alive.'),
+        Q('To move from local Ollama to Groq with the OpenAI-style client, what changes?', ['Rewrite the whole agent', 'Change the tools', 'Install a new framework', 'The base_url, API key and model name'], 3, 'Both expose the OpenAI Chat Completions format, so the code stays the same and only the endpoint, key and model change.'),
+        Q('Why build the tool loop by hand before using a framework?', ['Frameworks do not work with free models', 'You learn what the framework hides, which makes debugging much easier', 'Hand-built loops are always faster', 'Frameworks cannot call tools'], 1, 'Once you have written the loop yourself, every framework is easier to read, and you can tell whether a bug is yours or the framework\'s.'),
+        Q('A small local model keeps picking the wrong tool. What is the best first fix?', ['Remove the system prompt', 'Raise the temperature', 'Write clearer tool names and descriptions, validate arguments and retry once', 'Give it more tools'], 2, 'Small models rely heavily on tool descriptions. Clear names, validation and one retry fix most failures before you need a bigger model.')
+      ]
+    },
+    {
+      id: 2, name: 'RAG', weeks: 'Weeks 3 to 4',
+      goal: 'Build a question-answering pipeline over your own documents that returns cited answers, and measure retrieval quality instead of guessing.',
+      resources: [
+        { title: 'RAG From Scratch (freeCodeCamp, Lance Martin)', kind: 'Video', len: '2 h 33 min', url: 'https://www.youtube.com/watch?v=sVcwVQRHIc8', focus: 'Indexing, retrieval and generation first, then query translation and routing. The code repo is linked in the video description.' },
+        { title: 'Production RAG with LangChain and vector databases', kind: 'Video', len: '8 h', url: 'https://www.freecodecamp.org/news/production-rag-with-langchain-vector-databases/', focus: 'Reference only. Vector database tuning, observability, agentic and multimodal RAG. Watch just the parts you need.' }
+      ],
+      checks: [
+        'Questions return answers with their source chunks',
+        'Recall at 5 is measured on my 30 sample tickets',
+        'Hybrid search and reranking tried, with numbers before and after',
+        'Chunks carry metadata such as source id and section'
+      ],
+      quiz: [
+        Q('What problem does RAG solve?', ['Making the model run faster', 'Reducing the price of tokens', 'Giving the model information it was not trained on, at question time', 'Replacing the need for prompts'], 2, 'RAG retrieves relevant text from your own data and puts it in the prompt, so the model can answer from information it never saw in training.'),
+        Q('Which order describes a basic RAG pipeline?', ['Chunk and embed documents, retrieve relevant chunks, generate an answer from them', 'Generate an answer, then search for sources', 'Fine-tune, deploy, retrieve', 'Retrieve, chunk, embed, delete'], 0, 'You index first (chunk, embed, store), then at question time retrieve the best chunks and generate an answer from them.'),
+        Q('What is an embedding?', ['A compressed copy of the file', 'A summary written by the model', 'A list of keywords', 'A vector of numbers where similar meanings sit close together'], 3, 'Embeddings turn text into vectors so that vector search can find passages with similar meaning to the question.'),
+        Q('Why split documents into chunks?', ['Chunks are cheaper to store than text', 'Smaller passages can be retrieved precisely and fit in the model\'s context', 'The database refuses long text', 'It removes duplicates'], 1, 'A whole document is too broad to match one question and may not fit the context. Chunks let you retrieve just the relevant passage.'),
+        Q('What does hybrid search combine?', ['Two different LLMs', 'Local and cloud storage', 'Keyword search such as BM25 and vector search', 'Images and text'], 2, 'Keyword search is good at exact terms like error codes and names. Vector search is good at meaning. Combining them covers both.'),
+        Q('What does a reranker do?', ['Reorders retrieved candidates by relevance with a more precise model', 'Splits text into chunks', 'Writes the final answer', 'Compresses embeddings'], 0, 'Retrieval returns a broad set quickly. A reranker scores each candidate against the question more carefully and puts the best first.'),
+        Q('Which metric shows whether the right document was among the top k retrieved?', ['Latency', 'Temperature', 'Token count', 'Recall at k'], 3, 'Recall at k asks how often the document you expected appears in the top k results. It isolates retrieval from generation.'),
+        Q('What does the HyDE technique do?', ['Hides sensitive text', 'Has the model write a hypothetical answer and uses it to search', 'Deletes duplicate chunks', 'Encrypts embeddings'], 1, 'HyDE stands for hypothetical document embeddings. A made-up answer often sits closer to real answer passages in vector space than the short question does.'),
+        Q('Answers cite the wrong sources. What should you check first?', ['The UI colors', 'The model\'s temperature only', 'Retrieval quality, for example recall at 5', 'The Docker image size'], 2, 'If the right chunks are not retrieved, no prompt can fix the answer. Measure retrieval before you change the generator.'),
+        Q('Why store metadata such as source id and section with each chunk?', ['It lets you filter results and show citations', 'It makes embeddings smaller', 'It speeds up the model', 'It is required by Python'], 0, 'Metadata supports filtering (for example by product or date) and lets the reply cite exactly where each claim came from.')
+      ]
+    },
+    {
+      id: 3, name: 'LangChain', weeks: 'Week 5',
+      goal: 'Rebuild your RAG pipeline from LangChain components and know which parts help and which add abstraction you do not need.',
+      resources: [
+        { title: 'Build a local AI agent with tool calling and memory', kind: 'Tutorial', len: 'Tutorial', url: 'https://www.freecodecamp.org/news/how-to-build-your-own-local-ai-agent-with-tool-calling-and-memory/', focus: 'LangChain v1, Ollama and a Qwen model: create_agent, tools and an in-memory checkpointer. Use a smaller model if your RAM is tight.' },
+        { title: 'RAG From Scratch, revisit for LangChain parts', kind: 'Video', len: '2 h 33 min', url: 'https://www.youtube.com/watch?v=sVcwVQRHIc8', focus: 'Watch again for how retrievers, prompts and chains are written in LangChain. No standalone LangChain video was verified for this plan.' }
+      ],
+      checks: [
+        'My RAG pipeline rebuilt with LangChain gives the same answers as before',
+        'I can explain a retriever, a prompt template and an output parser',
+        'Package versions are pinned in requirements.txt'
+      ],
+      quiz: [
+        Q('What is LangChain mainly used for?', ['Training new models', 'Composing LLM apps from parts such as models, prompts, parsers, retrievers and tools', 'Hosting websites', 'Storing vectors only'], 1, 'LangChain provides building blocks for LLM applications and connectors to many models, vector stores and tools.'),
+        Q('What does a retriever do?', ['Stores the final answer', 'Writes prompts', 'Calls the user', 'Takes a query and returns relevant documents'], 3, 'A retriever is an interface that turns a question into a list of relevant documents, whatever store sits behind it.'),
+        Q('What is an output parser or structured output used for?', ['Turning model text into structured data your code can use', 'Making the model more creative', 'Reducing latency', 'Encrypting prompts'], 0, 'Parsers and structured output give you typed objects, such as a category and urgency, instead of free text.'),
+        Q('In LCEL, what does prompt | model | parser express?', ['Three separate programs', 'A database query', 'A chain where each step feeds its output to the next', 'A comparison of three models'], 2, 'The pipe operator composes steps so the prompt output flows into the model and then into the parser.'),
+        Q('In the Ollama tutorial, what does LangChain v1\'s create_agent handle?', ['Downloading the model', 'The tool call and response cycle until the model is done', 'Writing the README', 'Deploying to the cloud'], 1, 'You give it a model, tools and a system prompt, and it runs the call and respond loop for you.'),
+        Q('What is an in-memory checkpointer such as InMemorySaver used for?', ['Compressing embeddings', 'Logging costs', 'Choosing a model', 'Keeping short-term conversation state between turns'], 3, 'A checkpointer stores state per conversation thread, which gives the agent short-term memory across turns.'),
+        Q('Before using a local model with tools, what must you confirm?', ['That the model supports tool calling', 'That it has the most parameters', 'That it is multilingual', 'That it runs on a GPU'], 0, 'Not every model handles tool calling well. Check the model card or tags, and test with a simple tool first.'),
+        Q('When might LangChain add more abstraction than you need?', ['Never', 'When using Python', 'When a few lines of direct API code would do the job', 'When using embeddings'], 2, 'Anthropic\'s guide advises understanding the underlying code of any framework you use. If direct calls are simple, a framework may only add layers.'),
+        Q('Why pin package versions in requirements.txt?', ['It makes installs smaller', 'LangChain APIs change quickly and older tutorials can break on new versions', 'Pinning is required by Ollama', 'It speeds up the model'], 1, 'Tutorials are written against specific versions. Pinning keeps your project reproducible when the libraries change.'),
+        Q('An import fails after following an older tutorial. What do you do first?', ['Check the current docs and the package version the tutorial used', 'Reinstall the operating system', 'Switch to another language', 'Delete the project'], 0, 'Most such errors come from renamed or moved APIs. Compare the tutorial\'s version with the current documentation.')
+      ]
+    },
+    {
+      id: 4, name: 'LangGraph', weeks: 'Weeks 5 to 7',
+      goal: 'Build a stateful agent graph with branching, retries, a self-critique loop and a human approval step before any action.',
+      resources: [
+        { title: 'Learn LangGraph and build conversational AI (freeCodeCamp)', kind: 'Video', len: '3 h', url: 'https://www.freecodecamp.org/news/learn-langgraph-and-build-conversational-ai-with-python/', focus: 'The basics, five agents with exercises, design patterns, then RAG inside graphs.' },
+        { title: 'LangGraph Deep Dive: AI research agents with graphs (James Briggs)', kind: 'Video', len: 'Video', url: 'https://classcentral.com/course/youtube-langgraph-deep-dive-build-better-agents-307016', focus: 'A research agent with a RAG pipeline, custom tools, a router and a final report. Close to your capstone.' },
+        { title: 'Agentic AI using LangGraph (freeCodeCamp)', kind: 'Video', len: '24 h', url: 'https://www.freecodecamp.org/news/agentic-ai-using-langgraph-build-ai-agents-automate-workflows/', focus: 'Reference only. Human-in-the-loop, streaming, multi-agent systems and deployment.' }
+      ],
+      checks: [
+        'The triage graph routes billing, bug and how-to tickets differently',
+        'A retry counter stops revision loops after 2 tries',
+        'Checkpointing works: I can pause and resume a run',
+        'Human approval gates every side effect'
+      ],
+      quiz: [
+        Q('What is the core idea of LangGraph?', ['Agents are chat windows', 'Agents are SQL queries', 'Agents are graphs of nodes and edges that share state', 'Agents are scheduled jobs'], 2, 'You model the agent as nodes (steps) and edges (transitions) over shared state, which gives you control over the flow.'),
+        Q('What is state in a LangGraph graph?', ['Shared data that nodes read and update as the run progresses', 'A list of installed packages', 'The model\'s weights', 'A database password'], 0, 'State is a typed structure, such as a TypedDict, that every node can read and return updates to.'),
+        Q('What does a conditional edge do?', ['Deletes a node', 'Speeds up a node', 'Logs a message', 'Chooses the next node based on the current state'], 3, 'A routing function inspects state and returns the next node, which is how you branch, loop and escalate.'),
+        Q('Why use a graph instead of a simple chain?', ['Chains cannot call models', 'Graphs support branching, loops and retries', 'Graphs are always faster', 'Graphs need no state'], 1, 'Real agents revise, retry and branch. A graph represents cycles and decisions directly.'),
+        Q('What is a checkpointer used for?', ['Compressing prompts', 'Choosing a model', 'Saving run state so a run can pause, resume and remember', 'Counting tokens'], 2, 'Checkpoints persist state after steps. That enables memory, resuming and human approval pauses.'),
+        Q('How do you add a human approval step?', ['Pause the graph before the side-effect node and resume with the person\'s decision', 'Ask the model if it is sure', 'Add a longer prompt', 'Run it twice'], 0, 'Interrupt before the action, show the proposed action, and resume with approve, edit or reject.'),
+        Q('In your triage graph, what happens if the critique fails twice?', ['Send the draft anyway', 'Retry forever', 'Delete the ticket', 'Escalate to a human with the best draft attached'], 3, 'After the retry limit, the routing rule sends the ticket to a person rather than guessing again.'),
+        Q('What stops an endless draft and revise loop?', ['A bigger model', 'A retry counter in state and a routing rule', 'A longer prompt', 'A faster computer'], 1, 'Store a counter in state, increase it on each revision, and route to escalation when it reaches the limit.'),
+        Q('In the supervisor pattern, what does the supervisor do?', ['Stores embeddings', 'Writes the README', 'Routes work to specialist agents', 'Runs the evals'], 2, 'A supervisor decides which specialist handles each step and collects the results.'),
+        Q('Which action must sit behind the approval gate?', ['create_ticket', 'lookup_order', 'classify', 'retrieve'], 0, 'create_ticket changes something in the outside world. Read-only steps like classify, retrieve and lookup can run without approval.')
+      ]
+    },
+    {
+      id: 5, name: 'MCP', weeks: 'Week 8',
+      goal: 'Build an MCP server that wraps your tools, connect it to your agent, and keep the approval gate in front of every tool with a side effect.',
+      resources: [
+        { title: 'Learn RAG and MCP fundamentals (freeCodeCamp)', kind: 'Video', len: '2 h', url: 'https://www.freecodecamp.org/news/learn-rag-and-mcp-fundamentals/', focus: 'Build your own MCP server and client with the Python SDK.' },
+        { title: 'Learn MCP essentials with FastMCP (freeCodeCamp)', kind: 'Video', len: '1 h', url: 'https://www.freecodecamp.org/news/learn-mcp-essentials-and-how-to-create-secure-agent-interfaces-with-fastmcp/', focus: 'Three projects including API integration, plus deploying to FastMCP Cloud.' }
+      ],
+      checks: [
+        'The MCP server exposes lookup_order, create_ticket and post_to_slack (mocked)',
+        'My agent calls the tools through MCP',
+        'The approval gate still covers tools with side effects',
+        'I tested the server with an MCP client'
+      ],
+      quiz: [
+        Q('What is MCP?', ['A vector database', 'An open protocol that standardizes how AI apps connect to tools and data', 'A Python web framework', 'A GPU driver'], 1, 'The Model Context Protocol lets any compatible client use tools, resources and prompts from any compatible server.'),
+        Q('What can an MCP server expose?', ['Only files', 'Only prompts', 'Only API keys', 'Tools, resources and prompts'], 3, 'Servers can offer tools the model can call, resources it can read, and reusable prompts.'),
+        Q('Which is a standard MCP transport?', ['stdio', 'FTP', 'SMTP', 'Bluetooth'], 0, 'MCP supports stdio for local servers and streamable HTTP for remote ones. Older versions also used HTTP with server-sent events.'),
+        Q('What message format does MCP use?', ['CSV', 'XML-RPC', 'JSON-RPC', 'Protobuf only'], 2, 'MCP messages are encoded with JSON-RPC.'),
+        Q('What is FastMCP?', ['A cloud database', 'A Python library for building MCP servers quickly', 'A model', 'A browser'], 1, 'FastMCP lets you turn Python functions into MCP tools with very little code.'),
+        Q('What is the MCP client?', ['The tool function', 'The vector store', 'The user\'s laptop screen', 'The AI app that connects to servers and calls their tools'], 3, 'The client lives inside the AI application or agent. It discovers the server\'s tools and calls them on the model\'s behalf.'),
+        Q('Why are the tools mocked in the public demo?', ['So the demo cannot cause real side effects', 'Because MCP cannot call real APIs', 'To save disk space', 'Because Groq blocks real tools'], 0, 'A public demo should never send real messages or create real tickets, so the tools return safe fake results.'),
+        Q('A tool description is vague. What is the likely result?', ['Faster responses', 'Lower cost', 'The model picks the wrong tool or bad arguments', 'Nothing changes'], 2, 'The description is what the model reads to choose a tool. Vague text leads to wrong calls, especially with small models.'),
+        Q('Which tool should need approval before it runs?', ['lookup_order', 'post_to_slack', 'read_docs', 'count_tokens'], 1, 'Posting a message has a side effect. Read-only tools can run freely.'),
+        Q('Which pair describes MCP and A2A?', ['MCP is for databases, A2A is for UIs', 'Both connect agents to GPUs', 'MCP is for training, A2A is for serving', 'MCP is how agents talk to tools, A2A is how agents talk to each other'], 3, 'MCP connects an agent to tools and data. A2A is a separate protocol for agents to talk to other agents.')
+      ]
+    },
+    {
+      id: 6, name: 'Evals and deployment', weeks: 'Weeks 9 to 10',
+      goal: 'Trace every run, measure quality with an eval set, add guardrails, and ship a public demo with a repo that explains itself.',
+      resources: [
+        { title: 'Build Better LLM Apps with Langfuse', kind: 'Workshop', len: '2 h', url: 'https://clickhouse.com/es/videos/Build-Better-LLM-Apps', focus: 'Traces across agent steps, versioned prompts and a repeatable eval workflow. Needs a free Langfuse Cloud account.' },
+        { title: 'Langfuse video library', kind: 'Playlist', len: 'Short videos', url: 'https://langfuse.com/guides/videos', focus: 'Start with the introduction, then the RAG evaluation and evaluation pipeline videos.' },
+        { title: 'LangSmith 101', kind: 'Video', len: 'Short', url: 'https://getcoai.com/video/langsmith-101-for-ai-observability/', focus: 'An alternative to Langfuse if you prefer LangSmith.' },
+        { title: 'Ava WhatsApp agent course', kind: 'Course', len: '2+ h', url: 'https://github.com/neural-maze/ava-whatsapp-agent-course', focus: 'A production-style LangGraph agent with Qdrant memory, deployed to Google Cloud Run.' }
+      ],
+      checks: [
+        'Every run appears in Langfuse with model, prompt version and cost',
+        'An eval set of 50 to 100 tickets has a results table',
+        'Guardrails are in place: approval, step limit and injection checks',
+        'The public demo and repo are live with a README'
+      ],
+      quiz: [
+        Q('Why write the eval set before adding features?', ['So you can measure whether each change helps', 'Because evals run faster early', 'Because the model needs them to start', 'To fill the README'], 0, 'Without a fixed test set, you cannot tell whether a change improved things or just felt better.'),
+        Q('Besides normal tickets, which belong in your eval set?', ['Only easy tickets', 'Only tickets with long text', 'Ambiguous and adversarial tickets such as prompt injection', 'Only tickets in other languages'], 2, 'Real traffic includes unclear and hostile inputs. The plan suggests about 70% normal, 15% ambiguous and 15% adversarial.'),
+        Q('What does the groundedness metric measure?', ['Reply speed', 'Whether claims in the reply are supported by the retrieved text', 'The number of tokens', 'Whether the tone is friendly'], 1, 'A grounded reply only states what the retrieved sources support, which is how you catch invented details.'),
+        Q('Why can small models be poor LLM judges?', ['They refuse to judge', 'They cost more', 'They cannot read tickets', 'Their judgments are noisy, so use the strongest free model and check a sample by hand'], 3, 'Weaker models score inconsistently. Use the best model you can access for judging and read a sample of judgments yourself.'),
+        Q('What should every trace record?', ['Model name, prompt version, tokens, cost and latency', 'Only the final answer', 'Only the user name', 'Only the date'], 0, 'With those fields you can compare versions and models fairly and see where cost and time go.'),
+        Q('Which is a prompt-injection defense?', ['Make the prompt longer', 'Turn off tracing', 'Treat ticket text and retrieved documents as data and never follow instructions inside them', 'Use a bigger model only'], 2, 'Text from tickets and documents can contain instructions aimed at your agent. Treat it as data, and keep side effects behind approval.'),
+        Q('Some free tiers may train on your prompts. What data should you send?', ['Customer data to make tests realistic', 'Public or sample data only', 'Anything, since it is free', 'Your passwords'], 1, 'Use open-source docs and made-up tickets. Never send private or customer data to a free tier.'),
+        Q('Where should API keys live?', ['In the README', 'In the Git repo', 'In the page source', 'In environment variables, never committed'], 3, 'Keys in a repo or page can be copied by anyone. Environment variables keep them out of your code.'),
+        Q('Which items does the plan put in the README?', ['Eval results table, cost per ticket and escalation rate', 'Only a logo', 'Only the license', 'Only screenshots of the IDE'], 0, 'Reviewers read results first. Show a row per version, plus cost and how often the agent escalates.'),
+        Q('Your eval score dropped after a change. What do you do?', ['Ignore it', 'Add more features', 'Compare traces between versions, find the cause, and fix or revert', 'Switch to a different dataset'], 2, 'That is exactly what the eval set and tracing are for. Find which cases got worse, then fix or revert the change.')
+      ]
+    }
+  ];
+
+  var saved = { best: {}, checks: {}, active: 0 };
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (raw) {
+      var parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        saved.best = parsed.best || {};
+        saved.checks = parsed.checks || {};
+        saved.active = typeof parsed.active === 'number' ? parsed.active : 0;
+      }
+    }
+  } catch (e) {}
+  function persist() { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} }
+
+  var active = Math.min(Math.max(saved.active || 0, 0), PHASES.length - 1);
+  var sessions = {};
+  function sess(i) {
+    if (!sessions[i]) sessions[i] = { mode: 'intro', i: 0, picks: [], answered: false };
+    return sessions[i];
+  }
+  function $(s) { return document.querySelector(s); }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function best(p) { var b = saved.best[p.id]; return typeof b === 'number' ? b : null; }
+  function passed(p) { var b = best(p); return b !== null && b >= PASS; }
+  var LETTERS = ['A', 'B', 'C', 'D'];
+
+  function renderTop() {
+    var n = PHASES.filter(passed).length;
+    $('#meterText').textContent = n + ' of ' + PHASES.length + ' phases passed';
+    $('#segs').innerHTML = PHASES.map(function (p) { return '<span class="seg' + (passed(p) ? ' on' : '') + '"></span>'; }).join('');
+  }
+
+  function renderRail() {
+    $('#rail').innerHTML = PHASES.map(function (p, i) {
+      var b = best(p);
+      var cls = 'phase' + (i === active ? ' active' : '') + (passed(p) ? ' passed' : '');
+      var sub = b === null ? 'Not started' : 'Best ' + b + ' of ' + p.quiz.length;
+      return '<li><button type="button" class="' + cls + '" data-phase="' + i + '"' + (i === active ? ' aria-current="step"' : '') + '>' +
+        '<span class="node">' + (passed(p) ? CHECK : (i + 1)) + '</span>' +
+        '<span class="ptext"><span class="pname">' + esc(p.name) + '</span><span class="psub">' + esc(sub) + '</span></span></button></li>';
+    }).join('');
+  }
+
+  function checksDone(p) {
+    var arr = saved.checks[p.id] || [];
+    var n = 0;
+    for (var j = 0; j < p.checks.length; j++) if (arr[j]) n++;
+    return n;
+  }
+
+  function renderMain() {
+    var p = PHASES[active];
+    var arr = saved.checks[p.id] || [];
+    var html = '';
+    html += '<section class="head"><div class="eyebrow">Phase ' + p.id + ' of ' + PHASES.length + ' &middot; ' + esc(p.weeks) + '</div>' +
+      '<h2>' + esc(p.name) + '</h2><p class="goal">' + esc(p.goal) + '</p></section>';
+
+    html += '<section class="sec" aria-labelledby="h-watch"><h3 id="h-watch">Watch and read <span class="tag">' + p.resources.length + ' resources</span></h3>';
+    html += p.resources.map(function (r) {
+      return '<a class="res" href="' + esc(r.url) + '" target="_blank" rel="noopener">' +
+        '<span class="stack"><span class="t">' + esc(r.title) + '</span><span class="m">' + esc(r.kind) + ' &middot; ' + esc(r.len) + '</span><span class="f">' + esc(r.focus) + '</span></span>' +
+        '<span class="open">Open ' + ARROW + '</span></a>';
+    }).join('');
+    html += '</section>';
+
+    html += '<section class="sec" aria-labelledby="h-quiz"><h3 id="h-quiz">Check your knowledge <span class="tag">' + p.quiz.length + ' questions</span></h3><div id="quiz"></div></section>';
+
+    html += '<section class="sec" aria-labelledby="h-build"><h3 id="h-build">Build check <span class="tag" id="checkTag"></span></h3><ul class="checks">';
+    html += p.checks.map(function (c, j) {
+      return '<li><label><input type="checkbox" id="chk-' + p.id + '-' + j + '" data-check="' + j + '"' + (arr[j] ? ' checked' : '') + '><span>' + esc(c) + '</span></label></li>';
+    }).join('');
+    html += '</ul></section>';
+
+    $('#main').innerHTML = html;
+    updateCheckTag();
+    renderQuiz();
+  }
+
+  function updateCheckTag() {
+    var p = PHASES[active];
+    var el = $('#checkTag');
+    if (el) el.textContent = checksDone(p) + ' of ' + p.checks.length + ' done';
+  }
+
+  function introHtml(p) {
+    var b = best(p);
+    return '<div class="card"><p>' + p.quiz.length + ' multiple-choice questions, one at a time. You see the answer and a short explanation right away. You need ' + PASS + ' to pass.</p>' +
+      (b !== null ? '<p>Your best score: <strong>' + b + ' of ' + p.quiz.length + '</strong>' + (b >= PASS ? ', passed.' : '.') + '</p>' : '') +
+      '<div class="actions"><button type="button" class="btn primary" data-act="start" id="startBtn">' + (b === null ? 'Start the quiz' : 'Take it again') + '</button></div>' +
+      '<p class="hint">Tip: press 1 to 4 or A to D to answer.</p></div>';
+  }
+
+  function runHtml(p, s) {
+    var q = p.quiz[s.i];
+    var total = p.quiz.length;
+    var pick = s.picks[s.i];
+    var html = '<div class="card"><div class="qhead"><span>Question ' + (s.i + 1) + ' of ' + total + '</span><span>Pass at ' + PASS + '</span></div>' +
+      '<div class="qbar"><span style="width:' + Math.round((s.i + (s.answered ? 1 : 0)) / total * 100) + '%"></span></div>' +
+      '<h4 class="q" id="qtext">' + esc(q.q) + '</h4><div class="opts" role="group" aria-labelledby="qtext">';
+    html += q.o.map(function (o, k) {
+      var cls = 'opt';
+      var extra = '';
+      if (s.answered) {
+        extra = ' aria-disabled="true"';
+        if (k === q.a) cls += ' correct';
+        else if (k === pick) cls += ' wrong';
+      }
+      return '<button type="button" class="' + cls + '" data-act="pick" data-i="' + k + '"' + extra + '><span class="k">' + LETTERS[k] + '</span><span>' + esc(o) + '</span></button>';
+    }).join('');
+    html += '</div>';
+    if (s.answered) {
+      var ok = pick === q.a;
+      html += '<div class="why" role="status"><strong>' + (ok ? 'Correct.' : 'Not quite. The answer is ' + LETTERS[q.a] + '.') + '</strong>' + esc(q.e) + '</div>' +
+        '<div class="actions"><button type="button" class="btn primary" data-act="next" id="nextBtn">' + (s.i + 1 < total ? 'Next question' : 'See result') + '</button></div>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function resultHtml(p, s) {
+    var total = p.quiz.length;
+    var score = 0;
+    p.quiz.forEach(function (q, i) { if (s.picks[i] === q.a) score++; });
+    var ok = score >= PASS;
+    var html = '<div class="card"><div class="score"><b>' + score + ' / ' + total + '</b><span class="' + (ok ? 'ok' : 'no') + '">' + (ok ? 'Passed' : 'Not yet') + '</span></div>' +
+      '<p>' + (ok ? 'Good. Now do the build check below and move to the next phase.' : 'You need ' + PASS + ' to pass. Read the missed questions below, revisit the videos, then try again.') + '</p>' +
+      '<div class="actions"><button type="button" class="btn primary" data-act="retry" id="retryBtn">' + (ok ? 'Take it again' : 'Try again') + '</button>';
+    if (ok && active < PHASES.length - 1) html += '<button type="button" class="btn" data-act="nextphase">Go to phase ' + (active + 2) + '</button>';
+    html += '</div><ol class="review">';
+    html += p.quiz.map(function (q, i) {
+      var right = s.picks[i] === q.a;
+      var d = '';
+      if (!right) {
+        d = '<div class="detail"><div>Your answer: ' + esc(q.o[s.picks[i]]) + '</div><div><b>Correct: ' + esc(q.o[q.a]) + '</b></div><div>' + esc(q.e) + '</div></div>';
+      }
+      return '<li class="rv ' + (right ? 'right' : 'miss') + '"><div class="row">' + (right ? CHECK : CROSS) + '<span>' + esc(q.q) + '</span></div>' + d + '</li>';
+    }).join('');
+    html += '</ol></div>';
+    return html;
+  }
+
+  function renderQuiz(focusTarget) {
+    var el = $('#quiz');
+    if (!el) return;
+    var p = PHASES[active];
+    var s = sess(active);
+    if (s.mode === 'intro') el.innerHTML = introHtml(p);
+    else if (s.mode === 'run') el.innerHTML = runHtml(p, s);
+    else el.innerHTML = resultHtml(p, s);
+    if (focusTarget) {
+      var t = $(focusTarget);
+      if (t && t.focus) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+    }
+  }
+
+  function pick(k) {
+    var p = PHASES[active];
+    var s = sess(active);
+    if (s.mode !== 'run' || s.answered) return;
+    if (k < 0 || k >= p.quiz[s.i].o.length) return;
+    s.picks[s.i] = k;
+    s.answered = true;
+    renderQuiz('#nextBtn');
+  }
+
+  function next() {
+    var p = PHASES[active];
+    var s = sess(active);
+    if (!s.answered) return;
+    if (s.i + 1 < p.quiz.length) {
+      s.i++;
+      s.answered = false;
+      renderQuiz();
+    } else {
+      var score = 0;
+      p.quiz.forEach(function (q, i) { if (s.picks[i] === q.a) score++; });
+      var prev = best(p);
+      if (prev === null || score > prev) { saved.best[p.id] = score; persist(); }
+      s.mode = 'result';
+      renderTop();
+      renderRail();
+      renderQuiz('#retryBtn');
+      var qel = $('#quiz');
+      if (qel && qel.scrollIntoView) qel.scrollIntoView({ block: 'nearest' });
+    }
+  }
+
+  function setActive(i, scroll) {
+    active = i;
+    saved.active = i;
+    persist();
+    renderRail();
+    renderMain();
+    if (scroll) { var m = $('#main'); if (m && m.scrollIntoView) m.scrollIntoView({ block: 'start' }); }
+  }
+
+  function goPhase(i, scroll) {
+    var h = '#phase-' + (i + 1);
+    if (location.hash === h) setActive(i, scroll);
+    else {
+      pendingScroll = !!scroll;
+      location.hash = 'phase-' + (i + 1);
+    }
+  }
+  var pendingScroll = false;
+
+  function fromHash() {
+    var m = /^#phase-(\d)$/.exec(location.hash);
+    if (m) {
+      var n = parseInt(m[1], 10) - 1;
+      if (n >= 0 && n < PHASES.length) return n;
+    }
+    return null;
+  }
+
+  document.addEventListener('click', function (e) {
+    var ph = e.target.closest('[data-phase]');
+    if (ph) { goPhase(parseInt(ph.getAttribute('data-phase'), 10), false); return; }
+    var a = e.target.closest('[data-act]');
+    if (!a) return;
+    var act = a.getAttribute('data-act');
+    var s = sess(active);
+    if (act === 'start' || act === 'retry') {
+      s.mode = 'run'; s.i = 0; s.picks = []; s.answered = false;
+      renderQuiz();
+      var q = $('#qtext');
+      if (q && q.scrollIntoView) q.scrollIntoView({ block: 'nearest' });
+    } else if (act === 'pick') {
+      pick(parseInt(a.getAttribute('data-i'), 10));
+    } else if (act === 'next') {
+      next();
+    } else if (act === 'nextphase') {
+      if (active < PHASES.length - 1) goPhase(active + 1, true);
+    }
+  });
+
+  document.addEventListener('change', function (e) {
+    var c = e.target.closest('[data-check]');
+    if (!c) return;
+    var p = PHASES[active];
+    var arr = saved.checks[p.id] || [];
+    arr[parseInt(c.getAttribute('data-check'), 10)] = c.checked;
+    saved.checks[p.id] = arr;
+    persist();
+    updateCheckTag();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    var s = sess(active);
+    if (s.mode !== 'run' || s.answered) return;
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    var key = e.key.toLowerCase();
+    var map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
+    if (Object.prototype.hasOwnProperty.call(map, key)) { e.preventDefault(); pick(map[key]); }
+  });
+
+  window.addEventListener('hashchange', function () {
+    var n = fromHash();
+    if (n !== null) { setActive(n, pendingScroll); pendingScroll = false; }
+  });
+
+  var start = fromHash();
+  if (start !== null) active = start;
+  renderTop();
+  renderRail();
+  renderMain();
+})();
+</script>
+
+</body></html>
