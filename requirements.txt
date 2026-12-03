@@ -37,6 +37,7 @@ propcache==0.5.4
 protobuf==7.36.1
 psycopg==3.3.6
 psycopg-binary==3.3.6
+psycopg2-binary==2.9.13
 pycparser==3.0
 pydantic==2.13.5
 pydantic_core==2.46.5

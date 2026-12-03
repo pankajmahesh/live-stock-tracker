@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 // Grouped by segment (theme), with the area (country or region) shown on each row.
 // Prices are in US dollars. Rows are market data only, not recommendations.
 
-const API = 'http://localhost:8000/api/us-market'
+const API = '/api/us-market'
 const REFRESH_MS = 15 * 60 * 1000
 
 type Row = {

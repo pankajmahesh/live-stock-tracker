@@ -5,7 +5,7 @@ import type { CSSProperties } from 'react'
 // Left panel: quality checklist and segment filter. Verdict and conviction come from nemotron-3-super.
 // Undervalued = PEG above 0 and below 1.0. Rows are candidates, not validated signals.
 
-const API = 'http://localhost:8000/api/universe'
+const API = '/api/universe'
 const PAGE = 15
 
 type Row = {
@@ -133,11 +133,11 @@ function PriceMoveBanner() {
   useEffect(() => {
     let alive = true
     const load = () => {
-      fetch('http://localhost:8000/api/price-moves?threshold=5')
+      fetch('/api/price-moves?threshold=5')
         .then(r => r.json())
         .then(d => { if (alive) setMoves(d.rows ?? []) })
         .catch(() => { /* backend down: keep the last result, the page itself shows the error */ })
-      fetch('http://localhost:8000/api/price-breadth')
+      fetch('/api/price-breadth')
         .then(r => r.json())
         .then(d => { if (alive) { setBuckets(d.buckets ?? []); setBasis(d.basis ?? null) } })
         .catch(() => { /* as above */ })

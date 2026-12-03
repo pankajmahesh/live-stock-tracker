@@ -10,6 +10,7 @@ Restore it after the schema:
 createdb portfolio_tracker
 psql -d portfolio_tracker -f db/schema.sql
 psql -d portfolio_tracker -f db/seed/core15.sql
+psql -d portfolio_tracker -f db/seed/core15_stock_final.sql
 ```
 
 The configured `TATAMOTORS` symbol was not present in the source `securities` table when this seed was generated.

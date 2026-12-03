@@ -65,7 +65,7 @@ export default function MonitoringDashboard() {
   const fetchValidationDashboard = async () => {
     setValidationLoading(true);
     try {
-      const res = await fetch('http://localhost:8000/api/monitoring/dashboard');
+      const res = await fetch('/api/monitoring/dashboard');
       const data = await res.json();
       setValidationData(data);
     } catch (err) {
@@ -77,7 +77,7 @@ export default function MonitoringDashboard() {
 
   const fetchAvailableStocks = async () => {
     try {
-      const res = await fetch('http://localhost:8000/api/stocks/master');
+      const res = await fetch('/api/stocks/master');
       const data = await res.json();
       const stocks = data.stocks?.map((s: any) => s.symbol) || [];
       setAvailableStocks(stocks.length > 0 ? stocks.sort() : CORE_15_STOCKS);
@@ -91,9 +91,9 @@ export default function MonitoringDashboard() {
     setLoading(true);
     try {
       const [historyRes, alertsRes, targetsRes] = await Promise.all([
-        fetch(`http://localhost:8000/api/conviction/history/${selectedSymbol}?days=7`),
-        fetch(`http://localhost:8000/api/alerts/recent?symbol=${selectedSymbol}&limit=20`),
-        fetch(`http://localhost:8000/api/entry-targets/${selectedSymbol}`)
+        fetch(`/api/conviction/history/${selectedSymbol}?days=7`),
+        fetch(`/api/alerts/recent?symbol=${selectedSymbol}&limit=20`),
+        fetch(`/api/entry-targets/${selectedSymbol}`)
       ]);
 
       const history = await historyRes.json();
@@ -116,7 +116,7 @@ export default function MonitoringDashboard() {
 
   const fetchTopAlerts = async () => {
     try {
-      const res = await fetch('http://localhost:8000/api/alerts/recent?limit=5');
+      const res = await fetch('/api/alerts/recent?limit=5');
       const data = await res.json();
       setTopAlerts(data.ok ? data.alerts : []);
     } catch (err) {

@@ -38,7 +38,7 @@ export default function PerStockDetail({ symbol, onSymbolChange }: Props) {
     setLoading(true);
     setError('');
     try {
-      const res = await fetch(`http://localhost:8000/api/stock/${symbol}/analysis`);
+      const res = await fetch(`/api/stock/${symbol}/analysis`);
       if (!res.ok) throw new Error(`HTTP ${res.status}: Backend error`);
       const json = await res.json();
       if (json.error) throw new Error(json.error);

@@ -16,6 +16,8 @@ def get_postgres_client():
     return get_pg_connection()
 
 
+def query_conviction_history(symbol=None, limit=100):
+    """Return completed conviction runs, newest first."""
     """Return PostgreSQL conviction history using the active schema."""
     sql = """
         SELECT s.symbol, cr.final_conviction AS conviction_score,

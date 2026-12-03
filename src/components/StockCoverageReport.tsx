@@ -56,7 +56,7 @@ export default function StockCoverageReport() {
       setLoading(true);
       try {
         // Single source for every stock: stored conviction from the freshness endpoint
-        const response = await fetch('http://localhost:8000/api/data-freshness');
+        const response = await fetch('/api/data-freshness');
         if (response.ok) {
           const data = await response.json();
           if (data.stocks && Array.isArray(data.stocks)) {

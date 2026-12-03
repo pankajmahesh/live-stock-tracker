@@ -14,7 +14,7 @@ const FILTERS = ['All', 'Results', 'Dividends'] as const;
 type Filter = (typeof FILTERS)[number];
 const PAGE_SIZE = 10;
 const REFRESH_MS = 300000;
-const API = 'http://localhost:8000/api/events/upcoming?days=30';
+const API = '/api/events/upcoming?days=30';
 
 function daysLabel(n: number): string {
   if (n <= 0) return 'today';

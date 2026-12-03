@@ -4,7 +4,7 @@ import { useCallback, useEffect, useSyncExternalStore } from 'react';
 // State and the polling loop live at module level, not in the component, so a
 // running job keeps its message and progress when the user switches tabs.
 
-const API = 'http://localhost:8000';
+const API = '';
 const POLL_MS = 2000;
 const STALL_MS = 3 * 60 * 1000;   // no progress for 3 min: warn, keep waiting
 const MAX_MS = 20 * 60 * 1000;    // stop waiting after 20 min (server job may still run)

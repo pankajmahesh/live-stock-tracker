@@ -8,7 +8,7 @@ export default function AgentStatusWidget() {
     setLoading(true);
     try {
       const response = await fetch(
-        `http://localhost:8000/api/agent/research-summary?_t=${Date.now()}`,
+        `/api/agent/research-summary?_t=${Date.now()}`,
         {
           headers: {
             'Cache-Control': 'no-cache',

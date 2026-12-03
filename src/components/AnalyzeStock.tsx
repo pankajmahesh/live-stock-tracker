@@ -96,7 +96,7 @@ export default function AnalyzeStock() {
     const fetchReport = async () => {
       setLoadingReport(true);
       try {
-        const res = await fetch('http://localhost:8000/api/agents/progress-report');
+        const res = await fetch('/api/agents/progress-report');
         const data = await res.json();
         if (data.status === 'ok') {
           setReport(data.report);
@@ -122,7 +122,7 @@ export default function AnalyzeStock() {
     try {
       setProgress(prev => ({ ...prev, [stock.symbol]: '⏳ Agent 1 (Price Fetcher)...' }));
 
-      const res = await fetch(`http://localhost:8000/api/agents/run/${stock.symbol}`);
+      const res = await fetch(`/api/agents/run/${stock.symbol}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
 

@@ -17,7 +17,7 @@ export default function ErrorDisplay({ error, details, onRetry }: Props) {
             )}
             <div className="text-xs text-red-600 space-y-1">
               <p>• Make sure backend is running on port 8000</p>
-              <p>• Check: <code className="bg-red-100 px-2 py-1 rounded">curl http://localhost:8000/api/health</code></p>
+              <p>• Check: <code className="bg-red-100 px-2 py-1 rounded">curl /api/health</code></p>
               <p>• Make sure Ollama is running on port 11434</p>
             </div>
           </div>

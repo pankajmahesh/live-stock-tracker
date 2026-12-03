@@ -138,7 +138,7 @@ export default function SystemControlCenter() {
     const fetchSystemData = async () => {
       try {
         // Fetch tier status
-        const statusRes = await fetch('http://localhost:8000/api/agents/status');
+        const statusRes = await fetch('/api/agents/status');
         if (statusRes.ok) {
           const statusData = await statusRes.json();
           // Update agents based on tier status
@@ -172,7 +172,7 @@ export default function SystemControlCenter() {
         }
 
         // Fetch data freshness (ALL 891 stocks)
-        const freshnessRes = await fetch('http://localhost:8000/api/data-freshness');
+        const freshnessRes = await fetch('/api/data-freshness');
         if (freshnessRes.ok) {
           const freshnessData = await freshnessRes.json();
           if (freshnessData.stocks && Array.isArray(freshnessData.stocks)) {
@@ -199,7 +199,7 @@ export default function SystemControlCenter() {
         }
 
         // Fetch data quality
-        const qualityRes = await fetch('http://localhost:8000/api/data-quality');
+        const qualityRes = await fetch('/api/data-quality');
         if (qualityRes.ok) {
           const qualityData = await qualityRes.json();
           const health = {
@@ -248,7 +248,7 @@ export default function SystemControlCenter() {
     setIsRefreshingSheets(true);
     setRefreshMessage('Fetching data from Google Sheets...');
     try {
-      const response = await fetch('http://localhost:8000/api/refresh/from-google-sheets', {
+      const response = await fetch('/api/refresh/from-google-sheets', {
         method: 'POST'
       });
       const data = await response.json();

@@ -33,7 +33,7 @@ type Trends = {
             eps: number | null; pe_year_end: number | null }[];
 };
 
-const API = 'http://localhost:8000';
+const API = '';
 const GROWTH_CAP = 100;
 const COLORS = { price: '#2563eb', growth: '#ea580c', roce: '#16a34a', pe: '#dc2626' };
 const fmt1 = (v: number | null | undefined) => (v === null || v === undefined ? '-' : v.toFixed(1));

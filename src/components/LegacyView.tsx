@@ -36,7 +36,7 @@ export default function LegacyView() {
   const refreshPrices = async () => {
     setRefreshingPrices(true);
     try {
-      await fetch('http://localhost:8000/api/refresh/from-google-sheets', { method: 'POST' });
+      await fetch('/api/refresh/from-google-sheets', { method: 'POST' });
     } finally {
       setRefreshingPrices(false);
       loadHoldings();
@@ -50,7 +50,7 @@ export default function LegacyView() {
     if (!text) { setSuggestions([]); return; }
     const t = setTimeout(async () => {
       try {
-        const res = await fetch(`http://localhost:8000/api/symbols/search?q=${encodeURIComponent(text)}&limit=8`);
+        const res = await fetch(`/api/symbols/search?q=${encodeURIComponent(text)}&limit=8`);
         const json = await res.json();
         setSuggestions(json.results || []);
       } catch {
@@ -62,7 +62,7 @@ export default function LegacyView() {
 
   const addToList = async (symbol: string) => {
     setListNote(null);
-    const res = await fetch(`http://localhost:8000/api/nuwama/legacy/${encodeURIComponent(symbol)}`, { method: 'POST' });
+    const res = await fetch(`/api/nuwama/legacy/${encodeURIComponent(symbol)}`, { method: 'POST' });
     const json = await res.json().catch(() => ({}));
     setListNote(res.ok ? (json.status === 'already_in_list' ? `${symbol} is already in the list` : `${symbol} added`) : `Could not add ${symbol}`);
     setQuery('');
@@ -72,13 +72,13 @@ export default function LegacyView() {
 
   const removeFromList = async (symbol: string) => {
     setListNote(null);
-    await fetch(`http://localhost:8000/api/nuwama/legacy/${encodeURIComponent(symbol)}`, { method: 'DELETE' });
+    await fetch(`/api/nuwama/legacy/${encodeURIComponent(symbol)}`, { method: 'DELETE' });
     setListNote(`${symbol} removed`);
     loadHoldings();
   };
   const loadHoldings = useCallback(async () => {
     try {
-      const res = await fetch('http://localhost:8000/api/nuwama/legacy');
+      const res = await fetch('/api/nuwama/legacy');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       setHoldings(json.holdings || []);
@@ -115,7 +115,7 @@ export default function LegacyView() {
       // Try to get conviction data first
       let conviction = 0;
       try {
-        const convRes = await fetch(`http://localhost:8000/api/top15/conviction`);
+        const convRes = await fetch(`/api/top15/conviction`);
         if (convRes.ok) {
           const convData = await convRes.json();
           const stockData = convData.stocks?.find((s: any) => s.symbol === symbol);
@@ -125,7 +125,7 @@ export default function LegacyView() {
         console.error('Failed to fetch conviction:', e);
       }
 
-      const res = await fetch(`http://localhost:8000/api/stocks/master/${symbol}`);
+      const res = await fetch(`/api/stocks/master/${symbol}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       const stock = json.stock || json;

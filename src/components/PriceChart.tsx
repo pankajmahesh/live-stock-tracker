@@ -14,7 +14,7 @@ export default function PriceChart({ symbol }: Props) {
     const fetchData = async () => {
       setLoading(true);
       try {
-        const res = await fetch(`http://localhost:8000/api/stock/${symbol}/analysis`);
+        const res = await fetch(`/api/stock/${symbol}/analysis`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
 

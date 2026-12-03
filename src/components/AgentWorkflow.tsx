@@ -35,7 +35,7 @@ export default function AgentWorkflow() {
   const runWorkflow = async () => {
     setRunning(true);
     try {
-      const res = await fetch(`http://localhost:8000/api/agents/run/${selectedSymbol}`);
+      const res = await fetch(`/api/agents/run/${selectedSymbol}`);
       if (res.ok) {
         const data = await res.json();
         setStatus(data);

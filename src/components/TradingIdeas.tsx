@@ -22,7 +22,7 @@ export default function TradingIdeas({ symbol, data }: Props) {
 
       setLoading(true);
       try {
-        const res = await fetch(`http://localhost:8000/api/news/${symbol}`);
+        const res = await fetch(`/api/news/${symbol}`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = await res.json();
         setNews(json?.articles || []);

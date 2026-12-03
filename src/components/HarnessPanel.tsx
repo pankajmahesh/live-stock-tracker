@@ -24,7 +24,7 @@ export default function HarnessPanel() {
   const [error, setError] = useState('')
 
   const load = () =>
-    fetch('http://localhost:8000/api/operations')
+    fetch('/api/operations')
       .then(r => r.json())
       .then(d => {
         if (d.status !== 'ok') throw new Error(d.error || 'endpoint returned no data')
