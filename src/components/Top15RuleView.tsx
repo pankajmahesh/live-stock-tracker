@@ -20,6 +20,7 @@ type RuleResponse = {
   as_of: string;
   universe_checked: number;
   status: string;
+  reason?: string;
   track_record: {
     cost_per_replacement_pct: number;
     summary: { months: number; avg_net_excess_pct: number; t_stat: number; beats_median_pct: number; avg_turnover_pct: number } | null;
@@ -224,6 +225,10 @@ export default function Top15RuleView() {
 
   if (error) return <div className="text-sm text-red-700">Could not load the Top 15 list: {error}</div>;
   if (!data) return <div className="text-sm text-gray-500">Loading…</div>;
+
+  if (data.status === 'unavailable') {
+    return <div className="mb-4 text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded p-3">{data.reason}</div>;
+  }
 
   const tr = data.track_record?.summary;
   const close = () => setSelected(null);

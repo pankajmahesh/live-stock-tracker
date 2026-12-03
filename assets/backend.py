@@ -1058,7 +1058,17 @@ def top_15_rule():
     Ranking is code on stored data. The rule is not validated; its back-test record is returned with the list."""
     path = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logs", "harness", "top15_latest.json"))
     if not os.path.exists(path):
-        raise HTTPException(404, "Top 15 snapshot not built yet: run db/top15_rule.py")
+        # A compact deployment has live quotes but not the five-year
+        # financial history required to produce this rule-driven list.
+        return {
+            "rule_id": "approved_screen_top15_v1",
+            "as_of": datetime.datetime.now().date().isoformat(),
+            "universe_checked": 0,
+            "status": "unavailable",
+            "reason": "The Top 15 rule needs historical financial data that is not loaded on this compact server.",
+            "track_record": None,
+            "stocks": [],
+        }
     with open(path, encoding="utf-8") as fh:
         return json.load(fh)
 
