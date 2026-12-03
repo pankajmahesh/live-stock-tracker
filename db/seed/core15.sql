@@ -48883,4 +48883,9 @@ COPY public.company_profile FROM stdin;
 708	Nestle India Limited is a subsidiary of Nestle which is a Swiss MNC. The company operates in the Food segment.	2026-10-28	Other	ollama:mistral:7b	2026-10-30 09:49:15.945226+05:30
 1008	Tata Consultancy Services is the flagship company and a part of Tata group. It is an IT services, consulting and business solutions organization that has been partnering with many of the world's largest businesses in their transformation journeys for over 50 years. TCS offers a consulting-led, cognitive powered, integrated portfolio of business, technology and engineering services and solutions.	2026-10-29	Information Technology	ollama:mistral:7b	2026-10-30 09:51:42.918548+05:30
 \.
+
+-- The compact seed keeps original security IDs, so advance the identity
+-- sequence before later imports add symbols from the live Google Sheet.
+SELECT setval(pg_get_serial_sequence('securities', 'id'), COALESCE((SELECT MAX(id) FROM securities), 1), true);
+
 COMMIT;

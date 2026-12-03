@@ -62,13 +62,19 @@ def run(conn, csv_text):
             low52 = _positive(_column(row, "low52", "52 Week Low"))
             payload = json.dumps(row, sort_keys=True)
 
-            # Only stocks already in the curated universe are priced. A sheet symbol that is not in
-            # securities (new, or removed earlier) is skipped, never added.
+            # Add a lightweight security record for every valid Sheet symbol. This keeps the
+            # full live universe available without importing the historical multi-GB database.
             cur.execute("SELECT id FROM securities WHERE symbol = %s", (symbol,))
             known = cur.fetchone()
             if known is None:
-                counts["skipped_not_in_universe"] = counts.get("skipped_not_in_universe", 0) + 1
-                continue
+                cur.execute(
+                    """INSERT INTO securities (symbol, yahoo_ticker, company_name, validation_status, validated_at)
+                       VALUES (%s, %s, %s, 'accepted', %s)
+                       RETURNING id""",
+                    (symbol, f"{symbol}.NS", symbol, now),
+                )
+                known = (cur.fetchone()[0],)
+                counts["created_securities"] = counts.get("created_securities", 0) + 1
             try:
                 with conn.transaction():
                     cur.execute(
