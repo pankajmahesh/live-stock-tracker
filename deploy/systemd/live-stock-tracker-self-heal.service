@@ -1,0 +1,10 @@
+[Unit]
+Description=Live Stock Tracker self-healing resource and backup guard
+After=network-online.target postgresql.service live-stock-tracker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/home/ec2-user/live-stock-tracker
+ExecStart=/home/ec2-user/live-stock-tracker/.venv/bin/python tools/self_heal.py

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Live Stock Tracker self-healing guard every five minutes
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=5min
+Persistent=true
+Unit=live-stock-tracker-self-heal.service
+
+[Install]
+WantedBy=timers.target
