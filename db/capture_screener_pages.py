@@ -11,11 +11,13 @@ Usage:
 import argparse
 import datetime as dt
 import os
+import platform
 import subprocess
 import sys
 import time
 
 import psycopg
+import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fetch_screener_top_ratios import num, parse_top  # noqa: E402
@@ -32,9 +34,17 @@ PROFILE = "Default"  # pankaj.mahesh@gmail.com; pages must never open in another
 
 
 def read_page(sym, suffix=""):
+    # EC2 has no macOS Chrome/AppleScript session.  Screener's public company
+    # page exposes the headline ratio block, so use a polite HTTP fetch there.
+    # Set SCREENER_CAPTURE_MODE=chrome to retain the signed-in local workflow.
+    mode = os.environ.get("SCREENER_CAPTURE_MODE", "http" if platform.system() != "Darwin" else "chrome").lower()
     # Opens in Chrome's front window (the one signed in as pankaj.mahesh@gmail.com).
     # The page must show a logged-in session (logout link), which is checked before storing.
     url = f"https://www.screener.in/company/{sym}/{suffix}"
+    if mode == "http":
+        response = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; LiveStockTracker/1.0)"}, timeout=30)
+        response.raise_for_status()
+        return response.text
     script = f'''
 tell application "Google Chrome"
   tell front window
