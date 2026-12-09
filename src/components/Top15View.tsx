@@ -40,7 +40,7 @@ export default function Top15View() {
   const [detailLoading, setDetailLoading] = useState(false);
   const [analyzingStock, setAnalyzingStock] = useState<string | null>(null);
   const [analysisResult, setAnalysisResult] = useState<any>(null);
-  const [tab, setTab] = useState<'rule' | 'us'>('rule');
+  const [tab, setTab] = useState<'live' | 'rule' | 'us'>('live');
   const [usExposure, setUsExposure] = useState<any[]>([]);
   const [usRows, setUsRows] = useState<any[]>([]);
 
@@ -231,7 +231,7 @@ export default function Top15View() {
         <div className="flex items-center justify-between mb-4">
           <div>
             <h2 className="text-2xl font-bold text-gray-900 mb-2">Top 15</h2>
-            <p className="text-sm text-gray-500">One list, one rule. The rule's track record is shown with the list.</p>
+            <p className="text-sm text-gray-500">Live prices and AI conviction scores for the tracked portfolio.</p>
           </div>
           <button
             onClick={refreshPrices}
@@ -263,13 +263,13 @@ export default function Top15View() {
         />
 
         <div className="flex gap-2 mb-3">
-          {(['rule', 'us'] as const).map(t => (
+          {(['live', 'rule', 'us'] as const).map(t => (
             <button
               key={t}
               onClick={() => setTab(t)}
               className={`px-3 py-1 text-sm rounded border ${tab === t ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-700 border-gray-300 hover:bg-gray-50'}`}
             >
-              {t === 'rule' ? 'Top 15' : `US (${usStockRows.length})`}
+              {t === 'live' ? `Live (${stocks.length})` : t === 'rule' ? 'Historical rule' : `US (${usStockRows.length})`}
             </button>
           ))}
         </div>
@@ -318,6 +318,39 @@ export default function Top15View() {
               </tbody>
             </table>
             {usStockRows.length === 0 && <div className="text-sm text-gray-500 py-4">No US stock data available right now.</div>}
+          </div>
+        )}
+        {tab === 'live' && (
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b border-gray-200">
+                  <th className="text-left py-3 px-3 font-semibold text-gray-900">#</th>
+                  <th className="text-left py-3 px-3 font-semibold text-gray-900">Stock</th>
+                  <th className="text-right py-3 px-3 font-semibold text-gray-900">Price (₹)</th>
+                  <th className="text-right py-3 px-3 font-semibold text-gray-900">Day change</th>
+                  <th className="text-right py-3 px-3 font-semibold text-gray-900">AI conviction</th>
+                  <th className="text-left py-3 px-3 font-semibold text-gray-900">Trend</th>
+                  <th className="text-left py-3 px-3 font-semibold text-gray-900">Updated</th>
+                </tr>
+              </thead>
+              <tbody>
+                {stocks.map((stock, index) => (
+                  <tr key={stock.symbol} className="border-b border-gray-100 hover:bg-gray-50">
+                    <td className="py-3 px-3 text-gray-500">{stock.rank ?? index + 1}</td>
+                    <td className="py-3 px-3 font-semibold text-gray-900">{stock.symbol}</td>
+                    <td className="py-3 px-3 text-right">{stock.current_price ? stock.current_price.toFixed(2) : '—'}</td>
+                    <td className={`py-3 px-3 text-right ${(stock.day_change ?? 0) >= 0 ? 'text-green-700' : 'text-red-700'}`}>
+                      {stock.day_change == null ? '—' : `${stock.day_change >= 0 ? '+' : ''}${stock.day_change.toFixed(2)}%`}
+                    </td>
+                    <td className="py-3 px-3 text-right">{stock.conviction == null ? '—' : `${stock.conviction.toFixed(1)}%`}</td>
+                    <td className="py-3 px-3 capitalize">{stock.trend || '—'}</td>
+                    <td className="py-3 px-3 text-xs text-gray-500">{formatUpdated(stock.price_updated_at)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            {stocks.length === 0 && <div className="text-sm text-gray-500 py-4">No live portfolio data is available yet.</div>}
           </div>
         )}
         {tab === 'rule' && <Top15RuleView />}
