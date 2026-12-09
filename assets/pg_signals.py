@@ -112,5 +112,11 @@ def get_workflow_health_summary() -> dict:
                         "timestamp": r[4].isoformat() if r[4] else None} for r in cur.fetchall()]
         cycle = {"cycle_id": row[0], "total": row[1], "success": row[2], "failed": row[3]} if row else {}
         return {"ok": True, "latest_cycle": cycle, "symbols_on_failure_streak": streaks}
+    except psycopg.errors.UndefinedTable:
+        # workflow_health was retired with the legacy workflow tables.  The
+        # current scheduler has its own live job state, so this is not a
+        # backend-health failure.
+        return {"ok": True, "available": False, "latest_cycle": {},
+                "symbols_on_failure_streak": [], "message": "Legacy workflow history is not enabled"}
     except Exception as e:
         return {"ok": False, "error": str(e)}
