@@ -23,7 +23,9 @@ logger = logging.getLogger(__name__)
 # Tables that grow constantly are mirrored from a short recent window.  Their
 # primary keys make the operation idempotent and updates are applied via UPSERT.
 RECENT_WINDOWS = {
-    "price_quotes": ("quoted_at", "30 minutes"),
+    # The Sheet job runs every five minutes; a ten-minute window covers a
+    # delayed run without continuously re-sending a large 30-minute history.
+    "price_quotes": ("quoted_at", "10 minutes"),
     "data_quality_checks": ("checked_at", "2 hours"),
     "ingest_runs": ("started_at", "2 hours"),
 }
