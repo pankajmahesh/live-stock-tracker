@@ -1331,40 +1331,6 @@ CREATE TABLE public.upcoming_events (
 
 
 --
--- Name: us_fundamentals; Type: TABLE; Schema: public; Owner: -
---
-
-CREATE TABLE public.us_fundamentals (
-    ticker text NOT NULL,
-    as_of_date date NOT NULL,
-    company text,
-    sector text,
-    exchange text,
-    price numeric,
-    market_cap_usd numeric,
-    pe_ttm numeric,
-    eps_ttm numeric,
-    dividend_yield_pct numeric,
-    source text NOT NULL,
-    fetched_at timestamp with time zone DEFAULT now() NOT NULL
-);
-
-
---
--- Name: us_pages_raw; Type: TABLE; Schema: public; Owner: -
---
-
-CREATE TABLE public.us_pages_raw (
-    ticker text NOT NULL,
-    as_of_date date NOT NULL,
-    source text NOT NULL,
-    url text,
-    page_html text,
-    fetched_at timestamp with time zone DEFAULT now() NOT NULL
-);
-
-
---
 -- Name: v_latest_quote; Type: VIEW; Schema: public; Owner: -
 --
 
@@ -1976,22 +1942,6 @@ ALTER TABLE ONLY public.universe_lists
 
 ALTER TABLE ONLY public.upcoming_events
     ADD CONSTRAINT upcoming_events_pkey PRIMARY KEY (security_id, event_type, event_date);
-
-
---
--- Name: us_fundamentals us_fundamentals_pkey; Type: CONSTRAINT; Schema: public; Owner: -
---
-
-ALTER TABLE ONLY public.us_fundamentals
-    ADD CONSTRAINT us_fundamentals_pkey PRIMARY KEY (ticker, as_of_date);
-
-
---
--- Name: us_pages_raw us_pages_raw_pkey; Type: CONSTRAINT; Schema: public; Owner: -
---
-
-ALTER TABLE ONLY public.us_pages_raw
-    ADD CONSTRAINT us_pages_raw_pkey PRIMARY KEY (ticker, as_of_date, source);
 
 
 --

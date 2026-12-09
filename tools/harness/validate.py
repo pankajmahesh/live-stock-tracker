@@ -107,17 +107,6 @@ def run_checks() -> list[dict]:
         add("every active stock has a quality status", "PASS" if unstatused == 0 else "WARN",
             f"{scored} scored, {unstatused} active stocks with no quality status")
 
-        # ---- US and Indian separation
-        cur.execute("""SELECT s.symbol FROM securities s
-                       WHERE s.symbol IN (SELECT ticker FROM us_fundamentals)""")
-        overlap = [r[0] for r in cur.fetchall()]
-        add("US and Indian tables do not overlap", "PASS" if not overlap else "FAIL",
-            "no shared symbols" if not overlap else f"shared symbols: {overlap}")
-
-        cur.execute("SELECT COUNT(*) FROM us_fundamentals WHERE as_of_date = %s", (today,))
-        us_today = cur.fetchone()[0]
-        add("US fundamentals captured today", "PASS" if us_today > 0 else "WARN", f"{us_today} US stock rows today")
-
         # ---- forward log and picks
         cur.execute("SELECT COUNT(DISTINCT as_of_date) FROM signal_forward_log WHERE rule_id = 'value_roe_v1'")
         runs = cur.fetchone()[0]

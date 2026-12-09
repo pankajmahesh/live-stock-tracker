@@ -40,23 +40,7 @@ export default function Top15View() {
   const [detailLoading, setDetailLoading] = useState(false);
   const [analyzingStock, setAnalyzingStock] = useState<string | null>(null);
   const [analysisResult, setAnalysisResult] = useState<any>(null);
-  const [tab, setTab] = useState<'live' | 'rule' | 'us'>('live');
-  const [usExposure, setUsExposure] = useState<any[]>([]);
-  const [usRows, setUsRows] = useState<any[]>([]);
-
-  useEffect(() => {
-    fetch('/api/us-top?limit=15')
-      .then(r => r.json())
-      .then(d => setUsRows(d.rows ?? []))
-      .catch(() => setUsRows([]));
-  }, []);
-
-  useEffect(() => {
-    fetch('/api/us-exposure')
-      .then(r => r.json())
-      .then(d => setUsExposure(d.stocks ?? []))
-      .catch(() => setUsExposure([]));
-  }, []);
+  const [tab, setTab] = useState<'live' | 'rule'>('live');
   const [analysisLoading, setAnalysisLoading] = useState(false);
   // Load core 15 with conviction + price data. Used on mount and after each enrich round.
   const loadStocks = useCallback(async () => {
@@ -147,9 +131,7 @@ export default function Top15View() {
   // Enrich the core 15 through the shared job flow
   const handleEnrichClick = () => enrichAll(stocks.map((st) => st.symbol));
 
-  const usStockRows = usRows;
-  const usSymbols = new Set(usExposure.map((u: any) => u.symbol));
-  const visibleStocks = tab === 'us' ? stocks.filter(st => usSymbols.has(st.symbol)) : stocks;
+  const visibleStocks = stocks;
 
   // Analyze stock - trigger agent and show results
   const handleAnalyzeClick = async (symbol: string) => {
@@ -263,63 +245,16 @@ export default function Top15View() {
         />
 
         <div className="flex gap-2 mb-3">
-          {(['live', 'rule', 'us'] as const).map(t => (
+          {(['live', 'rule'] as const).map(t => (
             <button
               key={t}
               onClick={() => setTab(t)}
               className={`px-3 py-1 text-sm rounded border ${tab === t ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-700 border-gray-300 hover:bg-gray-50'}`}
             >
-              {t === 'live' ? `Live (${stocks.length})` : t === 'rule' ? 'Historical rule' : `US (${usStockRows.length})`}
+              {t === 'live' ? `Live (${stocks.length})` : 'Historical rule'}
             </button>
           ))}
         </div>
-        {tab === 'us' && (
-          <div className="mb-3 text-sm text-gray-700 bg-blue-50 border border-blue-100 rounded p-3">
-            <div className="font-semibold mb-1">US exposure (disclosed figures only)</div>
-            {usExposure.length === 0 && <div>No disclosed US figures found.</div>}
-            {usExposure.map((u: any) => (
-              <div key={u.symbol} className="mb-1">
-                <strong>{u.symbol}</strong> {u.company}: {u.us_share_pct}% ({u.measure}, {u.period}).{' '}
-                <a href={u.url} target="_blank" rel="noreferrer" className="text-blue-600 underline">{u.source}</a>
-                {' '}Confidence: {u.confidence}.
-              </div>
-            ))}
-            <div className="text-xs text-gray-500 mt-1">The other Top 15 stocks do not disclose a US share in the filings we checked.</div>
-          </div>
-        )}
-        {tab === 'us' && (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b border-gray-200">
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">Rank</th>
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">Ticker</th>
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">Company</th>
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">Sector</th>
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">Price (US$)</th>
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">Market cap (US$ bn)</th>
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">P/E</th>
-                  <th className="text-left py-3 px-4 font-semibold text-gray-900">Dividend yield</th>
-                </tr>
-              </thead>
-              <tbody>
-                {usStockRows.map((r: any) => (
-                  <tr key={r.ticker} className="border-b border-gray-100 hover:bg-gray-50 transition">
-                    <td className="py-3 px-4 text-gray-600">#{r.rank}</td>
-                    <td className="py-3 px-4 font-semibold text-gray-900">{r.ticker}</td>
-                    <td className="py-3 px-4 text-gray-700 text-sm">{r.company || r.name}{r.missing ? ' (no data yet)' : ''}</td>
-                    <td className="py-3 px-4 text-gray-700 text-sm">{r.sector || '—'}</td>
-                    <td className="py-3 px-4 text-gray-900">{r.price != null ? Number(r.price).toFixed(2) : '—'}</td>
-                    <td className="py-3 px-4 text-gray-900">{r.market_cap_usd != null ? (Number(r.market_cap_usd) / 1e9).toFixed(1) : '—'}</td>
-                    <td className="py-3 px-4 text-gray-900">{r.pe_ttm != null ? Number(r.pe_ttm).toFixed(1) : '—'}</td>
-                    <td className="py-3 px-4 text-gray-900">{r.dividend_yield_pct != null ? `${Number(r.dividend_yield_pct).toFixed(2)}%` : '—'}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            {usStockRows.length === 0 && <div className="text-sm text-gray-500 py-4">No US stock data available right now.</div>}
-          </div>
-        )}
         {tab === 'live' && (
           <div className="overflow-x-auto">
             <table className="w-full text-sm">

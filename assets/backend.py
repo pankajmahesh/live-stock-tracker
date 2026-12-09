@@ -290,8 +290,6 @@ if value_signals_bp is not None:
 # Stock Universe tab: paged, filterable list (see assets/universe_api.py)
 from universe_api import universe_bp  # noqa: E402
 app.include_router(universe_bp)
-from us_market_api import us_market_bp  # noqa: E402
-app.include_router(us_market_bp)
 
 # Live agent status for the dashboard (real signals, see assets/agents_live_api.py)
 if agents_live_bp is not None:
@@ -844,38 +842,6 @@ def attach_forward(rows):
     for r in rows:
         r["forward_roe"] = counts.get((r["symbol"], "value_roe_v1"))
         r["forward_pb"] = counts.get((r["symbol"], "value_pb_v2"))
-
-
-@app.get("/api/us-top")
-def us_top(limit: int = 15):
-    """Top US companies by market cap, in the order of data/us/top15_marketcap.json (companiesmarketcap.com ranking).
-    Fundamentals come from the latest US capture for each ticker."""
-    import json
-    from pg import connect
-    limit = max(1, min(limit, 50))
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "us", "top15_marketcap.json")
-    with open(path, encoding="utf-8") as f:
-        src = json.load(f)
-    wanted = src["top15"][:limit]
-    with connect() as conn, conn.cursor() as cur:
-        cur.execute("""SELECT DISTINCT ON (ticker) ticker, company, sector, exchange, price, market_cap_usd,
-                              pe_ttm, eps_ttm, dividend_yield_pct, as_of_date, source
-                       FROM us_fundamentals ORDER BY ticker, as_of_date DESC""")
-        cols = [d.name for d in cur.description]
-        by = {r[0]: dict(zip(cols, r)) for r in cur.fetchall()}
-    rows = []
-    for w in wanted:
-        r = by.get(w["ticker"]) or by.get(w["ticker"].replace("-", "."))
-        row = {"rank": w["rank"], "ticker": w["ticker"], "name": w["name"], "missing": r is None}
-        if r:
-            for k in ("company", "sector", "exchange", "price", "market_cap_usd", "pe_ttm", "eps_ttm", "dividend_yield_pct", "source"):
-                row[k] = r[k]
-            row["as_of_date"] = r["as_of_date"].isoformat()
-            for k in ("price", "market_cap_usd", "pe_ttm", "eps_ttm", "dividend_yield_pct"):
-                row[k] = None if row[k] is None else float(row[k])
-        rows.append(row)
-    return {"status": "ok", "ranking": src["ranking"], "source": src["source"], "count": len(rows), "rows": rows,
-            "asOf": datetime.datetime.now().isoformat()}
 
 
 @app.get("/api/operations")

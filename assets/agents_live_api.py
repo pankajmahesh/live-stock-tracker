@@ -173,7 +173,6 @@ def _agents_live_uncached():
             "Mon-Fri 15:45 and 18:30"),
         job("Screener Refresh + Daily Pipeline", "tools/screener_refresh_schedule.sh; db/daily_pipeline.py",
             "daily_pipeline.log", "Mon-Fri 16:00 (then rebuild final table and Ollama top 60)"),
-        job("US Capture", "db/capture_us_stocks.py", "us_capture.log", "Mon-Fri 16:00"),
         job("Top 15 Rule", "db/top15_rule.py", "top15_rule.log", "Mon-Fri 19:00"),
         job("Forward Log (score)", "db/forward_log.py score", "forward_log.log", "Daily 18:45"),
         job("Forward Snapshot", "db/forward_log.py snapshot", "forward_log.log", "1st of month 18:30"),
