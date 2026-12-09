@@ -54,7 +54,10 @@ def pg_counts() -> dict[str, int]:
     code, output = run("sudo", "-u", "postgres", "psql", "-d", DB_NAME, "-At", "-F", "|", "-c", query)
     if code:
         raise RuntimeError(output)
-    return {name: int(count) for name, count in (line.split("|", 1) for line in output.splitlines() if line)}
+    return {
+        name: int(count)
+        for name, count in (line.split("|", 1) for line in output.splitlines() if "|" in line)
+    }
 
 
 def mysql_counts() -> dict[str, int]:
