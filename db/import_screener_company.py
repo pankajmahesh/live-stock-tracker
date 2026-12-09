@@ -48,6 +48,15 @@ def fy_date(label):
     return dt.date(year, month, last_day)
 
 
+def latest_number(values):
+    """Return the last usable figure from a Screener period-value mapping."""
+    for value in reversed(list((values or {}).values())):
+        parsed = pct(value)
+        if parsed is not None:
+            return parsed
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", default=TARGET)
@@ -107,6 +116,24 @@ def main():
                          pct(cagr.get("Compounded Sales Growth", {}).get("3 Years")),
                          pct(cagr.get("Return on Equity", {}).get("3 Years")),
                          raw_id))
+
+            # The public headline block does not include promoter holding or
+            # D/E. Fill them from the cached full Screener sections.
+            balance = d.get("balanceSheet", {}).get("data", {}) or {}
+            borrowings = latest_number(balance.get("Borrowings"))
+            equity_capital = latest_number(balance.get("Equity Capital"))
+            reserves = latest_number(balance.get("Reserves"))
+            debt_to_equity = (borrowings / (equity_capital + reserves)
+                              if borrowings is not None and equity_capital is not None and reserves is not None
+                              and equity_capital + reserves > 0 else None)
+            shareholding = d.get("shareholding", {}).get("data", {}) or {}
+            promoter_pct = latest_number(shareholding.get("Promoters"))
+            cur.execute("""INSERT INTO screener_top_ratios (security_id, as_of_date, debt_to_equity, promoter_pct)
+                           VALUES (%s, %s, %s, %s)
+                           ON CONFLICT (security_id, as_of_date) DO UPDATE SET
+                             debt_to_equity = COALESCE(EXCLUDED.debt_to_equity, screener_top_ratios.debt_to_equity),
+                             promoter_pct = COALESCE(EXCLUDED.promoter_pct, screener_top_ratios.promoter_pct)""",
+                        (sid, today, debt_to_equity, promoter_pct))
 
             fcf = d.get("cashFlow", {}).get("data", {}).get("Free Cash Flow", {}) or {}
             roce = d.get("ratios", {}).get("data", {}).get("ROCE %", {}) or {}

@@ -164,7 +164,10 @@ def main():
                                peg_ratio=COALESCE(EXCLUDED.peg_ratio, screener_top_ratios.peg_ratio),
                                url=EXCLUDED.url, fetched_at=now()""",
                         (sid, today, num(top.get("Market Cap")), num(top.get("Current Price")), num(top.get("Stock P/E")),
-                         num(top.get("Industry PE")), num(top.get("Book Value")), num(top.get("Price to book value")),
+                         num(top.get("Industry PE")), num(top.get("Book Value")),
+                         (num(top.get("Current Price")) / num(top.get("Book Value"))
+                          if num(top.get("Current Price")) is not None and num(top.get("Book Value")) not in (None, 0)
+                          else num(top.get("Price to book value"))),
                          num(top.get("ROE")), num(top.get("ROCE")), num(top.get("ROIC")), num(top.get("Debt")),
                          num(top.get("Promoter holding")), num(de_label(top)), url, num(top.get("PEG Ratio"))))
             conn.commit()
