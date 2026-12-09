@@ -60,7 +60,8 @@ n AS (
 ),
 base AS (
     SELECT s.id, s.symbol, s.company_name AS company, s.sector,
-           f.price, q.score AS quality, t.price_to_book AS pb, COALESCE(t.roe_pct, c.roe_3y_pct) AS roe,
+           COALESCE(f.price, lq.price) AS price, q.score AS quality, t.price_to_book AS pb,
+           COALESCE(t.roe_pct, c.roe_3y_pct) AS roe,
            COALESCE(t.roce_pct, fy.roce_pct) AS roce, t.debt_to_equity AS de, t.promoter_pct AS promoter,
            f.operating_margin AS opm, f.profit_margin AS npm,
            cp.business_segment AS segment,
@@ -69,6 +70,9 @@ base AS (
            n.conviction, n.verdict
     FROM securities s
     LEFT JOIN stock_final f ON f.security_id = s.id
+    LEFT JOIN LATERAL (SELECT price FROM price_quotes x
+                       WHERE x.security_id = s.id AND x.source = 'google_sheet'
+                       ORDER BY x.quoted_at DESC LIMIT 1) lq ON true
     LEFT JOIN q ON q.security_id = s.id
     LEFT JOIN t ON t.security_id = s.id
     LEFT JOIN c ON c.security_id = s.id
