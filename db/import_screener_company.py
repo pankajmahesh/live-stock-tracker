@@ -128,12 +128,12 @@ def main():
                               and equity_capital + reserves > 0 else None)
             shareholding = d.get("shareholding", {}).get("data", {}) or {}
             promoter_pct = latest_number(shareholding.get("Promoters"))
-            cur.execute("""INSERT INTO screener_top_ratios (security_id, as_of_date, debt_to_equity, promoter_pct)
-                           VALUES (%s, %s, %s, %s)
+            cur.execute("""INSERT INTO screener_top_ratios (security_id, as_of_date, debt_to_equity, promoter_pct, url)
+                           VALUES (%s, %s, %s, %s, %s)
                            ON CONFLICT (security_id, as_of_date) DO UPDATE SET
                              debt_to_equity = COALESCE(EXCLUDED.debt_to_equity, screener_top_ratios.debt_to_equity),
                              promoter_pct = COALESCE(EXCLUDED.promoter_pct, screener_top_ratios.promoter_pct)""",
-                        (sid, today, debt_to_equity, promoter_pct))
+                        (sid, today, debt_to_equity, promoter_pct, doc.get("url") or f"https://www.screener.in/company/{sym}/"))
 
             fcf = d.get("cashFlow", {}).get("data", {}).get("Free Cash Flow", {}) or {}
             roce = d.get("ratios", {}).get("data", {}).get("ROCE %", {}) or {}
