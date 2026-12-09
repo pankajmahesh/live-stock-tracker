@@ -21,7 +21,6 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import mysql.connector
-import psycopg
 from dotenv import dotenv_values
 
 
@@ -46,17 +45,16 @@ def api_healthy() -> bool:
         return False
 
 
-def database_url() -> str:
-    return ENV.get("DATABASE_URL", f"postgresql:/// {DB_NAME}").replace("/ ", "/")
-
-
 def pg_counts() -> dict[str, int]:
-    with psycopg.connect(database_url()) as conn, conn.cursor() as cur:
-        counts = {}
-        for table in WATCHED_TABLES:
-            cur.execute(f'SELECT COUNT(*) FROM "{table}"')
-            counts[table] = cur.fetchone()[0]
-        return counts
+    # The timer runs as root so it can restart the API.  PostgreSQL local peer
+    # auth deliberately rejects root, therefore query through its service user.
+    query = " UNION ALL ".join(
+        f"SELECT '{table}', COUNT(*) FROM \"{table}\"" for table in WATCHED_TABLES
+    )
+    code, output = run("sudo", "-u", "postgres", "psql", "-d", DB_NAME, "-At", "-F", "\t", "-c", query)
+    if code:
+        raise RuntimeError(output)
+    return {name: int(count) for name, count in (line.split("\t", 1) for line in output.splitlines() if line)}
 
 
 def mysql_counts() -> dict[str, int]:
