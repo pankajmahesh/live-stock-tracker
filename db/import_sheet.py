@@ -39,6 +39,11 @@ from dbconfig import TARGET as DEFAULT_TARGET
 def run(conn, csv_text):
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
+    # The sheet is the canonical raw source.  Keeping every 30-second row in
+    # the small EC2 PostgreSQL volume quickly consumes its disk.  Set this to
+    # true only for a temporary forensic capture; the operational values below
+    # (quotes, ranges and fundamentals) are always retained.
+    store_raw_payloads = os.environ.get("STORE_RAW_PAYLOADS", "false").lower() in {"1", "true", "yes"}
     rows = list(csv.DictReader(io.StringIO(csv_text)))
     counts = {"rows": len(rows), "securities": 0, "quotes": 0, "ranges": 0, "fundamentals": 0,
               "skipped_no_price": 0, "rejected": 0}
@@ -85,12 +90,14 @@ def run(conn, csv_text):
                     sec_id = cur.fetchone()[0]
                     counts["securities"] += 1
 
-                    cur.execute(
-                        """INSERT INTO raw_payloads (ingest_run_id, security_id, source, fetched_at, payload, payload_sha256)
-                           VALUES (%s, %s, 'google_sheet_live', %s, %s, %s) RETURNING id""",
-                        (run_id, sec_id, now, Jsonb(row), hashlib.sha256(payload.encode()).hexdigest()),
-                    )
-                    raw_id = cur.fetchone()[0]
+                    raw_id = None
+                    if store_raw_payloads:
+                        cur.execute(
+                            """INSERT INTO raw_payloads (ingest_run_id, security_id, source, fetched_at, payload, payload_sha256)
+                               VALUES (%s, %s, 'google_sheet_live', %s, %s, %s) RETURNING id""",
+                            (run_id, sec_id, now, Jsonb(row), hashlib.sha256(payload.encode()).hexdigest()),
+                        )
+                        raw_id = cur.fetchone()[0]
 
                     cur.execute(
                         """INSERT INTO price_quotes (security_id, quoted_at, price, volume, source)
