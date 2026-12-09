@@ -102,7 +102,8 @@ def technicals_for(symbols: list, cur) -> dict:
 def fundamentals_for(symbols: list, cur) -> dict:
     """Stored Screener fundamentals and the v2 quality score, per symbol (latest values)."""
     cur.execute("""
-        SELECT s.symbol, q.score, t.roe_pct, t.roce_pct, t.roic_pct, t.stock_pe, t.industry_pe,
+        SELECT s.symbol, q.score, COALESCE(t.roe_pct, c.roe_3y_pct) AS roe_pct,
+               COALESCE(t.roce_pct, fy.roce_pct) AS roce_pct, t.roic_pct, t.stock_pe, t.industry_pe,
                t.price_to_book, t.promoter_pct, f.debt_to_equity, c.profit_cagr_3y_pct, c.sales_cagr_3y_pct
         FROM securities s
         LEFT JOIN stock_final f ON f.security_id = s.id
@@ -111,8 +112,10 @@ def fundamentals_for(symbols: list, cur) -> dict:
                            ORDER BY x.computed_at DESC LIMIT 1) q ON true
         LEFT JOIN LATERAL (SELECT * FROM screener_top_ratios x WHERE x.security_id = s.id
                            ORDER BY x.as_of_date DESC LIMIT 1) t ON true
-        LEFT JOIN LATERAL (SELECT profit_cagr_3y_pct, sales_cagr_3y_pct FROM screener_company_summary x
+        LEFT JOIN LATERAL (SELECT profit_cagr_3y_pct, sales_cagr_3y_pct, roe_3y_pct FROM screener_company_summary x
                            WHERE x.security_id = s.id ORDER BY x.as_of_date DESC LIMIT 1) c ON true
+        LEFT JOIN LATERAL (SELECT roce_pct FROM screener_fundamentals_yearly x
+                           WHERE x.security_id = s.id ORDER BY x.fiscal_year_end DESC LIMIT 1) fy ON true
         WHERE s.symbol = ANY(%s)
     """, (symbols,))
     cols = [d.name for d in cur.description]
