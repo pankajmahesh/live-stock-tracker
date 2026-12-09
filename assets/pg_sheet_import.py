@@ -46,6 +46,13 @@ def scheduled_sheet_import_pg() -> dict:
                 # Stocks with no sheet quote in the last 10 minutes: latest Yahoo Finance 1-minute price
                 counts["yahoo_fallback"] = yahoo_fallback(cur)
             conn.commit()
+        # Keep the remote MySQL reporting database current without allowing a
+        # shared-host outage to interrupt the live pricing agent.
+        from mysql_mirror import mirror_tables
+        counts["mysql_mirrored"] = mirror_tables([
+            "securities", "price_quotes", "price_ranges_52w", "stock_final",
+            "data_quality_checks", "ingest_runs",
+        ])
         logger.info(f"Sheet import (PostgreSQL): {counts}")
         return {"status": "ok", **counts}
     except Exception as e:

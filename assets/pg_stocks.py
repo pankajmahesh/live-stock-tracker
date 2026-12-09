@@ -149,3 +149,5 @@ def save_enrichment_result(symbol: str, conviction, trend, verdict, insight=None
         """, (conviction, trend, verdict, insight, e.get("conviction_a"), e.get("conviction_b"),
               e.get("model_a"), e.get("model_b"), e.get("agreement_gap"), e.get("confident"), symbol))
         conn.commit()
+    from mysql_mirror import mirror_tables
+    mirror_tables(["ollama_conviction"])
