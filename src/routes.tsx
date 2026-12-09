@@ -5,7 +5,6 @@ import Top15View from './components/Top15View'
 import OperationsDashboard from './components/OperationsDashboard'
 import AnalyzeStock from './components/AnalyzeStock'
 import PortfolioResearchWidget from './components/PortfolioResearchWidget'
-import LegacyView from './components/LegacyView'
 import StockUniverse from './components/StockUniverse'
 import StockVerification from './components/StockVerification'
 
@@ -59,10 +58,6 @@ export const routes: RouteObject[] = [
   {
     path: '/verify',
     element: <StockVerification />
-  },
-  {
-    path: '/legacy',
-    element: <LegacyView />
   },
   {
     path: '/universe',

@@ -2,14 +2,12 @@ import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react
 import { routes } from './routes'
 import PortfolioDashboard from './components/PortfolioDashboard'
 import Top15View from './components/Top15View'
-import LegacyView from './components/LegacyView'
 import './App.css'
 
 // Tabs that stay mounted while the user is on other pages. Unmounting them would
 // drop their in-flight enrich progress and status message. Hidden with CSS instead.
 const KEPT_ALIVE_TABS: { path: string; element: JSX.Element }[] = [
   { path: '/top15', element: <Top15View /> },
-  { path: '/legacy', element: <LegacyView /> },
 ]
 
 function KeptAliveTabs() {
@@ -31,7 +29,6 @@ function Navigation() {
   const navItems = [
     { path: '/', label: 'Home', icon: '🏠' },
     { path: '/top15', label: 'Top 15', icon: '⭐' },
-    { path: '/legacy', label: 'Legacy', icon: '📜' },
     { path: '/universe', label: 'Stock Universe', icon: '📊' },
     { path: '/operations', label: 'Operations', icon: '⚙️' }
   ]
