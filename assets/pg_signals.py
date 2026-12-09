@@ -2,6 +2,8 @@
 import logging
 from datetime import datetime, timedelta
 
+import psycopg
+
 from pg import connect
 
 logger = logging.getLogger(__name__)
