@@ -83,7 +83,7 @@ def mirror_tables(tables: list[str]) -> dict[str, int]:
                     if table in RECENT_WINDOWS:
                         column, window = RECENT_WINDOWS[table]
                         source.execute(
-                            f"SELECT * FROM {table} WHERE {column} >= now() - interval %s",
+                            f"SELECT * FROM {table} WHERE {column} >= now() - %s::interval",
                             (window,),
                         )
                     else:
