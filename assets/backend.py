@@ -1799,6 +1799,32 @@ async def refresh_from_google_sheets():
         return {"ok": False, "error": str(e)}
 
 
+@app.post("/api/analysis/claude/{symbol}")
+async def analyze_with_claude(symbol: str):
+    """Run a factual Claude/Bedrock research pass over stored stock context.
+
+    This endpoint never fetches internet data or writes a trade decision.  It
+    exposes the structured assessment to the caller, which may choose to save
+    it through the configured agent-memory store.
+    """
+    from bedrock_stock_analysis import BedrockAnalysisError, analyze_stock_context
+    from pg_stocks import enrich_rows
+
+    wanted = symbol.strip().upper()
+    if not wanted:
+        raise HTTPException(status_code=400, detail="symbol is required")
+    try:
+        rows = enrich_rows([wanted], limit=1)
+        if not rows:
+            raise HTTPException(status_code=404, detail=f"No stored data for {wanted}")
+        return analyze_stock_context(rows[0])
+    except HTTPException:
+        raise
+    except BedrockAnalysisError as exc:
+        logging.error("Claude analysis failed for %s: %s", wanted, exc)
+        raise HTTPException(status_code=503, detail=str(exc))
+
+
 @app.post("/api/enrichment/conviction")
 async def enrich_conviction(limit: int = 50, symbols: str = None):
     """
