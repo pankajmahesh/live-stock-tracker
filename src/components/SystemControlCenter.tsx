@@ -138,7 +138,7 @@ export default function SystemControlCenter() {
     const fetchSystemData = async () => {
       try {
         // Fetch tier status
-        const statusRes = await fetch('/api/agents/status');
+        const statusRes = await fetch('http://localhost:8000/api/agents/status');
         if (statusRes.ok) {
           const statusData = await statusRes.json();
           // Update agents based on tier status
@@ -172,7 +172,7 @@ export default function SystemControlCenter() {
         }
 
         // Fetch data freshness (ALL 891 stocks)
-        const freshnessRes = await fetch('/api/data-freshness');
+        const freshnessRes = await fetch('http://localhost:8000/api/data-freshness');
         if (freshnessRes.ok) {
           const freshnessData = await freshnessRes.json();
           if (freshnessData.stocks && Array.isArray(freshnessData.stocks)) {
@@ -199,7 +199,7 @@ export default function SystemControlCenter() {
         }
 
         // Fetch data quality
-        const qualityRes = await fetch('/api/data-quality');
+        const qualityRes = await fetch('http://localhost:8000/api/data-quality');
         if (qualityRes.ok) {
           const qualityData = await qualityRes.json();
           const health = {
@@ -248,7 +248,7 @@ export default function SystemControlCenter() {
     setIsRefreshingSheets(true);
     setRefreshMessage('Fetching data from Google Sheets...');
     try {
-      const response = await fetch('/api/refresh/from-google-sheets', {
+      const response = await fetch('http://localhost:8000/api/refresh/from-google-sheets', {
         method: 'POST'
       });
       const data = await response.json();
@@ -410,8 +410,7 @@ export default function SystemControlCenter() {
                   borderRadius: '8px',
                   cursor: 'pointer',
                   textAlign: 'left',
-                  transition: 'all 0.2s',
-                  hover: { backgroundColor: 'rgb(243, 244, 246)' }
+                  transition: 'all 0.2s'
                 }}
                 onMouseOver={(e) => {
                   e.currentTarget.style.backgroundColor = 'rgb(243, 244, 246)';
@@ -435,7 +434,7 @@ export default function SystemControlCenter() {
                     {badge.label}
                   </span>
                 </div>
-                <div style={{ fontSize: '12px', color: 'rgb(107, 114, 128)', space: '4px' }}>
+                <div style={{ fontSize: '12px', color: 'rgb(107, 114, 128)' }}>
                   <p style={{ margin: '4px 0' }}>Last run: <span style={{ color: 'rgb(17, 24, 39)' }}>{agent.lastRun}</span></p>
                   <p style={{ margin: '4px 0' }}>Success rate: <span style={{ color: agent.successRate >= 95 ? 'rgb(22, 163, 74)' : 'rgb(185, 28, 28)', fontWeight: 'bold' }}>{agent.successRate}%</span></p>
                   <p style={{ margin: '4px 0' }}>Next: {agent.nextSchedule}</p>

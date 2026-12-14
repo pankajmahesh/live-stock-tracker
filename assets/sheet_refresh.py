@@ -59,9 +59,27 @@ def _column(row, *names):
     return None
 
 
+SHEET_FETCH_ATTEMPTS = 3
+SHEET_FETCH_BACKOFF_SECONDS = (2, 5)
+
+
 def fetch_live_sheet():
-    """Live export only. A stale cache must not be written as if it were current."""
-    response = requests.get(SHEET_CSV_URL, timeout=60, allow_redirects=True)
-    if response.status_code != 200 or not response.text.strip():
-        raise RuntimeError(f"sheet fetch failed: HTTP {response.status_code}")
-    return response.text
+    """Live export only. A stale cache must not be written as if it were current.
+
+    Retries timeouts, connection resets and non-200 answers with a short backoff,
+    then raises so the caller records the failure. Nothing stale is returned.
+    """
+    import time
+
+    last_error = None
+    for attempt in range(SHEET_FETCH_ATTEMPTS):
+        try:
+            response = requests.get(SHEET_CSV_URL, timeout=60, allow_redirects=True)
+            if response.status_code == 200 and response.text.strip():
+                return response.text
+            last_error = f"HTTP {response.status_code}"
+        except requests.RequestException as exc:
+            last_error = type(exc).__name__
+        if attempt < SHEET_FETCH_ATTEMPTS - 1:
+            time.sleep(SHEET_FETCH_BACKOFF_SECONDS[attempt])
+    raise RuntimeError(f"sheet fetch failed after {SHEET_FETCH_ATTEMPTS} attempts: {last_error}")

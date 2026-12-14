@@ -213,14 +213,13 @@ def start_scheduler(portfolio: dict) -> bool:
             coalesce=True
         )
 
-        # Job: Google Sheet import every five minutes.  The remote MySQL mirror
-        # is deliberately batched so the single EC2 worker never overlaps runs.
+        # Job: Google Sheet import every 30 seconds (prices, volume, market cap, 52-week range)
         from pg_sheet_import import scheduled_sheet_import_pg as scheduled_sheet_import
         scheduler.add_job(
             func=scheduled_sheet_import,
-            trigger=CronTrigger(day_of_week="mon-fri", hour="9-15", minute="*/5", second=0, timezone=IST),
+            trigger=CronTrigger(day_of_week="mon-fri", hour="9-15", minute="*", second="0,30", timezone=IST),
             id="sheet_import_job",
-            name="Google Sheet import (every 5 minutes, market hours)",
+            name="Google Sheet import (every 30 seconds, market hours)",
             replace_existing=True,
             max_instances=1,
             coalesce=True,

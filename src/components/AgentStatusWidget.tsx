@@ -8,7 +8,7 @@ export default function AgentStatusWidget() {
     setLoading(true);
     try {
       const response = await fetch(
-        `/api/agent/research-summary?_t=${Date.now()}`,
+        `http://localhost:8000/api/agent/research-summary?_t=${Date.now()}`,
         {
           headers: {
             'Cache-Control': 'no-cache',
@@ -87,7 +87,7 @@ export default function AgentStatusWidget() {
             <div className="bg-orange-50 p-3 rounded-lg border border-orange-200">
               <p className="text-xs text-gray-600 font-semibold">Anomalies Found</p>
               <p className="text-2xl font-bold text-orange-600">
-                {Object.values(status?.anomalies_by_stock || {}).reduce(
+                {(Object.values(status?.anomalies_by_stock || {}) as number[]).reduce(
                   (a: number, b: number) => a + b,
                   0
                 ) || 0}

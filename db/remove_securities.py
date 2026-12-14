@@ -1,7 +1,11 @@
-"""Remove securities and every row that references them, in one transaction.
+"""Deactivate securities by default. Their price and fundamentals history stays, so back-tests still see them.
 
 Usage:
-    python db/remove_securities.py RACE IWP
+    python db/remove_securities.py RACE IWP          # deactivate: is_active = false, history kept
+    python db/remove_securities.py --hard RACE IWP   # delete the security and every row that references it
+
+Deleting removes history that back-tests need (survivorship bias). Use --hard only for entries that
+were never real securities, such as duplicates or bad symbols.
 """
 import sys
 import psycopg
@@ -41,16 +45,35 @@ OTHERS = ["manual_inputs", "strict_rule_all", "universe_members", "prices_daily"
           "data_quarantine", "synthetic_insider_signals", "stock_final", "fundamental_snapshots"]
 
 
+def deactivate(symbols):
+    with psycopg.connect(TARGET) as conn, conn.cursor() as cur:
+        cur.execute("UPDATE securities SET is_active = false WHERE symbol = ANY(%s) RETURNING symbol", (symbols,))
+        done = [r[0] for r in cur.fetchall()]
+        missing = sorted(set(symbols) - set(done))
+        cur.execute("""INSERT INTO data_quality_checks (check_name, entity_type, status, detail)
+                       VALUES ('securities_deactivated', 'securities', 'pass', %s)""",
+                    (psycopg.types.json.Jsonb({"symbols": done}),))
+        conn.commit()
+    print(f"deactivated: {', '.join(done) or 'none'}")
+    if missing:
+        print(f"not found: {', '.join(missing)}")
+    return 0
+
+
 def main():
-    symbols = [s.upper() for s in sys.argv[1:]]
+    args = sys.argv[1:]
+    hard = "--hard" in args
+    symbols = [s.upper() for s in args if s != "--hard"]
+    if not symbols:
+        raise SystemExit("give at least one symbol")
+    if not hard:
+        return deactivate(symbols)
     # Forward-test rules are frozen: a stock the forward test has called keeps its price history, so it is deactivated, never deleted.
     with psycopg.connect(TARGET) as guard_conn, guard_conn.cursor() as guard_cur:
         guard_cur.execute("SELECT DISTINCT symbol FROM signal_forward_log WHERE symbol = ANY(%s)", (symbols,))
         protected = sorted(r[0] for r in guard_cur.fetchall())
     if protected:
         sys.exit(f"refused: {protected} appear in the forward test. Deactivate them (securities.is_active = false) instead of deleting.")
-    if not symbols:
-        raise SystemExit("give at least one symbol")
     with psycopg.connect(TARGET) as conn, conn.cursor() as cur:
         cur.execute("SELECT id, symbol FROM securities WHERE symbol = ANY(%s)", (symbols,))
         found = cur.fetchall()

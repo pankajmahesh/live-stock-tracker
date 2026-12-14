@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AgCharts, AllCommunityModule, ModuleRegistry } from 'ag-charts-community';
+import TechnicalPanel from './TechnicalPanel';
 
 ModuleRegistry.registerModules([AllCommunityModule]);
 
@@ -19,11 +20,11 @@ type RuleResponse = {
   rule_id: string;
   as_of: string;
   universe_checked: number;
+  qualified?: number;
   status: string;
-  reason?: string;
   track_record: {
     cost_per_replacement_pct: number;
-    summary: { months: number; avg_net_excess_pct: number; t_stat: number; beats_median_pct: number; avg_turnover_pct: number } | null;
+    summary: { months_scored: number; months_skipped: number; avg_net_excess_pct: number; t_stat_naive: number | null; months_beating_universe_pct: number; avg_turnover_pct: number } | null;
   } | null;
   stocks: RuleStock[];
 };
@@ -34,7 +35,7 @@ type Trends = {
             eps: number | null; pe_year_end: number | null }[];
 };
 
-const API = '';
+const API = 'http://localhost:8000';
 const GROWTH_CAP = 100;
 const COLORS = { price: '#2563eb', growth: '#ea580c', roce: '#16a34a', pe: '#dc2626' };
 const fmt1 = (v: number | null | undefined) => (v === null || v === undefined ? '-' : v.toFixed(1));
@@ -191,6 +192,7 @@ function TrendsPanel({ stock, onClose }: { stock: RuleStock; onClose: () => void
             <div className="text-xs text-gray-500 mt-2">Blank means the value is not in the stored data. Nothing is estimated.</div>
           </>
         )}
+        <TechnicalPanel symbol={stock.symbol} />
       </aside>
     </>
   );
@@ -213,22 +215,38 @@ export default function Top15RuleView() {
     )).then(entries => setChecks(Object.fromEntries(entries.filter(e => e !== null) as [string, { a: boolean; b: boolean; c: boolean }][])));
   }, [data]);
 
-  useEffect(() => {
+  const [refreshing, setRefreshing] = useState(false);
+  const [refreshMsg, setRefreshMsg] = useState('');
+
+  const loadList = () =>
     fetch(`${API}/api/top15/rule`)
       .then(r => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
       })
-      .then((d: RuleResponse) => setData(d))
+      .then((d: RuleResponse) => { setData(d); setError(''); })
       .catch(e => setError(String(e)));
-  }, []);
+
+  useEffect(() => { loadList(); }, []);
+
+  const refreshList = async () => {
+    setRefreshing(true);
+    setRefreshMsg('');
+    try {
+      const r = await fetch(`${API}/api/top15/rule/refresh`, { method: 'POST' });
+      const body = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(body.detail || `HTTP ${r.status}`);
+      setRefreshMsg(body.message || 'Rebuilt');
+      await loadList();
+    } catch (e) {
+      setRefreshMsg(`Refresh failed: ${String(e)}`);
+    } finally {
+      setRefreshing(false);
+    }
+  };
 
   if (error) return <div className="text-sm text-red-700">Could not load the Top 15 list: {error}</div>;
   if (!data) return <div className="text-sm text-gray-500">Loading…</div>;
-
-  if (data.status === 'unavailable') {
-    return <div className="mb-4 text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded p-3">{data.reason}</div>;
-  }
 
   const tr = data.track_record?.summary;
   const close = () => setSelected(null);
@@ -238,15 +256,26 @@ export default function Top15RuleView() {
       <div className="mb-3 text-sm bg-amber-50 border border-amber-200 rounded p-3 text-gray-800">
         <div className="font-semibold mb-1">Not a recommendation. This rule is not validated.</div>
         <div>
-          Ranked by 12-month price momentum (skipping the last month). As of {data.as_of}, {data.universe_checked} stocks were checked.
-          Rebuilt each weekday at 19:00, after the daily close.
+          A stock is listed if it passes the three fundamentals gates and has a bullish technical read (score 2 or 3 of 3 from
+          moving averages, RSI and MACD). Ranked by 12-month price momentum (skipping the last month). As of {data.as_of},
+          {' '}{data.universe_checked} stocks were checked; {data.qualified} qualified and the top 15 are shown.
+        </div>
+        <div className="mt-2 flex items-center gap-3">
+          <button
+            onClick={refreshList}
+            disabled={refreshing}
+            className="px-3 py-1 text-sm rounded border border-blue-600 bg-blue-600 text-white disabled:opacity-50"
+          >
+            {refreshing ? 'Refreshing…' : 'Refresh list'}
+          </button>
+          {refreshMsg && <span className="text-xs text-gray-700">{refreshMsg}</span>}
         </div>
         {tr ? (
           <div className="mt-1">
-            Back-test, {tr.months} months (2019 to 2025), net of an assumed {data.track_record?.cost_per_replacement_pct}% cost per full
-            replacement: average monthly excess return {tr.avg_net_excess_pct}% against the median stock, t-stat {tr.t_stat}
-            (2.0 is the usual bar for significance), beat the median in {tr.beats_median_pct}% of months, average turnover {tr.avg_turnover_pct}%.
-            Survivorship bias (delisted stocks missing) is not corrected, so the real result is likely worse.
+            Back-test, {tr.months_scored} scored months ({tr.months_skipped} skipped for too few qualifiers), net of an assumed {data.track_record?.cost_per_replacement_pct}% cost per full
+            replacement: average monthly excess return {tr.avg_net_excess_pct}% against the average stock in the universe, t-stat {tr.t_stat_naive}
+            (overlapping windows make this optimistic; 2.0 is the usual bar), beat the universe in {tr.months_beating_universe_pct}% of months, average turnover {tr.avg_turnover_pct}%.
+            Stocks that stop trading count as a total loss, so delisting is partly covered.
           </div>
         ) : (
           <div className="mt-1">No back-test record found.</div>

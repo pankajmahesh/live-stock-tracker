@@ -40,6 +40,10 @@ if [ -n "$BE_PID" ]; then
   if [ "$FDS" -gt 180 ]; then
     log "backend open files=$FDS (limit 256): restarting via launchd"
     launchctl kickstart -k "gui/$(id -u)/com.stockscreener.backend" >/dev/null 2>&1
+    # Alert when restarts keep coming: a restart storm means a leak or a failing source, not a one-off.
+    HOUR_AGO=$(date -v-60M '+%Y-%m-%d %H:%M:%S')
+    RECENT=$(grep "restarting via launchd" "$PROJECT/logs/healthcheck.log" | tail -n 60 | awk -v t="$HOUR_AGO" '{ if ($1" "$2 >= t) n++ } END { print n+0 }')
+    if [ "$RECENT" -ge 3 ]; then log "ALERT: backend restarted $RECENT times in the last hour (restart storm)"; fi
     sleep 15
     curl -s --max-time 10 -o /dev/null http://localhost:8000/api/health && BE="ok (restarted)" || BE="DOWN"
   fi

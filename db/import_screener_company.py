@@ -48,15 +48,6 @@ def fy_date(label):
     return dt.date(year, month, last_day)
 
 
-def latest_number(values):
-    """Return the last usable figure from a Screener period-value mapping."""
-    for value in reversed(list((values or {}).values())):
-        parsed = pct(value)
-        if parsed is not None:
-            return parsed
-    return None
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", default=TARGET)
@@ -64,9 +55,6 @@ def main():
     args = ap.parse_args()
 
     today = dt.date.today()
-    # Raw Screener pages are retained in the cached files / remote archive;
-    # keeping another copy in compact EC2 PostgreSQL exhausts disk space.
-    store_raw_payloads = os.environ.get("STORE_RAW_PAYLOADS", "false").lower() in {"1", "true", "yes"}
     stats = {"files": 0, "imported": 0, "not_found": 0, "unknown_symbol": 0, "years": 0}
     with psycopg.connect(args.target) as conn, conn.cursor() as cur:
         cur.execute("SELECT id, symbol FROM securities")
@@ -94,13 +82,11 @@ def main():
 
             d = doc["data"]
             fetched = dt.datetime.fromisoformat(doc["fetched_at"].replace("Z", "+00:00"))
-            raw_id = None
-            if store_raw_payloads:
-                payload = json.dumps(doc, sort_keys=True)
-                cur.execute("""INSERT INTO raw_payloads (ingest_run_id, security_id, source, fetched_at, payload, payload_sha256)
-                               VALUES (%s, %s, 'screener_company', %s, %s, %s) RETURNING id""",
-                            (run_id, sid, fetched, Jsonb(doc), hashlib.sha256(payload.encode()).hexdigest()))
-                raw_id = cur.fetchone()[0]
+            payload = json.dumps(doc, sort_keys=True)
+            cur.execute("""INSERT INTO raw_payloads (ingest_run_id, security_id, source, fetched_at, payload, payload_sha256)
+                           VALUES (%s, %s, 'screener_company', %s, %s, %s) RETURNING id""",
+                        (run_id, sid, fetched, Jsonb(doc), hashlib.sha256(payload.encode()).hexdigest()))
+            raw_id = cur.fetchone()[0]
 
             cagr = d.get("CAGRs", {})
             cur.execute("""INSERT INTO screener_company_summary (security_id, as_of_date, profit_cagr_3y_pct,
@@ -116,24 +102,6 @@ def main():
                          pct(cagr.get("Compounded Sales Growth", {}).get("3 Years")),
                          pct(cagr.get("Return on Equity", {}).get("3 Years")),
                          raw_id))
-
-            # The public headline block does not include promoter holding or
-            # D/E. Fill them from the cached full Screener sections.
-            balance = d.get("balanceSheet", {}).get("data", {}) or {}
-            borrowings = latest_number(balance.get("Borrowings"))
-            equity_capital = latest_number(balance.get("Equity Capital"))
-            reserves = latest_number(balance.get("Reserves"))
-            debt_to_equity = (borrowings / (equity_capital + reserves)
-                              if borrowings is not None and equity_capital is not None and reserves is not None
-                              and equity_capital + reserves > 0 else None)
-            shareholding = d.get("shareholding", {}).get("data", {}) or {}
-            promoter_pct = latest_number(shareholding.get("Promoters"))
-            cur.execute("""INSERT INTO screener_top_ratios (security_id, as_of_date, debt_to_equity, promoter_pct, url)
-                           VALUES (%s, %s, %s, %s, %s)
-                           ON CONFLICT (security_id, as_of_date) DO UPDATE SET
-                             debt_to_equity = COALESCE(EXCLUDED.debt_to_equity, screener_top_ratios.debt_to_equity),
-                             promoter_pct = COALESCE(EXCLUDED.promoter_pct, screener_top_ratios.promoter_pct)""",
-                        (sid, today, debt_to_equity, promoter_pct, doc.get("url") or f"https://www.screener.in/company/{sym}/"))
 
             fcf = d.get("cashFlow", {}).get("data", {}).get("Free Cash Flow", {}) or {}
             roce = d.get("ratios", {}).get("data", {}).get("ROCE %", {}) or {}

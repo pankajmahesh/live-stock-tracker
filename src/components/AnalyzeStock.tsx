@@ -13,12 +13,14 @@ interface WorkflowStatus {
     agent1_price: { status: string; result?: any };
     agent2_news: { status: string; result?: any };
     agent3_analysis: { status: string; result?: any };
+    agent4_db?: { status: string; result?: any };
+    agent5_screening?: { status: string; result?: any };
   };
   results?: any;
   timestamp?: string;
 }
 
-// Top 15 conviction slots
+// All 15 Conviction Slots + 20 Nuwama Legacy Holdings
 const PORTFOLIO_STOCKS = [
   // ---- Top 15 Conviction Slots ----
   { symbol: 'NAUKRI', name: 'Info Edge India', yahoo: 'NAUKRI.NS', slot: 1 },
@@ -36,6 +38,25 @@ const PORTFOLIO_STOCKS = [
   { symbol: 'DATAPATTNS', name: 'Data Patterns India', yahoo: 'DATAPATTNS.NS', slot: 13 },
   { symbol: 'NETWEB', name: 'Netweb Technologies', yahoo: 'NETWEB.NS', slot: 14 },
   { symbol: 'MCX', name: 'Multi Commodity Exchange', yahoo: 'MCX.NS', slot: 15 },
+
+  // ---- Nuwama Legacy Holdings ----
+  { symbol: 'BSE', name: 'BSE Limited', yahoo: 'BSE.NS', slot: null },
+  { symbol: 'EICHERMOT', name: 'Eicher Motors', yahoo: 'EICHERMOT.NS', slot: null },
+  { symbol: 'SBIN', name: 'State Bank of India', yahoo: 'SBIN.NS', slot: null },
+  { symbol: 'KEI', name: 'KEI Industries', yahoo: 'KEI.NS', slot: null },
+  { symbol: 'MAZDOCK', name: 'Mazagon Dock Shipbuilders', yahoo: 'MAZDOCK.NS', slot: null },
+  { symbol: 'TITAN', name: 'Titan Company', yahoo: 'TITAN.NS', slot: null },
+  { symbol: 'M&M', name: 'Mahindra & Mahindra', yahoo: 'M&M.NS', slot: null },
+  { symbol: 'PERSISTENT', name: 'Persistent Systems', yahoo: 'PERSISTENT.NS', slot: null },
+  { symbol: 'RELIANCE', name: 'Reliance Industries', yahoo: 'RELIANCE.NS', slot: null },
+  { symbol: 'CDSL', name: 'Central Depository Services', yahoo: 'CDSL.NS', slot: null },
+  { symbol: 'ABB', name: 'ABB India', yahoo: 'ABB.NS', slot: null },
+  { symbol: 'CUMMINSIND', name: 'Cummins India', yahoo: 'CUMMINSIND.NS', slot: null },
+  { symbol: 'APOLLOHOSP', name: 'Apollo Hospitals', yahoo: 'APOLLOHOSP.NS', slot: null },
+  { symbol: 'HCLTECH', name: 'HCL Technologies', yahoo: 'HCLTECH.NS', slot: null },
+  { symbol: 'HDFCAMC', name: 'HDFC Asset Management', yahoo: 'HDFCAMC.NS', slot: null },
+  { symbol: 'BRITANNIA', name: 'Britannia Industries', yahoo: 'BRITANNIA.NS', slot: null },
+  { symbol: 'BAJAJ-AUTO', name: 'Bajaj Auto', yahoo: 'BAJAJ-AUTO.NS', slot: null },
 ];
 
 interface ProgressReport {
@@ -77,7 +98,7 @@ export default function AnalyzeStock() {
     const fetchReport = async () => {
       setLoadingReport(true);
       try {
-        const res = await fetch('/api/agents/progress-report');
+        const res = await fetch('http://localhost:8000/api/agents/progress-report');
         const data = await res.json();
         if (data.status === 'ok') {
           setReport(data.report);
@@ -103,7 +124,7 @@ export default function AnalyzeStock() {
     try {
       setProgress(prev => ({ ...prev, [stock.symbol]: '⏳ Agent 1 (Price Fetcher)...' }));
 
-      const res = await fetch(`/api/agents/run/${stock.symbol}`);
+      const res = await fetch(`http://localhost:8000/api/agents/run/${stock.symbol}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
 
@@ -244,7 +265,7 @@ export default function AnalyzeStock() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '12px' }}>
               {report.research_models.map((model) => (
                 <div key={model.model} style={{ backgroundColor: 'white', padding: '12px', borderRadius: '6px', border: '1px solid rgb(229, 231, 235)' }}>
-                  <p style={{ fontWeight: 'bold', fontSize: '14px', margin: 0, marginBottom: '8px' }}>{model.model}</p>
+                  <p style={{ fontWeight: 'bold', fontSize: '14px', margin: 0 }}>{model.model}</p>
                   <div style={{ fontSize: '12px', lineHeight: '1.6', color: 'rgb(75, 85, 99)' }}>
                     <p style={{ margin: '4px 0' }}>Avg: <strong style={{ color: 'rgb(37, 99, 235)' }}>{model.avg_score}%</strong></p>
                     <p style={{ margin: '4px 0' }}>Range: {model.min_score}% - {model.max_score}%</p>
@@ -290,7 +311,7 @@ export default function AnalyzeStock() {
 
           {/* Alert Distribution */}
           <div style={{ backgroundColor: 'white', padding: '12px', borderRadius: '6px' }}>
-            <h3 style={{ fontSize: '14px', fontWeight: 'bold', marginBottom: '8px', margin: 0, marginBottom: '8px' }}>
+            <h3 style={{ fontSize: '14px', fontWeight: 'bold', marginBottom: '8px', margin: 0 }}>
               ⚠️ Signal Distribution
             </h3>
             {report.alerts && Array.isArray(report.alerts.distribution) ? report.alerts.distribution.map((dist) => (
@@ -351,6 +372,48 @@ export default function AnalyzeStock() {
           </div>
         </div>
 
+        {/* Legacy Holdings Section */}
+        <div>
+          <h3 className="text-lg font-bold text-purple-600 mb-4 pb-2 border-b-2 border-purple-200">
+            📊 Watchlist
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {PORTFOLIO_STOCKS.filter(s => !s.slot).map((stock) => (
+            <div key={stock.symbol} className="border border-gray-200 rounded p-4 hover:border-purple-300">
+              <div className="flex justify-between items-start mb-3">
+                <div>
+                  <h3 className="font-bold text-gray-900">{stock.symbol}</h3>
+                  <p className="text-sm text-gray-500">{stock.name}</p>
+                </div>
+                <button
+                  onClick={() => handleAnalyze(stock)}
+                  disabled={analyzing === stock.symbol || (results?.symbol === stock.symbol)}
+                  className="px-4 py-2 bg-purple-500 hover:bg-purple-600 disabled:bg-gray-400 text-white rounded font-medium transition"
+                >
+                  {analyzing === stock.symbol ? 'Running...' : results?.symbol === stock.symbol ? 'View Result' : 'Analyze'}
+                </button>
+              </div>
+
+              {/* Progress - Live Status */}
+              {progress[stock.symbol] && (
+                <div style={{
+                  backgroundColor: 'rgb(250, 245, 255)',
+                  border: '1px solid rgb(233, 213, 255)',
+                  borderRadius: '6px',
+                  padding: '12px',
+                  fontSize: '13px',
+                  color: 'rgb(55, 65, 81)',
+                  whiteSpace: 'pre-line',
+                  fontFamily: 'monospace',
+                  animation: 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite'
+                }}>
+                  {progress[stock.symbol]}
+                </div>
+              )}
+            </div>
+            ))}
+          </div>
+        </div>
       </div>
 
       {/* Results Modal Popup */}

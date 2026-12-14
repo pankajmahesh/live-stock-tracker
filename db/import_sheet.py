@@ -5,7 +5,7 @@ Usage:
 
 What is written, per sheet row with a valid price:
     securities            symbol (upserted; segment and sector are left for the fundamentals import)
-    raw_payloads          the raw sheet row as JSON, with its SHA-256
+    (no raw_payloads rows: the sheet is the source of truth; raw_payload_id is left NULL)
     price_quotes          price, volume, source google_sheet, quoted_at = this run's time
     price_ranges_52w      high52 / low52, as_of = today (upserted)
     fundamental_source_snapshots market cap (crore), P/E, EPS for today (one row per stock per day)
@@ -17,8 +17,6 @@ Rules (same as the SQLite importer)
 """
 import argparse
 import datetime as dt
-import hashlib
-import json
 import os
 import sys
 
@@ -39,11 +37,6 @@ from dbconfig import TARGET as DEFAULT_TARGET
 def run(conn, csv_text):
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
-    # The sheet is the canonical raw source.  Keeping every 30-second row in
-    # the small EC2 PostgreSQL volume quickly consumes its disk.  Set this to
-    # true only for a temporary forensic capture; the operational values below
-    # (quotes, ranges and fundamentals) are always retained.
-    store_raw_payloads = os.environ.get("STORE_RAW_PAYLOADS", "false").lower() in {"1", "true", "yes"}
     rows = list(csv.DictReader(io.StringIO(csv_text)))
     counts = {"rows": len(rows), "securities": 0, "quotes": 0, "ranges": 0, "fundamentals": 0,
               "skipped_no_price": 0, "rejected": 0}
@@ -65,21 +58,14 @@ def run(conn, csv_text):
             eps = _parse(_column(row, "eps"))
             high52 = _positive(_column(row, "high52", "52 Week High"))
             low52 = _positive(_column(row, "low52", "52 Week Low"))
-            payload = json.dumps(row, sort_keys=True)
 
-            # Add a lightweight security record for every valid Sheet symbol. This keeps the
-            # full live universe available without importing the historical multi-GB database.
+            # Only stocks already in the curated universe are priced. A sheet symbol that is not in
+            # securities (new, or removed earlier) is skipped, never added.
             cur.execute("SELECT id FROM securities WHERE symbol = %s", (symbol,))
             known = cur.fetchone()
             if known is None:
-                cur.execute(
-                    """INSERT INTO securities (symbol, yahoo_ticker, company_name, validation_status, validated_at)
-                       VALUES (%s, %s, %s, 'accepted', %s)
-                       RETURNING id""",
-                    (symbol, f"{symbol}.NS", symbol, now),
-                )
-                known = (cur.fetchone()[0],)
-                counts["created_securities"] = counts.get("created_securities", 0) + 1
+                counts["skipped_not_in_universe"] = counts.get("skipped_not_in_universe", 0) + 1
+                continue
             try:
                 with conn.transaction():
                     cur.execute(
@@ -89,15 +75,6 @@ def run(conn, csv_text):
                     )
                     sec_id = cur.fetchone()[0]
                     counts["securities"] += 1
-
-                    raw_id = None
-                    if store_raw_payloads:
-                        cur.execute(
-                            """INSERT INTO raw_payloads (ingest_run_id, security_id, source, fetched_at, payload, payload_sha256)
-                               VALUES (%s, %s, 'google_sheet_live', %s, %s, %s) RETURNING id""",
-                            (run_id, sec_id, now, Jsonb(row), hashlib.sha256(payload.encode()).hexdigest()),
-                        )
-                        raw_id = cur.fetchone()[0]
 
                     cur.execute(
                         """INSERT INTO price_quotes (security_id, quoted_at, price, volume, source)
@@ -121,7 +98,7 @@ def run(conn, csv_text):
                                market_cap_cr, pe_ratio, eps_inr)
                            VALUES (%s, %s, 'google_sheet', %s, %s, %s, %s)
                            ON CONFLICT (security_id, as_of_date, source) DO NOTHING""",
-                        (sec_id, today, raw_id,
+                        (sec_id, today, None,
                          None if mcap_inr is None else mcap_inr / 1e7,
                          pe if pe is not None and abs(pe) < 1e6 else None,
                          eps),

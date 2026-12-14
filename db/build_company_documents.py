@@ -39,8 +39,8 @@ def parse_documents(page):
 def main():
     conn = psycopg.connect(TARGET)
     cur = conn.cursor()
-    cur.execute("""SELECT DISTINCT ON (p.security_id) p.security_id, p.page_html, p.as_of_date
-                   FROM screener_pages p ORDER BY p.security_id, p.as_of_date DESC""")
+    # Every captured page, not only the latest: rows are kept per capture date (source_as_of).
+    cur.execute("SELECT p.security_id, p.page_html, p.as_of_date FROM screener_pages p ORDER BY p.as_of_date")
     rows, with_docs = [], 0
     for sid, page, as_of in cur.fetchall():
         docs = parse_documents(page)
@@ -50,7 +50,7 @@ def main():
             rows.append((sid, doc_type, title, year, url, src, as_of))
     cur.executemany("""INSERT INTO company_documents (security_id, doc_type, title, doc_year, url, source, source_as_of)
                        VALUES (%s,%s,%s,%s,%s,%s,%s)
-                       ON CONFLICT (security_id, url) DO UPDATE SET title=EXCLUDED.title, doc_year=EXCLUDED.doc_year,
+                       ON CONFLICT (security_id, url, source_as_of) DO UPDATE SET title=EXCLUDED.title, doc_year=EXCLUDED.doc_year,
                          doc_type=EXCLUDED.doc_type, source=EXCLUDED.source, source_as_of=EXCLUDED.source_as_of""", rows)
     conn.commit()
     cur.execute("SELECT doc_type, COUNT(*), COUNT(DISTINCT security_id) FROM company_documents GROUP BY 1 ORDER BY 2 DESC")

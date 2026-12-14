@@ -41,9 +41,9 @@ export default function LiveSystemStatus() {
   const refresh = async () => {
     try {
       const [liveRes, healthRes, actRes] = await Promise.all([
-        fetch('/api/agents/live'),
-        fetch('/api/health'),
-        fetch('/api/agents/activity?limit=25'),
+        fetch('http://localhost:8000/api/agents/live'),
+        fetch('http://localhost:8000/api/health'),
+        fetch('http://localhost:8000/api/agents/activity?limit=25'),
       ]);
       if (!liveRes.ok) throw new Error(`agents/live HTTP ${liveRes.status}`);
       const live = await liveRes.json();
@@ -52,12 +52,7 @@ export default function LiveSystemStatus() {
       setJobs(live.jobs || []);
       setMetrics(live.metrics || []);
       if (actRes.ok) setActivity((await actRes.json()).events || []);
-      // Gemini is the deployed AI provider; Ollama is only required for a
-      // local-model installation. Treat either configured provider as online.
-      setSystemRunning(
-        health.backend === 'ok' &&
-        (health.ai === 'configured' || health.ollama === 'ok')
-      );
+      setSystemRunning(health.backend === 'ok' && health.ollama === 'ok');
       setLastUpdate(new Date().toLocaleTimeString());
       setError('');
     } catch (err: any) {

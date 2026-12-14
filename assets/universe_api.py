@@ -42,16 +42,6 @@ t AS (
     FROM screener_top_ratios
     ORDER BY security_id, as_of_date DESC
 ),
-c AS (
-    SELECT DISTINCT ON (security_id) security_id, roe_3y_pct
-    FROM screener_company_summary
-    ORDER BY security_id, as_of_date DESC
-),
-fy AS (
-    SELECT DISTINCT ON (security_id) security_id, roce_pct
-    FROM screener_fundamentals_yearly
-    ORDER BY security_id, fiscal_year_end DESC
-),
 n AS (
     SELECT DISTINCT ON (symbol) symbol, conviction, verdict
     FROM ollama_model_compare
@@ -60,9 +50,8 @@ n AS (
 ),
 base AS (
     SELECT s.id, s.symbol, s.company_name AS company, s.sector,
-           COALESCE(f.price, lq.price) AS price, q.score AS quality, t.price_to_book AS pb,
-           COALESCE(t.roe_pct, c.roe_3y_pct) AS roe,
-           COALESCE(t.roce_pct, fy.roce_pct) AS roce, t.debt_to_equity AS de, t.promoter_pct AS promoter,
+           f.price, q.score AS quality, t.price_to_book AS pb, t.roe_pct AS roe,
+           t.roce_pct AS roce, t.debt_to_equity AS de, t.promoter_pct AS promoter,
            f.operating_margin AS opm, f.profit_margin AS npm,
            cp.business_segment AS segment,
            t.stock_pe AS pe, t.peg_ratio AS peg,
@@ -70,13 +59,8 @@ base AS (
            n.conviction, n.verdict
     FROM securities s
     LEFT JOIN stock_final f ON f.security_id = s.id
-    LEFT JOIN LATERAL (SELECT price FROM price_quotes x
-                       WHERE x.security_id = s.id AND x.source = 'google_sheet'
-                       ORDER BY x.quoted_at DESC LIMIT 1) lq ON true
     LEFT JOIN q ON q.security_id = s.id
     LEFT JOIN t ON t.security_id = s.id
-    LEFT JOIN c ON c.security_id = s.id
-    LEFT JOIN fy ON fy.security_id = s.id
     LEFT JOIN n ON n.symbol = s.symbol
     LEFT JOIN company_profile cp ON cp.security_id = s.id
     WHERE COALESCE(s.is_active, true)

@@ -82,7 +82,6 @@ EXCLUDED_SYMBOLS = frozenset({
     "TATAPOWER",
     "TBOTEK",
     "TBZ",
-    "TITAN",
     "TNPETRO",
     "UGARSUGAR",
     "VASCONEQ",

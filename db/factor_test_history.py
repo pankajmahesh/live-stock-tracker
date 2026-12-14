@@ -54,7 +54,8 @@ def load():
         cur.execute("""SELECT p.security_id, s2.id FROM company_peers p
                        JOIN securities s2 ON s2.symbol = p.peer_screener_id
                        JOIN securities s1 ON s1.id = p.security_id
-                       WHERE s2.id <> p.security_id""")
+                       WHERE s2.id <> p.security_id
+                         AND p.source_as_of = (SELECT MAX(x.source_as_of) FROM company_peers x WHERE x.security_id = p.security_id)""")
         peers = defaultdict(set)
         for sid, peer_id in cur.fetchall():
             peers[sid].add(peer_id)

@@ -38,6 +38,9 @@ RULES = {
     "value_pb_v2": UNIVERSE_TEXT + "Rank: P/B ascending (low = good) only, rank_score = P/B rank. "
                    + CALL_TEXT + HORIZON_TEXT,
 }
+VALUE_RULES = ("value_roe_v1", "value_pb_v2")
+BULLISH_RULE_ID = "bullish_top15_fwd_v1"   # written by db/bullish_forward.py, scored here
+RULES["bullish_top15_fwd_v1"] = "Bullish Top 15 (db/bullish_forward.py). Frozen 2026-12-14."
 HORIZONS = {"3m": 91, "6m": 182, "12m": 365}
 
 
@@ -102,10 +105,13 @@ def snapshot(conn, as_of, only=None):
     if len(rows) < 50:
         print(f"only {len(rows)} stocks pass the universe filter; not writing a run")
         return
-    for rule_id in RULES:
+    for rule_id in VALUE_RULES:
         if only and rule_id != only:
             continue
         snapshot_rule(conn, as_of, rule_id, rows)
+    if not only or only == BULLISH_RULE_ID:
+        import bullish_forward  # its own universe and picks; see db/bullish_forward.py
+        bullish_forward.snapshot(conn, as_of)
 
 
 def price_on_or_before(cur, sid, day):

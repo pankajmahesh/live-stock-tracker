@@ -3,6 +3,7 @@ import { getVerdict } from '../utils/verdictHelper';
 import { useConvictionEnrich } from '../hooks/useConvictionEnrich';
 import EnrichStatus from './EnrichStatus';
 import Top15RuleView from './Top15RuleView';
+import TechnicalPanel from './TechnicalPanel';
 
 // CORE 15 conviction stocks - Oct 11 2026 (verified in Google Sheet)
 // TMCV = Tata Motors Ltd (₹410, Market Cap ₹1.51T)
@@ -17,7 +18,7 @@ interface Stock {
   day_change?: number;
   trend: string;
   volatility?: string;
-  conviction: number;
+  conviction?: number;
   conviction_score?: number;
   technical_score?: number;
   screening_score?: number;
@@ -40,18 +41,17 @@ export default function Top15View() {
   const [detailLoading, setDetailLoading] = useState(false);
   const [analyzingStock, setAnalyzingStock] = useState<string | null>(null);
   const [analysisResult, setAnalysisResult] = useState<any>(null);
-  const [tab, setTab] = useState<'live' | 'rule'>('live');
   const [analysisLoading, setAnalysisLoading] = useState(false);
   // Load core 15 with conviction + price data. Used on mount and after each enrich round.
   const loadStocks = useCallback(async () => {
     try {
       // Fetch conviction data for all portfolio stocks
-      const convRes = await fetch('/api/top15/conviction');
+      const convRes = await fetch('http://localhost:8000/api/top15/conviction');
       if (!convRes.ok) throw new Error(`HTTP ${convRes.status}`);
       const convJson = await convRes.json();
 
       // Fetch prices
-      const priceRes = await fetch('/api/prices');
+      const priceRes = await fetch('http://localhost:8000/api/prices');
       const priceJson = priceRes.ok ? await priceRes.json() : { prices: {} };
 
       // Get all portfolio stocks with conviction data
@@ -87,12 +87,12 @@ export default function Top15View() {
   }, [loadStocks]);
 
   // Same enrich flow as Legacy; only the symbol list differs (core 15)
-  const { enriching, message, failed, enrichAll, retryFailed } = useConvictionEnrich(loadStocks);
+  const { enriching, message, failed, enrichAll, retryFailed } = useConvictionEnrich('top15', loadStocks);
   const [refreshingPrices, setRefreshingPrices] = useState(false);
   const refreshPrices = async () => {
     setRefreshingPrices(true);
     try {
-      await fetch('/api/refresh/from-google-sheets', { method: 'POST' });
+      await fetch('http://localhost:8000/api/refresh/from-google-sheets', { method: 'POST' });
     } finally {
       setRefreshingPrices(false);
       loadStocks();
@@ -104,7 +104,7 @@ export default function Top15View() {
   const handleStockClick = async (symbol: string) => {
     setDetailLoading(true);
     try {
-      const res = await fetch(`/api/stocks/master/${symbol}`);
+      const res = await fetch(`http://localhost:8000/api/stocks/master/${symbol}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       console.log('Stock details fetched:', json);
@@ -131,8 +131,6 @@ export default function Top15View() {
   // Enrich the core 15 through the shared job flow
   const handleEnrichClick = () => enrichAll(stocks.map((st) => st.symbol));
 
-  const visibleStocks = stocks;
-
   // Analyze stock - trigger agent and show results
   const handleAnalyzeClick = async (symbol: string) => {
     setAnalyzingStock(symbol);
@@ -145,7 +143,7 @@ export default function Top15View() {
       // Try to get conviction data first
       let conviction = 0;
       try {
-        const convRes = await fetch(`/api/top15/conviction`);
+        const convRes = await fetch(`http://localhost:8000/api/top15/conviction`);
         if (convRes.ok) {
           const convData = await convRes.json();
           const stockData = convData.stocks?.find((s: any) => s.symbol === symbol);
@@ -155,7 +153,7 @@ export default function Top15View() {
         console.error('Failed to fetch conviction:', e);
       }
 
-      const res = await fetch(`/api/stocks/master/${symbol}`);
+      const res = await fetch(`http://localhost:8000/api/stocks/master/${symbol}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       const stock = json.stock || json;
@@ -213,7 +211,7 @@ export default function Top15View() {
         <div className="flex items-center justify-between mb-4">
           <div>
             <h2 className="text-2xl font-bold text-gray-900 mb-2">Top 15</h2>
-            <p className="text-sm text-gray-500">Live prices and AI conviction scores for the tracked portfolio.</p>
+            <p className="text-sm text-gray-500">One list, one rule. The rule's track record is shown with the list.</p>
           </div>
           <button
             onClick={refreshPrices}
@@ -244,51 +242,7 @@ export default function Top15View() {
           onRetry={retryFailed}
         />
 
-        <div className="flex gap-2 mb-3">
-          {(['live', 'rule'] as const).map(t => (
-            <button
-              key={t}
-              onClick={() => setTab(t)}
-              className={`px-3 py-1 text-sm rounded border ${tab === t ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-700 border-gray-300 hover:bg-gray-50'}`}
-            >
-              {t === 'live' ? `Live (${stocks.length})` : 'Historical rule'}
-            </button>
-          ))}
-        </div>
-        {tab === 'live' && (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead>
-                <tr className="border-b border-gray-200">
-                  <th className="text-left py-3 px-3 font-semibold text-gray-900">#</th>
-                  <th className="text-left py-3 px-3 font-semibold text-gray-900">Stock</th>
-                  <th className="text-right py-3 px-3 font-semibold text-gray-900">Price (₹)</th>
-                  <th className="text-right py-3 px-3 font-semibold text-gray-900">Day change</th>
-                  <th className="text-right py-3 px-3 font-semibold text-gray-900">AI conviction</th>
-                  <th className="text-left py-3 px-3 font-semibold text-gray-900">Trend</th>
-                  <th className="text-left py-3 px-3 font-semibold text-gray-900">Updated</th>
-                </tr>
-              </thead>
-              <tbody>
-                {stocks.map((stock, index) => (
-                  <tr key={stock.symbol} className="border-b border-gray-100 hover:bg-gray-50">
-                    <td className="py-3 px-3 text-gray-500">{stock.rank ?? index + 1}</td>
-                    <td className="py-3 px-3 font-semibold text-gray-900">{stock.symbol}</td>
-                    <td className="py-3 px-3 text-right">{stock.current_price ? stock.current_price.toFixed(2) : '—'}</td>
-                    <td className={`py-3 px-3 text-right ${(stock.day_change ?? 0) >= 0 ? 'text-green-700' : 'text-red-700'}`}>
-                      {stock.day_change == null ? '—' : `${stock.day_change >= 0 ? '+' : ''}${stock.day_change.toFixed(2)}%`}
-                    </td>
-                    <td className="py-3 px-3 text-right">{stock.conviction == null ? '—' : `${stock.conviction.toFixed(1)}%`}</td>
-                    <td className="py-3 px-3 capitalize">{stock.trend || '—'}</td>
-                    <td className="py-3 px-3 text-xs text-gray-500">{formatUpdated(stock.price_updated_at)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            {stocks.length === 0 && <div className="text-sm text-gray-500 py-4">No live portfolio data is available yet.</div>}
-          </div>
-        )}
-        {tab === 'rule' && <Top15RuleView />}
+        <Top15RuleView />
 
         {stocks.length === 0 && (
           <div className="text-center py-8 text-gray-500">
@@ -394,7 +348,7 @@ export default function Top15View() {
                   <p>{analysisResult.error}</p>
                 </div>
               ) : analysisResult ? (
-                <div style={{ space: '16px' }}>
+                <div style={{}}>
                   {analysisResult.analysis && (
                     <div style={{
                       backgroundColor: 'rgb(240, 249, 255)',
@@ -500,7 +454,7 @@ export default function Top15View() {
                   {selectedStock.symbol}
                 </h2>
                 <p style={{ color: 'rgb(191, 219, 254)', fontSize: '14px', marginTop: '4px' }}>
-                  Updated: {new Date(selectedStock.updated_at).toLocaleString()}
+                  Updated: {new Date(selectedStock.updated_at ?? '').toLocaleString()}
                 </p>
               </div>
               <button
@@ -534,19 +488,19 @@ export default function Top15View() {
                       </p>
                     </div>
                     <div style={{
-                      backgroundColor: selectedStock.day_change >= 0 ? 'rgb(240, 253, 250)' : 'rgb(254, 242, 242)',
+                      backgroundColor: (selectedStock.day_change ?? 0) >= 0 ? 'rgb(240, 253, 250)' : 'rgb(254, 242, 242)',
                       padding: '16px',
                       borderRadius: '8px',
-                      border: `2px solid ${selectedStock.day_change >= 0 ? 'rgb(167, 243, 208)' : 'rgb(254, 202, 202)'}`
+                      border: `2px solid ${(selectedStock.day_change ?? 0) >= 0 ? 'rgb(167, 243, 208)' : 'rgb(254, 202, 202)'}`
                     }}>
                       <p style={{ color: 'rgb(75, 85, 99)', fontSize: '12px', fontWeight: 'bold' }}>DAY CHANGE</p>
                       <p style={{
                         fontSize: '28px',
                         fontWeight: 'bold',
-                        color: selectedStock.day_change >= 0 ? 'rgb(16, 185, 129)' : 'rgb(239, 68, 68)',
+                        color: (selectedStock.day_change ?? 0) >= 0 ? 'rgb(16, 185, 129)' : 'rgb(239, 68, 68)',
                         marginTop: '8px'
                       }}>
-                        {selectedStock.day_change >= 0 ? '+' : ''}{selectedStock.day_change?.toFixed(2)}%
+                        {(selectedStock.day_change ?? 0) >= 0 ? '+' : ''}{(selectedStock.day_change ?? 0)?.toFixed(2)}%
                       </p>
                     </div>
                     <div style={{ backgroundColor: 'rgb(245, 243, 255)', padding: '16px', borderRadius: '8px', border: '1px solid rgb(233, 213, 255)' }}>
@@ -614,6 +568,7 @@ export default function Top15View() {
                   </div>
                 </>
               )}
+              <TechnicalPanel symbol={selectedStock.symbol} />
             </div>
 
             {/* Footer */}

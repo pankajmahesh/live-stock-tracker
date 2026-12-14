@@ -78,7 +78,7 @@ def _job_status(log_name: str) -> str:
     fail_idx = max((i for i, ln in enumerate(lowered)
                     if "traceback" in ln or re.search(r"\w+error\b", ln) or re.search(r"failed [1-9]", ln) or re.search(r"=(down|fail)", ln)),
                    default=-1)
-    ok_words = ("finished", "inserted", "saved", "outcome:", "done", "scored ", "=ok")
+    ok_words = ("finished", "inserted", "saved", "outcome:", "done", "scored ", "=ok", "stocks from")
     ok_idx = max((i for i, ln in enumerate(lowered) if any(w in ln for w in ok_words)), default=-1)
     if fail_idx >= 0 and fail_idx > ok_idx:
         return "error"
@@ -179,14 +179,6 @@ def _agents_live_uncached():
         job("Quality Snapshot", "db/snapshot_quality_scores.py", "quality_snapshot.log", "1st of month 18:00"),
         job("Weekly Model Picks", "db/weekly_nemotron.py", "weekly_nemotron.log",
             "Mon 20:00 (default model qwen2.5:7b)"),
-        job("Gemma Weekly (stopped)", "db/weekly_nemotron.py (gemma)", str(Path.home() / "Library/Logs/portfolio/gemma-weekly-2300.out"),
-            "Stopped by user on 1 Dec; launchd entry still loaded, not running"),
-        job("Gemma Resume (one-off)", "db/weekly_nemotron.py (gemma resume)", str(Path.home() / "Library/Logs/portfolio/gemma-resume-2300.out"),
-            "One-off 4 Nov 23:00 (past)"),
-        job("Screener Refresh (one-off)", "tools/screener_refresh_schedule.sh", "screener_cron.log",
-            "One-off 30 Oct 09:00 (past)"),
-        job("Rebuild Close (one-off)", "tools/harness/rebuild_today_close.sh", str(Path.home() / "Library/Logs/portfolio/rebuild-close-1546.out"),
-            "One-off 16 Nov 15:46 (past)"),
         job("Healthcheck", "tools/healthcheck/healthcheck.sh", "healthcheck.log", "Every 5 min"),
     ]
     with connect() as conn, conn.cursor() as cur:

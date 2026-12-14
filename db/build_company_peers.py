@@ -10,11 +10,33 @@ import psycopg
 
 from dbconfig import TARGET
 SECTION = re.compile(r'<section id="peers".*?</section>', re.S)
-COLS = {
-    "cmp rs.": "cmp", "mar cap rs.cr.": "mcap_cr", "ind pe": "ind_pe", "p/e": "pe", "roe %": "roe_pct",
-    "peg": "peg", "profit growth %": "profit_growth_pct", "eps 12m rs.": "eps_12m",
-    "eps var 3yrs %": "eps_var_3y_pct", "profit var 3yrs %": "profit_var_3y_pct",
-}
+def column_key(header):
+    """Map a peer-table header to a metric. Headers changed wording over time (e.g. "p/e" became
+    "P/E Price to Earning"), so match on keywords. Order matters: "profit var" before "profit growth"."""
+    h = header.lower()
+    if "company" in h or h.startswith("name"):
+        return "name"
+    if "cmp" in h:
+        return "cmp"
+    if "mar cap" in h:
+        return "mcap_cr"
+    if "ind pe" in h:
+        return "ind_pe"
+    if h.startswith("p/e"):
+        return "pe"
+    if h.startswith("roe"):
+        return "roe_pct"
+    if h.startswith("peg"):
+        return "peg"
+    if "profit var" in h:
+        return "profit_var_3y_pct"
+    if "eps var" in h:
+        return "eps_var_3y_pct"
+    if "eps 12m" in h:
+        return "eps_12m"
+    if "profit growth" in h:
+        return "profit_growth_pct"
+    return None
 
 
 def clean(s):
@@ -34,20 +56,21 @@ def parse_peers(page):
     if not m:
         return []
     t = m.group(0)
-    headers = [clean(h).lower() for h in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
-    idx = {COLS[h]: i for i, h in enumerate(headers) if h in COLS}
+    headers = [clean(h) for h in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
+    keys = [column_key(h) for h in headers]
+    idx = {k: i for i, k in enumerate(keys) if k and k != "name"}
+    name_col = keys.index("name") if "name" in keys else 0
     out = []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S)[1:]:
         cells_html = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
-        if len(cells_html) < 3:
+        if len(cells_html) < 3 or name_col >= len(cells_html):
+            continue
+        link = re.search(r'href="/company/([^/"]+)/', cells_html[name_col])
+        if not link:  # median and blank rows carry no company link
             continue
         cells = [clean(c) for c in cells_html]
-        try:
-            rank = int(re.sub(r"\D", "", cells[0]))
-        except ValueError:
-            continue
-        link = re.search(r'href="/company/([^/"]+)/', cells_html[1])
-        rec = {"rank": rank, "name": cells[1], "sid": link.group(1) if link else None}
+        # Rank is the row's place among the company rows, so it does not depend on a rank column.
+        rec = {"rank": len(out) + 1, "name": cells[name_col], "sid": link.group(1)}
         for key, col in idx.items():
             rec[key] = num(cells[col]) if col < len(cells) else None
         out.append(rec)
@@ -57,8 +80,8 @@ def parse_peers(page):
 def main():
     conn = psycopg.connect(TARGET)
     cur = conn.cursor()
-    cur.execute("""SELECT DISTINCT ON (p.security_id) p.security_id, p.page_html, p.as_of_date
-                   FROM screener_pages p ORDER BY p.security_id, p.as_of_date DESC""")
+    # Every captured page, not only the latest: rows are kept per capture date (source_as_of).
+    cur.execute("SELECT p.security_id, p.page_html, p.as_of_date FROM screener_pages p ORDER BY p.as_of_date")
     rows, with_peers = [], 0
     for sid, page, as_of in cur.fetchall():
         peers = parse_peers(page)
@@ -71,7 +94,7 @@ def main():
     cur.executemany("""INSERT INTO company_peers (security_id, peer_rank, peer_name, peer_screener_id, cmp, mcap_cr,
                          ind_pe, pe, roe_pct, peg, profit_growth_pct, eps_12m, eps_var_3y_pct, profit_var_3y_pct, source_as_of)
                        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
-                       ON CONFLICT (security_id, peer_rank) DO UPDATE SET peer_name=EXCLUDED.peer_name,
+                       ON CONFLICT (security_id, peer_rank, source_as_of) DO UPDATE SET peer_name=EXCLUDED.peer_name,
                          peer_screener_id=EXCLUDED.peer_screener_id, cmp=EXCLUDED.cmp, mcap_cr=EXCLUDED.mcap_cr,
                          ind_pe=EXCLUDED.ind_pe, pe=EXCLUDED.pe, roe_pct=EXCLUDED.roe_pct, peg=EXCLUDED.peg,
                          profit_growth_pct=EXCLUDED.profit_growth_pct, eps_12m=EXCLUDED.eps_12m,

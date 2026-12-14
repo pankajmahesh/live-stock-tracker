@@ -122,6 +122,12 @@ except ImportError as e:
     logging.warning(f"Value signals not available: {e}")
 
 try:
+    from technical_api import technical_bp
+except ImportError as e:
+    technical_bp = None
+    logging.warning(f"Technical analysis not available: {e}")
+
+try:
     from agents_live_api import agents_live_bp
 except ImportError as e:
     agents_live_bp = None
@@ -294,6 +300,9 @@ app.include_router(universe_bp)
 # Live agent status for the dashboard (real signals, see assets/agents_live_api.py)
 if agents_live_bp is not None:
     app.include_router(agents_live_bp)
+
+if technical_bp is not None:
+    app.include_router(technical_bp)
 
 # Archived routers removed - using tiered refresh API endpoints only
 # Monitoring endpoints are handled via tier_refresh APIs
@@ -645,24 +654,18 @@ def get_stock_analysis(symbol: str):
 
 @app.get("/api/health")
 def health_check():
-    """Check backend health and the configured AI provider."""
+    """Check backend health and a live ping of Ollama."""
     import os
     import urllib.request
-    provider = os.getenv("LLM_PROVIDER", "gemini" if os.getenv("GEMINI_API_KEY") else "ollama").lower()
-    if provider == "gemini":
-        ai_status = "configured" if os.getenv("GEMINI_API_KEY") else "missing_api_key"
-    else:
-        base = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
-        try:
-            with urllib.request.urlopen(f"{base}/api/tags", timeout=3) as resp:
-                ai_status = "ok" if resp.status == 200 else "unavailable"
-        except Exception:
-            ai_status = "unavailable"
+    base = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
+    try:
+        with urllib.request.urlopen(f"{base}/api/tags", timeout=3) as resp:
+            ollama = "ok" if resp.status == 200 else "unavailable"
+    except Exception:
+        ollama = "unavailable"
     return {
         "backend": "ok",
-        "ai_provider": provider,
-        "ai": ai_status,
-        "ollama": ai_status if provider == "ollama" else "not_used",
+        "ollama": ollama,
         "asOf": datetime.datetime.now().isoformat()
     }
 
@@ -874,16 +877,6 @@ def operations():
             "asOf": datetime.datetime.now().isoformat()}
 
 
-@app.get("/api/us-exposure")
-def us_exposure():
-    """Stocks with a disclosed US or North America revenue share (data/us_exposure.json, from filings and disclosures)."""
-    import json
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "us_exposure.json")
-    with open(path, encoding="utf-8") as f:
-        data = json.load(f)
-    return {"status": "ok", **data}
-
-
 @app.get("/api/top15/hpe")
 def top_15_historical_pe(limit: int = 15):
     """Historical P/E screen (rule hpe_v1), latest daily run. Rebuilt after each close by tools/harness/run_daily.py.
@@ -1018,25 +1011,51 @@ def top_15_trends(symbol: str):
     return {"symbol": symbol.upper(), "monthly": monthly, "annual": annual[-6:]}
 
 
+def connect_pg():
+    from pg import connect
+    return connect()
+
+
 @app.get("/api/top15/rule")
 def top_15_rule():
     """Top 15 by the momentum_only rule, from the snapshot written by db/top15_rule.py.
     Ranking is code on stored data. The rule is not validated; its back-test record is returned with the list."""
-    path = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logs", "harness", "top15_latest.json"))
+    path = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logs", "harness", "top15_bullish_latest.json"))
     if not os.path.exists(path):
-        # A compact deployment has live quotes but not the five-year
-        # financial history required to produce this rule-driven list.
-        return {
-            "rule_id": "approved_screen_top15_v1",
-            "as_of": datetime.datetime.now().date().isoformat(),
-            "universe_checked": 0,
-            "status": "unavailable",
-            "reason": "The Top 15 rule needs historical financial data that is not loaded on this compact server.",
-            "track_record": None,
-            "stocks": [],
-        }
+        raise HTTPException(404, "Top 15 snapshot not built yet: run db/bullish_top15_rule.py")
     with open(path, encoding="utf-8") as fh:
-        return json.load(fh)
+        data = json.load(fh)
+    # live price from the Google Sheet feed, so the list never shows a stale close
+    symbols = [s.get("symbol") for s in data.get("stocks", []) if s.get("symbol")]
+    live = {}
+    if symbols:
+        with connect_pg() as conn, conn.cursor() as cur:
+            cur.execute("""SELECT s.symbol, q.price, q.quoted_at FROM securities s
+                           JOIN LATERAL (SELECT price, quoted_at FROM price_quotes x WHERE x.security_id = s.id
+                                         AND x.source IN ('google_sheet', 'yahoo_live')
+                                         ORDER BY x.quoted_at DESC LIMIT 1) q ON true
+                           WHERE s.symbol = ANY(%s)""", (symbols,))
+            live = {sym: (float(px), ts.isoformat(timespec="minutes")) for sym, px, ts in cur.fetchall()}
+    for st in data.get("stocks", []):
+        px = live.get(st.get("symbol"))
+        st["live_price"] = px[0] if px else None
+        st["live_as_of"] = px[1] if px else None
+    return data
+
+
+@app.post("/api/top15/rule/refresh")
+def refresh_top15_rule():
+    """Rebuild the Top 15 list now (same code as the 30-minute job). Reads the database only."""
+    import subprocess
+    root = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    try:
+        proc = subprocess.run([os.path.join(root, "venv", "bin", "python"), "db/bullish_top15_rule.py"],
+                              cwd=root, capture_output=True, text=True, timeout=300)
+    except subprocess.TimeoutExpired:
+        raise HTTPException(504, "Top 15 rebuild took longer than 5 minutes")
+    if proc.returncode != 0:
+        raise HTTPException(500, (proc.stderr or proc.stdout).strip()[-400:])
+    return {"ok": True, "message": proc.stdout.strip().splitlines()[0] if proc.stdout.strip() else "rebuilt"}
 
 
 @app.get("/api/top15/hpe/decision")
@@ -1117,7 +1136,7 @@ def top_15_conviction():
     try:
         with psycopg.connect(PG_URL) as conn, conn.cursor() as cur:
             cur.execute("""
-                SELECT s.symbol, s.company_name, f.price, f.day_change_pct, r.high_52w, r.low_52w, f.sector,
+                SELECT s.symbol, s.company_name, COALESCE(pq.price, f.price) AS price, f.day_change_pct, r.high_52w, r.low_52w, f.sector,
                        q.score AS mix,
                        q.score AS quality_score, oc.conviction_score AS ollama_conviction, q.computed_at, oc.insight,
                        pq.quoted_at AS price_updated_at, oc.trend AS trend, oc.recommendation AS recommendation,
@@ -1127,7 +1146,7 @@ def top_15_conviction():
                 LEFT JOIN stock_final f ON f.security_id = s.id
                 LEFT JOIN price_ranges_52w r ON r.security_id = s.id
                 LEFT JOIN ollama_conviction oc ON oc.security_id = s.id
-                LEFT JOIN LATERAL (SELECT quoted_at FROM price_quotes x WHERE x.security_id = s.id
+                LEFT JOIN LATERAL (SELECT quoted_at, price FROM price_quotes x WHERE x.security_id = s.id
                                    AND x.source IN ('google_sheet', 'yahoo_live') ORDER BY x.quoted_at DESC LIMIT 1) pq ON true
                 WHERE q.model_version = 'quality_rules_v2' AND q.status = 'scored'
                 ORDER BY 8 DESC, s.symbol
@@ -1821,8 +1840,8 @@ async def enrich_conviction(limit: int = 50, symbols: str = None):
         # Use asyncio directly instead of run_enrichment to avoid nested event loops
         try:
             import asyncio
-            from ollama_conviction_engine import enrich_stocks_batch, ANALYSIS_MODELS
-            results = await enrich_stocks_batch(stocks, batch_size=len(ANALYSIS_MODELS))
+            from ollama_conviction_engine import enrich_stocks_batch, OLLAMA_MODELS
+            results = await enrich_stocks_batch(stocks, batch_size=len(OLLAMA_MODELS))
         except Exception as e:
             logging.error(f"Conviction enrichment failed: {e}")
             return {"ok": False, "error": str(e)}

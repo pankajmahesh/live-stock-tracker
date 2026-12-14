@@ -19,8 +19,12 @@ sys.path.insert(0, "db")
 os.environ.setdefault("OLLAMA_URL", "http://localhost:11434")
 # Cap the context window so the local model stays well under 20 GB of memory (default is 128K).
 os.environ.setdefault("OLLAMA_NUM_CTX", "8192")
-with open(os.path.expanduser("~/.config/stockscreener/ollama_cloud_key")) as _f:
-    os.environ["OLLAMA_API_KEY"] = _f.read().strip()
+# The cloud key is optional. Without it the job runs the local model only.
+try:
+    with open(os.path.expanduser("~/.config/stockscreener/ollama_cloud_key")) as _f:
+        os.environ["OLLAMA_API_KEY"] = _f.read().strip()
+except FileNotFoundError:
+    pass
 from ollama_conviction_engine import analyze_stock_conviction  # noqa: E402
 from pg_stocks import enrich_rows  # noqa: E402
 import model_picks  # noqa: E402
@@ -32,8 +36,22 @@ KEY_FILE = os.path.expanduser("~/.config/stockscreener/ollama_cloud_key")
 
 
 def load_key():
-    with open(KEY_FILE) as f:
-        return f.read().strip()
+    try:
+        with open(KEY_FILE) as f:
+            return f.read().strip()
+    except FileNotFoundError:
+        return ""
+
+
+def ai_reachable() -> bool:
+    """True if the model server answers. The rest of the system never depends on this."""
+    import urllib.request
+    base = os.environ.get("OLLAMA_URL", "http://localhost:11434").rstrip("/")
+    try:
+        with urllib.request.urlopen(f"{base}/api/tags", timeout=5) as r:
+            return r.status == 200
+    except Exception:
+        return False
 
 
 def candidates():
@@ -45,8 +63,13 @@ def candidates():
 
 
 async def run():
-    os.environ["OLLAMA_API_KEY"] = load_key()
-    os.environ.setdefault("OLLAMA_URL", "https://ollama.com")
+    if not ai_reachable() and not load_key():
+        print("AI layer not reachable and no cloud key: weekly picks skipped (core data is unaffected)", flush=True)
+        return 0
+    key = load_key()
+    if key:
+        os.environ["OLLAMA_API_KEY"] = key
+        os.environ.setdefault("OLLAMA_URL", "https://ollama.com")
     syms = candidates()
     # Resume: skip stocks already scored successfully by this model since the run they belong to started.
     # RESUME_SINCE (e.g. "2026-11-03 22:43+05:30") names that start; without it, only today's rows count.

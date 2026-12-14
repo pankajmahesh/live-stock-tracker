@@ -4,7 +4,7 @@ This file describes the system as it is now. Older notes about a SQLite database
 system, and the Sep/Oct phase dates are obsolete. Those modules are archived and removed.
 
 ## What the system is
-- NSE stock screener for 893 stocks (see `securities`), with a quality score, model-based conviction
+- NSE stock screener for 919 securities, 744 active (see `securities`), with a quality score, model-based conviction
   scores, and a frozen value rule that is being forward tested.
 - **Status:** no validated edge yet. The conviction score showed no predictive power in historical tests.
   The value rule showed a small, unproven tilt. Confidence comes only from the forward test (first 3-month
@@ -27,8 +27,14 @@ system, and the Sep/Oct phase dates are obsolete. Those modules are archived and
   stored in `ollama_conviction`.
 - **Model comparison (not live):** cloud models via `db/model_compare.py` and `db/weekly_nemotron.py`, stored in
   `ollama_model_compare`. Keys are read from `~/.config/stockscreener/ollama_cloud_key`, never from code.
-- **Forward test:** `db/forward_log.py` (two frozen rules, monthly snapshot: `value_roe_v1` = P/B plus ROE,
-  `value_pb_v2` = P/B only, first run 20 Oct 2026) and `db/model_picks.py` (model picks).
+- **Forward test:** `db/forward_log.py` (frozen rules, monthly snapshot: `value_roe_v1` = P/B plus ROE, first run
+  15 Oct 2026; `value_pb_v2` = P/B only, first run 20 Oct 2026; `bullish_top15_fwd_v1` = bullish Top 15 written by
+  `db/bullish_forward.py`, first run 14 Dec 2026) and `db/model_picks.py` (model picks).
+- **Pass/fail criteria:** table `rule_registry` (migration 0069). Each criteria text is written before its result.
+  The harness warns if a forward-tested rule has no entry or a decision is overdue.
+- **Prices for back-tests:** `corporate_actions` (migration 0068, `db/detect_corporate_actions.py`). Splits and
+  1/n bonuses are applied to history; other one-day moves above 40% are left raw and withhold the stock for that month.
+  Forward scoring uses raw closes, so a split inside a forward window still distorts that call.
 - **Historical factor test:** `db/factor_test_history.py` (2016-2025, point in time). Cheap P/B was the only strong,
   steady factor (+29.5 points best fifth vs worst). ROE, ROCE, margin and low debt were negative, and peer-relative
   P/B did not beat plain P/B. Survivorship bias likely flatters these results.
@@ -49,8 +55,7 @@ system, and the Sep/Oct phase dates are obsolete. Those modules are archived and
   AI does not make the investment call. AI (LLMs and agents) runs jobs in parallel and does the work faster.
   Scores and forward tests stay rule-based.
 - **Agents do one job each.** No duplicate work between agents. Scheduled jobs are reported as jobs, not agents.
-- **US and Indian stocks live in separate tables.** Indian: `securities` and the Screener tables. US: `us_fundamentals`
-  and `us_pages_raw`. Never mix them.
+- **US and Indian stocks live in separate tables.** Indian: `securities` and the Screener tables. The US capture was removed.
 
 ## Rules for working here
 - **Screener:** keep two workers. Three workers caused "too many requests". Capture uses Chrome's front window,
@@ -58,8 +63,9 @@ system, and the Sep/Oct phase dates are obsolete. Those modules are archived and
   To re-capture stocks already captured today: `db/capture_screener_pages.py --force --symbols A,B,C`.
 - **Missing P/B:** when Screener omits "Price to book", it is calculated as current price / book value
   (done for today's pages on 19 Oct). Re-run `db/refresh_final.py` after any parse change.
-- **Deletions:** use `db/remove_securities.py` (one transaction, sweeps every table with `security_id`). Then
-  delete `data/screener_json/<SYM>.json` and clear orphan rows in `annual_history_screener`.
+- **Removing a stock:** `db/remove_securities.py SYM` only deactivates it (`is_active = false`). Its price and
+  fundamentals history stay, so back-tests keep it. Use `--hard` to delete rows, only for entries that were never
+  real securities (duplicates, bad symbols). Hard deletes remove history and cause survivorship bias.
 - **Forward test rules are frozen.** Change a rule only by creating a new `rule_id`. Never edit past runs.
 - **Cloud quota:** check usage before large runs. Full 815-stock nemotron run is about 20% of the monthly allowance.
 - **Restarting the backend** stops any Ollama job running inside it. Check the job first.
@@ -69,19 +75,24 @@ system, and the Sep/Oct phase dates are obsolete. Those modules are archived and
 - `curl http://localhost:8000/api/health` (backend and Ollama)
 - `curl http://localhost:8000/api/agents/live` (agent status and data metrics)
 - `curl http://localhost:8000/api/top15/conviction` (current Top 15)
-- Counts: `SELECT COUNT(*) FROM securities` should be 893 (or the current universe size).
+- Counts: `SELECT COUNT(*) FROM securities` should be the current total (919 at 14 Dec 2026), and active count 744 (31 stale-price stocks deactivated 14 Dec 2026).
 
 ## Known gaps
 - `igraph` is not installed, so code-review-graph uses a simpler grouping method.
 - `assets/blueprints/__init__.py` imports `learning_bp`, which is archived. The blueprint package is not loaded.
-- GOCLCORP and VEDL are on the value list with negative margins. KOVAI, SILVERTUC and GRAUWEIL have unexplained
-  price jumps. INDIAGLYCO needs a demerger adjustment in price history.
-- Peer and document tables are snapshots. They are overwritten on each load and need dated history before
-  they can be used in a backtest.
+- GOCLCORP and VEDL are on the value list with negative margins. KOVAI, GRAUWEIL and KAPSTON have unexplained
+  price jumps (see the corporate actions note below). INDIAGLYCO needs a demerger adjustment in price history.
+- Peer and document tables keep one set per Screener capture date (`source_as_of`, migration 0067). Their history
+  starts 13 Oct 2026, which is too short for a backtest. The peer summary and the factor test still use each
+  stock's latest peer set; a point-in-time test needs a per-date filter.
+- `remove_securities.py` deactivates by default. Only `--hard` deletes history.
+- Corporate actions: `db/detect_corporate_actions.py` marks each one-day move above 40% as split_like (1/n or n, and the
+  next day holds the new level), data_error (a spike isolated from both neighbours, excluded from prices) or unexplained
+  (not adjusted, withholds the stock; list with `--list` and check the exchange announcement).
 
 ## Key commands
 - Forward-test status: `./venv/bin/python db/forward_log.py report`; `./venv/bin/python db/model_picks.py report`
 - Rebuild peer summary: `./venv/bin/python db/build_company_peers.py && ./venv/bin/python db/build_peer_summary.py`
 - Rebuild documents: `./venv/bin/python db/build_company_documents.py`
 - Rebuild announcements: `./venv/bin/python db/build_company_events.py`
-- Migrations: `./venv/bin/python db/migrate.py` (applies `db/migrations/*.sql` in order; latest is 0049)
+- Migrations: `./venv/bin/python db/migrate.py` (applies `db/migrations/*.sql` in order; latest is 0075)
