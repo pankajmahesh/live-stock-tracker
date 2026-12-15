@@ -41,9 +41,9 @@ export default function LiveSystemStatus() {
   const refresh = async () => {
     try {
       const [liveRes, healthRes, actRes] = await Promise.all([
-        fetch('http://localhost:8000/api/agents/live'),
-        fetch('http://localhost:8000/api/health'),
-        fetch('http://localhost:8000/api/agents/activity?limit=25'),
+        fetch('/api/agents/live'),
+        fetch('/api/health'),
+        fetch('/api/agents/activity?limit=25'),
       ]);
       if (!liveRes.ok) throw new Error(`agents/live HTTP ${liveRes.status}`);
       const live = await liveRes.json();
@@ -52,7 +52,8 @@ export default function LiveSystemStatus() {
       setJobs(live.jobs || []);
       setMetrics(live.metrics || []);
       if (actRes.ok) setActivity((await actRes.json()).events || []);
-      setSystemRunning(health.backend === 'ok' && health.ollama === 'ok');
+      // Gemini is the production analysis provider. Ollama is optional.
+      setSystemRunning(health.backend === 'ok' && health.gemini === 'configured');
       setLastUpdate(new Date().toLocaleTimeString());
       setError('');
     } catch (err: any) {

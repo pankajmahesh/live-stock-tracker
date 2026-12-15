@@ -26,7 +26,7 @@ type Daily = { date: Date; pe: number; close: number };
 type Annual = { date: Date; opm: number | null; profit_growth: number | null };
 type Loaded = { status: 'loading' | 'ready' | 'empty' | 'error'; daily: Daily[]; annual: Annual[] };
 
-const API = 'http://localhost:8000';
+const API = '';
 const GROWTH_CAP = 100; // yearly profit growth is drawn up to +/-100% so one outlier year does not flatten the bars
 const COLORS = { pe: '#dc2626', median: '#6b7280', close: '#2563eb', opm: '#16a34a', growth: '#ea580c' };
 

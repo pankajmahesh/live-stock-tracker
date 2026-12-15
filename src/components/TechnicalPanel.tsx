@@ -39,7 +39,7 @@ export default function TechnicalPanel({ symbol }: { symbol: string }) {
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetch(`http://localhost:8000/api/technical/${encodeURIComponent(symbol)}`)
+    fetch(`/api/technical/${encodeURIComponent(symbol)}`)
       .then(async (res) => {
         const body = await res.json();
         if (!res.ok) throw new Error(body.detail || `HTTP ${res.status}`);

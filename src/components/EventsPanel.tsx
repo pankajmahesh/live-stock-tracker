@@ -16,7 +16,7 @@ const FILTERS = ['All', 'News', 'Earnings', 'Corp Action', 'Dividends'] as const
 type Filter = (typeof FILTERS)[number];
 const PAGE_SIZE = 10;
 const REFRESH_MS = 60000;
-const API = 'http://localhost:8000/api/events/recent';
+const API = '/api/events/recent';
 
 function timeAgo(iso: string): string {
   const t = new Date(iso).getTime();

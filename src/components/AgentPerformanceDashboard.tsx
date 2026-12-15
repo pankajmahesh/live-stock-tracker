@@ -21,7 +21,7 @@ export default function AgentPerformanceDashboard() {
   useEffect(() => {
     const fetchMetrics = async () => {
       try {
-        const response = await fetch('http://localhost:8000/api/agent/performance/SBIN');
+        const response = await fetch('/api/agent/performance/SBIN');
         if (response.ok) {
           const data = await response.json();
 
@@ -100,7 +100,7 @@ export default function AgentPerformanceDashboard() {
   useEffect(() => {
     const fetchDebate = async () => {
       try {
-        const response = await fetch(`http://localhost:8000/api/debate/${selectedStock}`);
+        const response = await fetch(`/api/debate/${selectedStock}`);
         if (response.ok) {
           const data = await response.json();
           setDebateData(data);
@@ -117,7 +117,7 @@ export default function AgentPerformanceDashboard() {
   useEffect(() => {
     const fetchForecast = async () => {
       try {
-        const response = await fetch(`http://localhost:8000/api/forecast/${selectedStock}?days=5`);
+        const response = await fetch(`/api/forecast/${selectedStock}?days=5`);
         if (response.ok) {
           const data = await response.json();
           setForecastData(data);

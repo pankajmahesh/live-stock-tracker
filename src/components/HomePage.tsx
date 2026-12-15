@@ -13,7 +13,7 @@ export default function HomePage() {
     setLoading(true);
     setError('');
     try {
-      const res = await fetch('http://localhost:8000/api/portfolio');
+      const res = await fetch('/api/portfolio');
       if (!res.ok) throw new Error(`HTTP ${res.status}: Backend not responding`);
       const json = await res.json();
       // The dashboard shows agents and their activity only, so an empty holdings list is not an error.

@@ -46,12 +46,12 @@ export default function Top15View() {
   const loadStocks = useCallback(async () => {
     try {
       // Fetch conviction data for all portfolio stocks
-      const convRes = await fetch('http://localhost:8000/api/top15/conviction');
+      const convRes = await fetch('/api/top15/conviction');
       if (!convRes.ok) throw new Error(`HTTP ${convRes.status}`);
       const convJson = await convRes.json();
 
       // Fetch prices
-      const priceRes = await fetch('http://localhost:8000/api/prices');
+      const priceRes = await fetch('/api/prices');
       const priceJson = priceRes.ok ? await priceRes.json() : { prices: {} };
 
       // Get all portfolio stocks with conviction data
@@ -92,7 +92,7 @@ export default function Top15View() {
   const refreshPrices = async () => {
     setRefreshingPrices(true);
     try {
-      await fetch('http://localhost:8000/api/refresh/from-google-sheets', { method: 'POST' });
+      await fetch('/api/refresh/from-google-sheets', { method: 'POST' });
     } finally {
       setRefreshingPrices(false);
       loadStocks();
@@ -104,7 +104,7 @@ export default function Top15View() {
   const handleStockClick = async (symbol: string) => {
     setDetailLoading(true);
     try {
-      const res = await fetch(`http://localhost:8000/api/stocks/master/${symbol}`);
+      const res = await fetch(`/api/stocks/master/${symbol}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       console.log('Stock details fetched:', json);
@@ -143,7 +143,7 @@ export default function Top15View() {
       // Try to get conviction data first
       let conviction = 0;
       try {
-        const convRes = await fetch(`http://localhost:8000/api/top15/conviction`);
+        const convRes = await fetch(`/api/top15/conviction`);
         if (convRes.ok) {
           const convData = await convRes.json();
           const stockData = convData.stocks?.find((s: any) => s.symbol === symbol);
@@ -153,7 +153,7 @@ export default function Top15View() {
         console.error('Failed to fetch conviction:', e);
       }
 
-      const res = await fetch(`http://localhost:8000/api/stocks/master/${symbol}`);
+      const res = await fetch(`/api/stocks/master/${symbol}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       const stock = json.stock || json;

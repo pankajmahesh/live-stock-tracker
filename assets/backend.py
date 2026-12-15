@@ -654,17 +654,35 @@ def get_stock_analysis(symbol: str):
 
 @app.get("/api/health")
 def health_check():
-    """Check backend health and a live ping of Ollama."""
+    """Check backend health and configured AI providers.
+
+    Bedrock Claude is the production stock-analysis provider. Ollama is an
+    optional legacy/local capability and must not make EC2 appear offline.
+    """
     import os
     import urllib.request
-    base = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
-    try:
-        with urllib.request.urlopen(f"{base}/api/tags", timeout=3) as resp:
-            ollama = "ok" if resp.status == 200 else "unavailable"
-    except Exception:
-        ollama = "unavailable"
+    ollama = "disabled"
+    if os.getenv("OLLAMA_ENABLED", "false").lower() == "true":
+        base = os.getenv("OLLAMA_URL", "").rstrip("/")
+        if not base:
+            ollama = "unconfigured"
+        else:
+            try:
+                with urllib.request.urlopen(f"{base}/api/tags", timeout=3) as resp:
+                    ollama = "ok" if resp.status == 200 else "unavailable"
+            except Exception:
+                ollama = "unavailable"
+    ai_provider = os.getenv("LLM_PROVIDER", "")
+    gemini_model = os.getenv("GEMINI_MODEL")
+    gemini = "configured" if (
+        ai_provider == "gemini" and os.getenv("GEMINI_API_KEY") and gemini_model
+        and os.getenv("GEMINI_API_BASE")
+    ) else "unconfigured"
     return {
         "backend": "ok",
+        "gemini": gemini,
+        "gemini_model": gemini_model,
+        "ai_provider": ai_provider,
         "ollama": ollama,
         "asOf": datetime.datetime.now().isoformat()
     }
@@ -1799,15 +1817,16 @@ async def refresh_from_google_sheets():
         return {"ok": False, "error": str(e)}
 
 
-@app.post("/api/analysis/claude/{symbol}")
-async def analyze_with_claude(symbol: str):
-    """Run a factual Claude/Bedrock research pass over stored stock context.
+@app.post("/api/analysis/gemini/{symbol}")
+@app.post("/api/analysis/claude/{symbol}", deprecated=True)
+async def analyze_with_gemini(symbol: str):
+    """Run a factual Gemini research pass over stored stock context.
 
     This endpoint never fetches internet data or writes a trade decision.  It
     exposes the structured assessment to the caller, which may choose to save
     it through the configured agent-memory store.
     """
-    from bedrock_stock_analysis import BedrockAnalysisError, analyze_stock_context
+    from gemini_stock_analysis import GeminiAnalysisError, analyze_stock_context
     from pg_stocks import enrich_rows
 
     wanted = symbol.strip().upper()
@@ -1820,8 +1839,8 @@ async def analyze_with_claude(symbol: str):
         return analyze_stock_context(rows[0])
     except HTTPException:
         raise
-    except BedrockAnalysisError as exc:
-        logging.error("Claude analysis failed for %s: %s", wanted, exc)
+    except GeminiAnalysisError as exc:
+        logging.error("Gemini analysis failed for %s: %s", wanted, exc)
         raise HTTPException(status_code=503, detail=str(exc))
 
 

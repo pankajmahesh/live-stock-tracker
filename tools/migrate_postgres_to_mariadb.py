@@ -98,17 +98,37 @@ def recreate(my, pg, schema: str, table: str) -> list[str]:
     return [c["column_name"] for c in cols]
 
 
-def copy_table(my, pg, schema: str, table: str, batch_size: int) -> int:
+def copy_table(my, pg, schema: str, table: str, batch_size: int, reconnect_every: int) -> int:
     name, names = target_name(schema, table), recreate(my, pg, schema, table)
     select = sql.SQL("SELECT {} FROM {}.{}").format(sql.SQL(", ").join(map(sql.Identifier, names)), sql.Identifier(schema), sql.Identifier(table))
     insert = f"INSERT INTO {q(name)} (" + ", ".join(q(c) for c in names) + ") VALUES (" + ", ".join(["%s"] * len(names)) + ")"
     copied = 0
     with pg.cursor(name=f"copy_{schema}_{table}") as source, my.cursor() as target:
         source.execute(select)
+        batches = 0
         while rows := source.fetchmany(batch_size):
-            target.executemany(insert, [tuple(normalise(v) for v in row) for row in rows])
-            my.commit()
+            values = [tuple(normalise(v) for v in row) for row in rows]
+            try:
+                target.executemany(insert, values)
+                my.commit()
+            except mysql.connector.Error as exc:
+                # Shared-host MariaDB can close a long-running client socket.
+                # Reconnect and replay the uncommitted batch only.
+                print(f"{schema}.{table}: reconnecting after {exc}", flush=True)
+                try:
+                    target.close()
+                except Exception:
+                    pass
+                my.reconnect(attempts=5, delay=3)
+                target = my.cursor()
+                target.executemany(insert, values)
+                my.commit()
             copied += len(rows)
+            batches += 1
+            if batches % reconnect_every == 0:
+                target.close()
+                my.reconnect(attempts=5, delay=3)
+                target = my.cursor()
             print(f"{schema}.{table}: {copied:,} rows", flush=True)
     return copied
 
@@ -118,6 +138,9 @@ def main() -> int:
     parser.add_argument("--replace", action="store_true", required=True)
     parser.add_argument("--source", required=True, help="PostgreSQL connection URL")
     parser.add_argument("--batch-size", type=int, default=250)
+    parser.add_argument("--reconnect-every", type=int, default=100,
+                        help="refresh the shared-host MariaDB connection every N batches")
+    parser.add_argument("--tables", help="comma-separated source tables to replace; use ai.table for AI tables")
     args = parser.parse_args()
     required = ("MYSQL_HOST", "MYSQL_DATABASE", "MYSQL_USER", "MYSQL_PASSWORD")
     missing = [k for k in required if not os.getenv(k)]
@@ -127,7 +150,16 @@ def main() -> int:
         connection_timeout=60, read_timeout=600, write_timeout=600)
     with psycopg.connect(args.source) as pg:
         with my.cursor() as cur: cur.execute("SET FOREIGN_KEY_CHECKS=0")
-        for schema, table in tables(pg): copy_table(my, pg, schema, table, args.batch_size)
+        selected = tables(pg)
+        if args.tables:
+            wanted = {item.strip() for item in args.tables.split(",") if item.strip()}
+            selected = [(schema, table) for schema, table in selected
+                        if table in wanted or f"{schema}.{table}" in wanted]
+            missing = wanted - {table for _, table in selected} - {f"{schema}.{table}" for schema, table in selected}
+            if missing:
+                raise SystemExit("Unknown tables: " + ", ".join(sorted(missing)))
+        for schema, table in selected:
+            copy_table(my, pg, schema, table, args.batch_size, args.reconnect_every)
         with my.cursor() as cur: cur.execute("SET FOREIGN_KEY_CHECKS=1")
         my.commit()
     my.close()

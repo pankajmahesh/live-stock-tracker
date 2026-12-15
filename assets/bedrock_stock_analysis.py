@@ -17,7 +17,6 @@ load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_MODEL = "in.anthropic.claude-haiku-4-5-20251001-v1:0"
 ALLOWED_SIGNALS = {"BULLISH", "NEUTRAL", "BEARISH", "INSUFFICIENT_DATA"}
 
 
@@ -40,7 +39,9 @@ def _client():
     except ImportError as exc:  # pragma: no cover - deployment configuration
         raise BedrockAnalysisError("boto3 is not installed") from exc
 
-    region = os.getenv("AWS_REGION", "ap-south-1")
+    region = os.getenv("AWS_REGION")
+    if not region:
+        raise BedrockAnalysisError("AWS_REGION is not configured")
     return boto3.client("bedrock-runtime", region_name=region)
 
 
@@ -117,7 +118,9 @@ def analyze_stock_context(stock: dict[str, Any]) -> dict[str, Any]:
     symbol = str(stock.get("symbol", "")).strip().upper()
     if not symbol:
         raise BedrockAnalysisError("Stock context must include a symbol")
-    model = os.getenv("BEDROCK_CLAUDE_MODEL", DEFAULT_MODEL)
+    model = os.getenv("BEDROCK_CLAUDE_MODEL")
+    if not model:
+        raise BedrockAnalysisError("BEDROCK_CLAUDE_MODEL is not configured")
     try:
         response = _client().converse(
             modelId=model,

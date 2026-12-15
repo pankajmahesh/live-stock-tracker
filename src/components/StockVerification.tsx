@@ -33,7 +33,7 @@ export default function StockVerification() {
     // Test Backend Health
     const testBackend = async () => {
       try {
-        const res = await fetch('http://localhost:8000/api/health');
+        const res = await fetch('/api/health');
         if (res.ok) {
           setBackend({ status: 'ok' });
         }
@@ -73,7 +73,7 @@ export default function StockVerification() {
         setStocks([...results]);
 
         try {
-          const res = await fetch(`http://localhost:8000/api/stock/${symbol}/analysis`);
+          const res = await fetch(`/api/stock/${symbol}/analysis`);
           if (res.ok) {
             const data = await res.json();
             results[i] = { symbol, status: 'success' };

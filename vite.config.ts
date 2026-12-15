@@ -1,8 +1,14 @@
-import { defineConfig } from 'vite'
+import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import path from 'path'
 
-export default defineConfig({
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, process.cwd(), '')
+  const apiTarget = env.VITE_API_TARGET
+  if (!apiTarget && mode === 'development') {
+    throw new Error('VITE_API_TARGET must be set for development (copy .env.example to .env)')
+  }
+  return {
   plugins: [react()],
   resolve: {
     alias: {
@@ -14,9 +20,10 @@ export default defineConfig({
     strictPort: true,
     proxy: {
       '/api': {
-        target: 'http://localhost:8000',
+        target: apiTarget,
         changeOrigin: true,
       }
     }
+  }
   }
 })
