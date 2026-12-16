@@ -29,15 +29,17 @@ JS = ("(function(){var e=document.querySelector('ul#top-ratios');if(!e)return 'N
 
 CONSOLIDATED_SUFFIX = ""
 PROFILE = "Default"  # pankaj.mahesh@gmail.com; pages must never open in another profile
+CHROME_WINDOW_TARGET = "window 1"
 
 
 def read_page(sym, suffix=""):
-    # Opens in Chrome's front window (the one signed in as pankaj.mahesh@gmail.com).
+    # Each worker is pinned to one signed-in Chrome window. This permits safe
+    # parallel capture without two AppleScript workers fighting over the front tab.
     # The page must show a logged-in session (logout link), which is checked before storing.
     url = f"https://www.screener.in/company/{sym}/{suffix}"
     script = f'''
 tell application "Google Chrome"
-  tell front window
+  tell {CHROME_WINDOW_TARGET}
     set t to make new tab with properties {{URL:"{url}"}}
   end tell
   repeat 60 times
@@ -73,9 +75,12 @@ def main():
     ap.add_argument("--force", action="store_true", help="re-capture stocks already captured today")
     ap.add_argument("--date", default="", help="as_of_date to store, YYYY-MM-DD (default: today)")
     ap.add_argument("--consolidated", action="store_true", help="capture the consolidated page (/consolidated/)")
+    ap.add_argument("--window-index", type=int, default=1, help="signed-in Chrome window assigned to this worker")
+    ap.add_argument("--window-id", type=int, default=0, help="stable signed-in Chrome window ID assigned to this worker")
     args = ap.parse_args()
-    global CONSOLIDATED_SUFFIX
+    global CONSOLIDATED_SUFFIX, CHROME_WINDOW_TARGET
     CONSOLIDATED_SUFFIX = "consolidated/" if args.consolidated else ""
+    CHROME_WINDOW_TARGET = f"window id {args.window_id}" if args.window_id else f"window {max(1, args.window_index)}"
     shard_idx, shard_n = (int(x) for x in args.shard.split("/"))
     today = dt.date.fromisoformat(args.date) if args.date else dt.date.today()
     stats = {"stored": 0, "skipped_today": 0, "no_block": 0, "blank": 0, "error": 0}

@@ -1,17 +1,4 @@
-"""Live agent status for the dashboard, built from real signals (not simulated).
-
-An agent is 'active' when its latest real event is recent, otherwise 'idle'.
-  Price Fetcher         latest live quote in price_quotes
-  Analysis Engine       latest conviction write in ollama_conviction (Ollama job), with rows saved in the last 10 min
-  Screener Capture      capture_screener_pages processes running now
-  Top 15 Ranker        logs/harness/top15_latest.json written by db/top15_rule.py (active while it runs)
-  Backtest Runner      backtest processes running; latest result file in logs/harness
-  Data Validation      latest validate_*.json report in logs/harness
-  Healthcheck Watchdog logs/healthcheck.log written every 5 min (active if written in the last 10 min)
-  News and Filings     latest announcement in company_events
-Scheduled jobs (reported under 'jobs', not agents): every com.portfolio.* launchd entry, with its schedule,
-  last run time (log file) and whether that run finished cleanly.
-"""
+"""Dashboard status for workflows that are enabled in this deployment only."""
 import datetime as dt
 import glob
 import os
@@ -120,67 +107,55 @@ def _agents_live_uncached():
     with connect() as conn, conn.cursor() as cur:
         cur.execute("SELECT MAX(quoted_at) FROM price_quotes")
         last_quote = cur.fetchone()[0]
-        cur.execute("SELECT MAX(updated_at), COUNT(*) FILTER (WHERE updated_at > now() - interval '10 minutes') "
-                    "FROM ollama_conviction")
-        last_write, writes_10m = cur.fetchone()
-        cur.execute("SELECT COUNT(*) FROM ollama_conviction WHERE updated_at::date = CURRENT_DATE")
-        scored_today = cur.fetchone()[0]
 
     def naive(ts):
         return None if ts is None else ts.replace(tzinfo=None) if ts.tzinfo is None else ts.astimezone().replace(tzinfo=None)
 
     quote_t = naive(last_quote)
-    write_t = naive(last_write)
-    screener_n = _screener_running()
 
-    def row(name, when, active, task):
+    def row(name, when, active, task, ready=False):
         return {
             "name": name,
             "status": "active" if active else "idle",
             "lastActivity": when.isoformat(timespec="seconds") if when else None,
-            "currentTask": task if active else None,
+            "currentTask": task if active or ready else None,
         }
 
-    top15_t = _file_time(LOG_DIR / "top15_latest.json")
-    backtest_t = _latest_file_time(LOG_DIR, ("hpe_backtest_*.json", "candidate_rules_*.json", "momentum_backtest_*.json"))
-    validate_t = _latest_file_time(LOG_DIR, ("validate_*.json",))
-    health_t = _log_time("healthcheck.log")
-    backtest_n = _proc_running("hpe_backtest|candidate_rules_backtest|momentum_backtest")
-    top15_running = _proc_running("db/top15_rule.py") > 0
-
+    provider = os.getenv("LLM_PROVIDER", "")
+    analysis_name = "Gemini Analysis" if provider == "gemini" else "Ollama Analysis"
     agents = [
         row("Price Fetcher", quote_t,
             bool(quote_t and now - quote_t < ACTIVE_WINDOW),
             "Refreshing live prices"),
-        row("Analysis Engine (Ollama)", write_t,
-            (writes_10m or 0) > 0 or bool(write_t and now - write_t < ACTIVE_WINDOW),
-            f"Scoring stocks, {scored_today} scored today, {writes_10m or 0} rows saved in the last 10 min"),
-        row("Screener Capture", _log_time("screener_schedule.log"),
-            screener_n > 0,
-            f"{screener_n} worker(s) capturing Screener pages"),
-        row("Top 15 Ranker", top15_t, top15_running,
-            "Ranking the universe by the momentum_only rule (not validated)"),
-        row("Backtest Runner", backtest_t, backtest_n > 0,
-            f"{backtest_n} backtest process(es) running; results in logs/harness"),
-        row("Data Validation", validate_t, False,
-            "Latest validation report in logs/harness (run on demand)"),
-        row("Healthcheck Watchdog", health_t,
-            bool(health_t and now - health_t < dt.timedelta(minutes=10)),
-            "Checks Postgres, backend, frontend and Ollama every 5 min"),
+        row(analysis_name, None, False,
+            "Ready for on-demand stock analysis", ready=True),
     ]
-    jobs = [
-        job("Daily Close", "tools/harness/run_daily.py", "daily_close.log",
-            "Mon-Fri 15:45 and 18:30"),
-        job("Screener Refresh + Daily Pipeline", "tools/screener_refresh_schedule.sh; db/daily_pipeline.py",
-            "daily_pipeline.log", "Mon-Fri 16:00 (then rebuild final table and Ollama top 60)"),
-        job("Top 15 Rule", "db/top15_rule.py", "top15_rule.log", "Mon-Fri 19:00"),
-        job("Forward Log (score)", "db/forward_log.py score", "forward_log.log", "Daily 18:45"),
-        job("Forward Snapshot", "db/forward_log.py snapshot", "forward_log.log", "1st of month 18:30"),
-        job("Quality Snapshot", "db/snapshot_quality_scores.py", "quality_snapshot.log", "1st of month 18:00"),
-        job("Weekly Model Picks", "db/weekly_nemotron.py", "weekly_nemotron.log",
-            "Mon 20:00 (default model qwen2.5:7b)"),
-        job("Healthcheck", "tools/healthcheck/healthcheck.sh", "healthcheck.log", "Every 5 min"),
-    ]
+    states = {
+        "portfolio_agent_cycle": "archived",
+        "sheet_import_job": "ok" if quote_t and now - quote_t < ACTIVE_WINDOW else "unknown",
+        "eod_evaluation_job": "archived",
+        "enrichment_top15_job": "available" if provider == "ollama" and os.getenv("OLLAMA_ENABLED", "").lower() == "true" else "unavailable",
+        "enrichment_legacy36_job": "available" if provider == "ollama" and os.getenv("OLLAMA_ENABLED", "").lower() == "true" else "unavailable",
+        "enrichment_general_job": "available" if provider == "ollama" and os.getenv("OLLAMA_ENABLED", "").lower() == "true" else "unavailable",
+        "tier2_learning_job": "archived",
+        "earnings_refresh_job": "available",
+        "ollama_cleanup_job": "available" if os.getenv("OLLAMA_ENABLED", "").lower() == "true" else "unavailable",
+        "signal_accuracy_learning": "unavailable",
+        "stock_discovery_job": "unavailable",
+        "portfolio_rebalancing_job": "archived",
+    }
+    try:
+        from scheduler import get_scheduler
+        registered = get_scheduler().get_jobs() if get_scheduler() else []
+    except Exception:
+        registered = []
+    jobs = [{
+        "name": item.name,
+        "script": item.id,
+        "schedule": str(item.trigger),
+        "lastRun": quote_t.isoformat(timespec="seconds") if item.id == "sheet_import_job" and quote_t else None,
+        "lastStatus": states.get(item.id, "unavailable"),
+    } for item in registered]
     with connect() as conn, conn.cursor() as cur:
         cur.execute("SELECT COUNT(*) FROM securities")
         total = cur.fetchone()[0]
@@ -191,15 +166,6 @@ def _agents_live_uncached():
         last_close = cur.fetchone()[0]
         cur.execute("SELECT COUNT(DISTINCT security_id) FROM screener_pages WHERE as_of_date = CURRENT_DATE")
         pages_today = cur.fetchone()[0]
-        cur.execute("""SELECT COUNT(DISTINCT security_id) FROM ollama_conviction
-                       WHERE updated_at::date = CURRENT_DATE""")
-        scored_today_n = cur.fetchone()[0]
-        # last day on which (nearly) the whole universe was scored, not just the daily candidates
-        cur.execute("""SELECT updated_at::date, COUNT(DISTINCT security_id) FROM ollama_conviction
-                       GROUP BY 1 HAVING COUNT(DISTINCT security_id) >= 0.9 * %s
-                       ORDER BY 1 DESC LIMIT 1""", (total,))
-        full_row = cur.fetchone()
-        last_full_score = full_row[0] if full_row else None
         cur.execute("SELECT COUNT(*) FROM stock_final WHERE data_status = 'incomplete'")
         incomplete = cur.fetchone()[0]
         cur.execute("""SELECT status, COUNT(DISTINCT security_id) FROM quality_scores
@@ -210,14 +176,6 @@ def _agents_live_uncached():
         not_applicable_quality = quality_by_status.get("not_applicable", 0)
         scorable_quality = scored_quality + insufficient_quality
 
-    with connect() as conn, conn.cursor() as cur:
-        cur.execute("SELECT MAX(event_time) FROM company_events")
-        news_t = cur.fetchone()[0]
-    news_t = naive(news_t)
-    agents.append(row("News and Filings", news_t,
-                      bool(news_t and now - news_t < dt.timedelta(days=1)),
-                      "Latest company announcement loaded from Screener pages (not an AI summary)"))
-
     metrics = [
         {"label": "Live prices (last hour)", "value": f"{quoted_1h} / {total}",
          "state": "ok" if quoted_1h >= 0.95 * total else "warn"},
@@ -225,9 +183,6 @@ def _agents_live_uncached():
          "state": "ok" if last_close and last_close >= now.date() - dt.timedelta(days=4) else "warn"},
         {"label": "Screener pages today", "value": f"{pages_today} / {total}",
          "state": "ok" if pages_today >= 0.95 * total else "warn"},
-        {"label": "Ollama last full score", "value": last_full_score.isoformat() if last_full_score else "none",
-         "note": f"{scored_today_n} candidates re-scored today (daily run covers top 60 plus Top 15)",
-         "state": "ok" if last_full_score and last_full_score >= now.date() - dt.timedelta(days=4) else "warn"},
         {"label": "Quality scored", "value": f"{scored_quality} / {scorable_quality}",
          "note": f"{insufficient_quality} insufficient data, {not_applicable_quality} not applicable (banks, NBFCs, insurers)",
          "state": "info"},

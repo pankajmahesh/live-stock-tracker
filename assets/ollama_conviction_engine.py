@@ -15,13 +15,15 @@ load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
 
 logger = logging.getLogger(__name__)
 
-# Ollama models for parallel analysis
-OLLAMA_MODELS = [
-    "mistral:7b",      # Model 1: Strong reasoning
-    "qwen2.5:7b",      # Model 2: Detailed analysis
-]
+# Models are selected per environment; local development can use installed
+# Ollama models while EC2 keeps Ollama disabled.
+OLLAMA_MODELS = [model.strip() for model in os.getenv("OLLAMA_MODELS", "").split(",") if model.strip()]
+if not OLLAMA_MODELS:
+    raise RuntimeError("OLLAMA_MODELS must list at least one installed Ollama model")
 
-OLLAMA_BASE_URL = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
+OLLAMA_BASE_URL = os.getenv("OLLAMA_URL", "").rstrip("/")
+if not OLLAMA_BASE_URL:
+    raise RuntimeError("OLLAMA_URL is not configured")
 # A cold 7B model load can exceed 30s, which silently turned into "timeout" results.
 OLLAMA_TIMEOUT_SEC = int(os.getenv("OLLAMA_TIMEOUT_SEC", "120"))
 # Only needed for Ollama cloud (https://ollama.com). Local calls send no key.

@@ -266,8 +266,8 @@ def start_scheduler(portfolio: dict) -> bool:
                 import requests
                 logger.info("🎯 Starting Top15 Conviction Enrichment (15 stocks)...")
                 response = requests.post(
-                    'http://localhost:8000/api/enrichment/conviction',
-                    json={'limit': 15},
+                    f"{os.environ['BACKEND_INTERNAL_URL'].rstrip('/')}/api/enrichment/conviction",
+                    params={'limit': 15},
                     timeout=600
                 )
                 result = response.json()
@@ -304,8 +304,8 @@ def start_scheduler(portfolio: dict) -> bool:
                 import requests
                 logger.info("🎯 Starting Legacy36 Conviction Enrichment (36 stocks)...")
                 response = requests.post(
-                    'http://localhost:8000/api/enrichment/conviction',
-                    json={'limit': 36},
+                    f"{os.environ['BACKEND_INTERNAL_URL'].rstrip('/')}/api/enrichment/conviction",
+                    params={'limit': 36},
                     timeout=900
                 )
                 result = response.json()
@@ -342,8 +342,8 @@ def start_scheduler(portfolio: dict) -> bool:
                 import requests
                 logger.info("🎯 Starting General Stocks Enrichment (100 stocks)...")
                 response = requests.post(
-                    'http://localhost:8000/api/enrichment/conviction',
-                    json={'limit': 100},
+                    f"{os.environ['BACKEND_INTERNAL_URL'].rstrip('/')}/api/enrichment/conviction",
+                    params={'limit': 100},
                     timeout=1200
                 )
                 result = response.json()

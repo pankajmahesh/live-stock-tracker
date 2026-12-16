@@ -52,8 +52,11 @@ export default function LiveSystemStatus() {
       setJobs(live.jobs || []);
       setMetrics(live.metrics || []);
       if (actRes.ok) setActivity((await actRes.json()).events || []);
-      // Gemini is the production analysis provider. Ollama is optional.
-      setSystemRunning(health.backend === 'ok' && health.gemini === 'configured');
+      // Provider selection is environment-specific: Gemini on EC2, Ollama locally.
+      const providerReady =
+        (health.ai_provider === 'gemini' && health.gemini === 'configured') ||
+        (health.ai_provider === 'ollama' && health.ollama === 'ok');
+      setSystemRunning(health.backend === 'ok' && providerReady);
       setLastUpdate(new Date().toLocaleTimeString());
       setError('');
     } catch (err: any) {

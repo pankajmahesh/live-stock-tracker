@@ -14,15 +14,14 @@ load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
 
 logger = logging.getLogger(__name__)
 
-# Available Ollama models for parallel processing
-OLLAMA_MODELS = [
-    "nimble:latest",      # Fast analysis
-    "mistral:7b",         # General analysis
-    "qwen2.5:7b",        # Detailed analysis
-    "qwen2.5:3b",        # Quick classification
-]
+# Available models are environment-specific rather than embedded in code.
+OLLAMA_MODELS = [model.strip() for model in os.getenv("OLLAMA_MODELS", "").split(",") if model.strip()]
+if not OLLAMA_MODELS:
+    raise RuntimeError("OLLAMA_MODELS must list at least one installed Ollama model")
 
-OLLAMA_BASE_URL = os.getenv("OLLAMA_URL", "http://localhost:11434").rstrip("/")
+OLLAMA_BASE_URL = os.getenv("OLLAMA_URL", "").rstrip("/")
+if not OLLAMA_BASE_URL:
+    raise RuntimeError("OLLAMA_URL is not configured")
 
 
 async def enrich_stock_with_ollama(
