@@ -22,6 +22,7 @@ type RuleResponse = {
   universe_checked: number;
   qualified?: number;
   status: string;
+  note?: string;
   track_record: {
     cost_per_replacement_pct: number;
     summary: { months_scored: number; months_skipped: number; avg_net_excess_pct: number; t_stat_naive: number | null; months_beating_universe_pct: number; avg_turnover_pct: number } | null;
@@ -247,6 +248,25 @@ export default function Top15RuleView() {
 
   if (error) return <div className="text-sm text-red-700">Could not load the Top 15 list: {error}</div>;
   if (!data) return <div className="text-sm text-gray-500">Loading…</div>;
+
+  if (data.status === 'data unavailable') {
+    return (
+      <div className="mb-4 rounded border border-amber-200 bg-amber-50 p-3 text-sm text-gray-800">
+        <div className="font-semibold">Historical Top 15 rule is waiting for daily-close coverage.</div>
+        <div className="mt-1">{data.note || 'The list will appear after enough current daily-close data has been collected.'}</div>
+        <div className="mt-2 flex items-center gap-3">
+          <button
+            onClick={refreshList}
+            disabled={refreshing}
+            className="px-3 py-1 text-sm rounded border border-blue-600 bg-blue-600 text-white disabled:opacity-50"
+          >
+            {refreshing ? 'Refreshing…' : 'Try again'}
+          </button>
+          {refreshMsg && <span className="text-xs text-gray-700">{refreshMsg}</span>}
+        </div>
+      </div>
+    );
+  }
 
   const tr = data.track_record?.summary;
   const close = () => setSelected(null);

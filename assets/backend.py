@@ -1040,7 +1040,21 @@ def top_15_rule():
     Ranking is code on stored data. The rule is not validated; its back-test record is returned with the list."""
     path = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logs", "harness", "top15_bullish_latest.json"))
     if not os.path.exists(path):
-        raise HTTPException(404, "Top 15 snapshot not built yet: run db/bullish_top15_rule.py")
+        # A missing historical snapshot is a data-readiness condition, not a
+        # missing API route. Keep the page usable while the next close-data
+        # refresh makes the rule evaluable.
+        return {
+            "rule_id": "approved_screen_bullish_v1",
+            "status": "data unavailable",
+            "note": "The historical Top 15 rule needs current daily-close coverage before it can be calculated.",
+            "as_of": None,
+            "universe_checked": 0,
+            "passed_fundamentals": 0,
+            "qualified": 0,
+            "technical_counts": {"bullish": 0, "bearish": 0, "neutral": 0, "insufficient_data": 0},
+            "track_record": None,
+            "stocks": [],
+        }
     with open(path, encoding="utf-8") as fh:
         data = json.load(fh)
     # live price from the Google Sheet feed, so the list never shows a stale close
@@ -1067,7 +1081,7 @@ def refresh_top15_rule():
     import subprocess
     root = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     try:
-        proc = subprocess.run([os.path.join(root, "venv", "bin", "python"), "db/bullish_top15_rule.py"],
+        proc = subprocess.run([os.path.join(root, ".venv", "bin", "python"), "db/bullish_top15_rule.py"],
                               cwd=root, capture_output=True, text=True, timeout=300)
     except subprocess.TimeoutExpired:
         raise HTTPException(504, "Top 15 rebuild took longer than 5 minutes")

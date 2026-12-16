@@ -55,24 +55,34 @@ JUMP_LIMIT = 0.40       # one-day close move above this is treated as a corporat
 FWD_DAYS = 31
 
 
-def load_prices(cur):
+def load_prices(cur, since: dt.date | None = None):
     """All daily rows per security, ascending: (date, open, high, low, close, volume).
 
     Prices are split-adjusted: every row before a split_like corporate action (db/detect_corporate_actions.py)
     is multiplied by that action's factor (1/n for splits, m for consolidations), and volume by the inverse.
     Rows flagged data_error (isolated bad prints) are left out. Unexplained moves stay as they are; bias_as_of
     and fwd_return still withhold them."""
-    cur.execute("""SELECT security_id, ex_date, factor FROM corporate_actions
-                   WHERE kind IN ('split_like', 'verified_split') AND factor IS NOT NULL ORDER BY security_id, ex_date""")
     actions = {}
-    for sid, ex, f in cur.fetchall():
-        actions.setdefault(sid, []).append((ex, float(f)))
-    cur.execute("SELECT security_id, ex_date FROM corporate_actions WHERE kind = 'data_error'")
     bad_days = {}
-    for sid, d in cur.fetchall():
-        bad_days.setdefault(sid, set()).add(d)
-    cur.execute("""SELECT security_id, trade_date, open_price, high_price, low_price, close_price, volume
-                   FROM prices_daily WHERE close_price IS NOT NULL ORDER BY security_id, trade_date""")
+    # Older/restored databases can legitimately predate this optional table.
+    # In that case keep raw prices rather than failing to generate the list.
+    cur.execute("SELECT to_regclass('public.corporate_actions')")
+    if cur.fetchone()[0] is not None:
+        cur.execute("""SELECT security_id, ex_date, factor FROM corporate_actions
+                       WHERE kind IN ('split_like', 'verified_split') AND factor IS NOT NULL
+                       ORDER BY security_id, ex_date""")
+        for sid, ex, f in cur.fetchall():
+            actions.setdefault(sid, []).append((ex, float(f)))
+        cur.execute("SELECT security_id, ex_date FROM corporate_actions WHERE kind = 'data_error'")
+        for sid, d in cur.fetchall():
+            bad_days.setdefault(sid, set()).add(d)
+    sql = """SELECT security_id, trade_date, open_price, high_price, low_price, close_price, volume
+             FROM prices_daily WHERE close_price IS NOT NULL"""
+    params = ()
+    if since is not None:
+        sql += " AND trade_date >= %s"
+        params = (since,)
+    cur.execute(sql + " ORDER BY security_id, trade_date", params)
     by_sid = {}
     for sid, d, o, h, l, c, v in cur.fetchall():
         if d in bad_days.get(sid, ()):   # bad print found by db/detect_corporate_actions.py: leave the row out
@@ -145,15 +155,25 @@ def qualifies(feats_row, score):
 
 
 def run_live():
-    today = dt.date.today()
+    requested_date = dt.date.today()
     with psycopg.connect(TARGET) as conn, conn.cursor() as cur:
+        # Daily-close data is not present before market close, on weekends, or
+        # on holidays. Use the latest available trading date rather than fail.
+        cur.execute("SELECT MAX(trade_date) FROM prices_daily")
+        latest_close = cur.fetchone()[0]
+        if latest_close is None:
+            raise SystemExit("no daily-close data is available; not writing a list")
+        today = min(requested_date, latest_close)
         by_sid = load_annual(cur)
         cur.execute("SELECT id FROM securities WHERE COALESCE(is_active, true)")
         active = {r[0] for r in cur.fetchall()}
         feats = {s: f for s, f in month_features(cur, by_sid, today, need_fwd=False).items() if s in active}
         if len(feats) < 50:
             raise SystemExit(f"only {len(feats)} active stocks have data for {today}; not writing a list")
-        prices = load_prices(cur)
+        # Live scoring needs one-year momentum plus the 200-day technical
+        # window. Limiting this read prevents a small production instance
+        # from loading its entire historical archive into memory.
+        prices = load_prices(cur, since=today - dt.timedelta(days=500))
         scores = {sid: bias_as_of(prices.get(sid, []), today) for sid in active}
         passers = [s for s, f in feats.items() if qualifies(f, scores.get(s))]
         picks = sorted(passers, key=lambda s: feats[s]["momentum"], reverse=True)[:TOP_N]

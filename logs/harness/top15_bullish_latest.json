@@ -1,0 +1,182 @@
+{
+  "rule_id": "approved_screen_bullish_v1",
+  "as_of": "2026-12-03",
+  "universe_checked": 691,
+  "passed_fundamentals": 97,
+  "qualified": 38,
+  "technical_counts": {
+    "bullish": 220,
+    "bearish": 162,
+    "neutral": 367,
+    "insufficient_data": 17
+  },
+  "status": "not validated",
+  "stocks": [
+    {
+      "rank": 1,
+      "symbol": "CUPID",
+      "company_name": "Cupid Limited",
+      "momentum_12_1_pct": 361.3,
+      "profit_growth_latest_pct": 163.4,
+      "roce_latest_pct": 34.0,
+      "technical_score": 3,
+      "pe_now": 350.0,
+      "price_screener": 441.0
+    },
+    {
+      "rank": 2,
+      "symbol": "WELCORP",
+      "company_name": "Welspun Corp Limited",
+      "momentum_12_1_pct": 180.1,
+      "profit_growth_latest_pct": 20.4,
+      "roce_latest_pct": 21.0,
+      "technical_score": 2,
+      "pe_now": 90.1,
+      "price_screener": 2210.0
+    },
+    {
+      "rank": 3,
+      "symbol": "SKYGOLD",
+      "company_name": "Sky Gold and Diamonds Limited",
+      "momentum_12_1_pct": 153.0,
+      "profit_growth_latest_pct": 91.9,
+      "roce_latest_pct": 24.0,
+      "technical_score": 2,
+      "pe_now": 57.2,
+      "price_screener": 888.0
+    },
+    {
+      "rank": 4,
+      "symbol": "AVALON",
+      "company_name": "Avalon Technologies Limited",
+      "momentum_12_1_pct": 114.0,
+      "profit_growth_latest_pct": 74.5,
+      "roce_latest_pct": 15.0,
+      "technical_score": 2,
+      "pe_now": 157.0,
+      "price_screener": 2145.0
+    },
+    {
+      "rank": 5,
+      "symbol": "MARINE",
+      "company_name": "Marine Electricals (India) Limited",
+      "momentum_12_1_pct": 95.4,
+      "profit_growth_latest_pct": 29.3,
+      "roce_latest_pct": 18.0,
+      "technical_score": 3,
+      "pe_now": 88.0,
+      "price_screener": 468.0
+    },
+    {
+      "rank": 6,
+      "symbol": "TDPOWERSYS",
+      "company_name": "TD Power Systems Limited",
+      "momentum_12_1_pct": 86.5,
+      "profit_growth_latest_pct": 40.3,
+      "roce_latest_pct": 32.0,
+      "technical_score": 2,
+      "pe_now": 60.6,
+      "price_screener": 617.0
+    },
+    {
+      "rank": 7,
+      "symbol": "GLAND",
+      "company_name": "Gland Pharma Limited",
+      "momentum_12_1_pct": 79.3,
+      "profit_growth_latest_pct": 19.3,
+      "roce_latest_pct": 17.0,
+      "technical_score": 3,
+      "pe_now": 36.0,
+      "price_screener": 3352.0
+    },
+    {
+      "rank": 8,
+      "symbol": "FILATEX",
+      "company_name": "Filatex India Limited",
+      "momentum_12_1_pct": 74.4,
+      "profit_growth_latest_pct": 36.3,
+      "roce_latest_pct": 19.0,
+      "technical_score": 3,
+      "pe_now": 25.6,
+      "price_screener": 114.0
+    },
+    {
+      "rank": 9,
+      "symbol": "ASTRAMICRO",
+      "company_name": "Astra Microwave Products Limited",
+      "momentum_12_1_pct": 69.3,
+      "profit_growth_latest_pct": 24.5,
+      "roce_latest_pct": 19.0,
+      "technical_score": 3,
+      "pe_now": 83.1,
+      "price_screener": 1721.0
+    },
+    {
+      "rank": 10,
+      "symbol": "KAPSTON",
+      "company_name": "Kapston Services Limited",
+      "momentum_12_1_pct": 66.6,
+      "profit_growth_latest_pct": 55.6,
+      "roce_latest_pct": 15.0,
+      "technical_score": 3,
+      "pe_now": 62.1,
+      "price_screener": 132.0
+    },
+    {
+      "rank": 11,
+      "symbol": "KRISHNADEF",
+      "company_name": "Krishna Defence and Allied Industries Limited",
+      "momentum_12_1_pct": 66.2,
+      "profit_growth_latest_pct": 72.7,
+      "roce_latest_pct": 31.0,
+      "technical_score": 3,
+      "pe_now": 43.5,
+      "price_screener": 1434.0
+    },
+    {
+      "rank": 12,
+      "symbol": "KIRLOSENG",
+      "company_name": "Kirloskar Oil Engines Limited",
+      "momentum_12_1_pct": 59.0,
+      "profit_growth_latest_pct": 6.7,
+      "roce_latest_pct": 19.0,
+      "technical_score": 2,
+      "pe_now": 52.3,
+      "price_screener": 1552.0
+    },
+    {
+      "rank": 13,
+      "symbol": "SOLARINDS",
+      "company_name": "Solar Industries India Limited",
+      "momentum_12_1_pct": 55.9,
+      "profit_growth_latest_pct": 52.2,
+      "roce_latest_pct": 44.0,
+      "technical_score": 3,
+      "pe_now": 131.0,
+      "price_screener": 20050.0
+    },
+    {
+      "rank": 14,
+      "symbol": "SHYAMMETL",
+      "company_name": "Shyam Metalics and Energy Limited",
+      "momentum_12_1_pct": 52.4,
+      "profit_growth_latest_pct": 12.9,
+      "roce_latest_pct": 12.0,
+      "technical_score": 3,
+      "pe_now": 61.5,
+      "price_screener": 1292.0
+    },
+    {
+      "rank": 15,
+      "symbol": "MWL",
+      "company_name": "Mangalam Worldwide Limited",
+      "momentum_12_1_pct": 50.4,
+      "profit_growth_latest_pct": 72.4,
+      "roce_latest_pct": 18.0,
+      "technical_score": 2,
+      "pe_now": 21.8,
+      "price_screener": 40.4
+    }
+  ],
+  "track_record": null
+}
