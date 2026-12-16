@@ -61,3 +61,6 @@ curl -s --max-time 10 -o /dev/null http://localhost:9000/ && FE="ok" || FE="DOWN
 curl -s --max-time 5 -o /dev/null http://localhost:11434/api/tags && OL="ok" || OL="not running"
 
 log "postgres=$PG backend=$BE frontend=$FE ollama=$OL"
+
+# Live price-feed stall watch; alerting is de-duplicated in its state file.
+cd "$PROJECT" && ./.venv/bin/python tools/harness/stall_watch.py >> "$PROJECT/logs/stall_watch.log" 2>&1 || log "stall watch failed (see logs/stall_watch.log)"

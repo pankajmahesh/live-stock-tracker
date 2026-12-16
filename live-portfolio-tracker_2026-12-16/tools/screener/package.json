@@ -1,0 +1,9 @@
+{
+  "name": "screener-fetch",
+  "private": true,
+  "type": "module",
+  "description": "Polite cached fetcher for screener.in company pages (uses screener-scraper-pro 1.0.0, GPL-3.0)",
+  "dependencies": {
+    "screener-scraper-pro": "1.0.0"
+  }
+}

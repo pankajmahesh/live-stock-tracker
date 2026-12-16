@@ -1,0 +1,1090 @@
+{
+ "symbol": "MACPOWER",
+ "url": "https://www.screener.in/company/MACPOWER/",
+ "fetched_at": "2026-10-12T18:50:40.514Z",
+ "status": "ok",
+ "data": {
+  "analysis": {
+   "pros": [
+    "Company has reduced debt.",
+    "Company is almost debt free.",
+    "Company is expected to give good quarter",
+    "Company has delivered good profit growth of 41.9% CAGR over last 5 years"
+   ],
+   "cons": [
+    "Stock is trading at 11.4 times its book value"
+   ]
+  },
+  "quarters": {
+   "headers": [
+    "Jun 2023",
+    "Sep 2023",
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Sales": {
+     "Jun 2023": 40.46,
+     "Sep 2023": 63.1,
+     "Dec 2023": 66.14,
+     "Mar 2024": 71.4,
+     "Jun 2024": 50.22,
+     "Sep 2024": 71.1,
+     "Dec 2024": 60.4,
+     "Mar 2025": 80.01,
+     "Jun 2025": 61.03,
+     "Sep 2025": 85.71,
+     "Dec 2025": 86.15,
+     "Mar 2026": 100.29,
+     "Jun 2026": 95.24
+    },
+    "Expenses": {
+     "Jun 2023": 37.09,
+     "Sep 2023": 54.07,
+     "Dec 2023": 56.04,
+     "Mar 2024": 58.52,
+     "Jun 2024": 43.66,
+     "Sep 2024": 58.35,
+     "Dec 2024": 52.59,
+     "Mar 2025": 65.72,
+     "Jun 2025": 53.11,
+     "Sep 2025": 71.55,
+     "Dec 2025": 70.57,
+     "Mar 2026": 84.05,
+     "Jun 2026": 79.82
+    },
+    "Operating Profit": {
+     "Jun 2023": 3.37,
+     "Sep 2023": 9.03,
+     "Dec 2023": 10.1,
+     "Mar 2024": 12.88,
+     "Jun 2024": 6.56,
+     "Sep 2024": 12.75,
+     "Dec 2024": 7.81,
+     "Mar 2025": 14.29,
+     "Jun 2025": 7.92,
+     "Sep 2025": 14.16,
+     "Dec 2025": 15.58,
+     "Mar 2026": 16.24,
+     "Jun 2026": 15.42
+    },
+    "OPM %": {
+     "Jun 2023": "8.33%",
+     "Sep 2023": "14.31%",
+     "Dec 2023": "15.27%",
+     "Mar 2024": "18.04%",
+     "Jun 2024": "13.06%",
+     "Sep 2024": "17.93%",
+     "Dec 2024": "12.93%",
+     "Mar 2025": "17.86%",
+     "Jun 2025": "12.98%",
+     "Sep 2025": "16.52%",
+     "Dec 2025": "18.08%",
+     "Mar 2026": "16.19%",
+     "Jun 2026": "16.19%"
+    },
+    "Other Income": {
+     "Jun 2023": 0.26,
+     "Sep 2023": 0.2,
+     "Dec 2023": 0.5,
+     "Mar 2024": 0.48,
+     "Jun 2024": 0.21,
+     "Sep 2024": 0.13,
+     "Dec 2024": 0.06,
+     "Mar 2025": -0.69,
+     "Jun 2025": 0.05,
+     "Sep 2025": 0.18,
+     "Dec 2025": 0.03,
+     "Mar 2026": 0.08,
+     "Jun 2026": 0.17
+    },
+    "Interest": {
+     "Jun 2023": 0.04,
+     "Sep 2023": 0.04,
+     "Dec 2023": 0.12,
+     "Mar 2024": 0.06,
+     "Jun 2024": 0.06,
+     "Sep 2024": 0.11,
+     "Dec 2024": 0.28,
+     "Mar 2025": 0.1,
+     "Jun 2025": 0.1,
+     "Sep 2025": 0.06,
+     "Dec 2025": 0.71,
+     "Mar 2026": 0.7,
+     "Jun 2026": 0.49
+    },
+    "Depreciation": {
+     "Jun 2023": 0.91,
+     "Sep 2023": 0.95,
+     "Dec 2023": 1.07,
+     "Mar 2024": 1.2,
+     "Jun 2024": 1.3,
+     "Sep 2024": 1.45,
+     "Dec 2024": 1.58,
+     "Mar 2025": 1.61,
+     "Jun 2025": 1.76,
+     "Sep 2025": 1.77,
+     "Dec 2025": 1.89,
+     "Mar 2026": 1.98,
+     "Jun 2026": 2.15
+    },
+    "Profit before tax": {
+     "Jun 2023": 2.68,
+     "Sep 2023": 8.24,
+     "Dec 2023": 9.41,
+     "Mar 2024": 12.1,
+     "Jun 2024": 5.41,
+     "Sep 2024": 11.32,
+     "Dec 2024": 6.01,
+     "Mar 2025": 11.89,
+     "Jun 2025": 6.11,
+     "Sep 2025": 12.51,
+     "Dec 2025": 13.01,
+     "Mar 2026": 13.64,
+     "Jun 2026": 12.95
+    },
+    "Tax %": {
+     "Jun 2023": "24.25%",
+     "Sep 2023": "25.36%",
+     "Dec 2023": "25.19%",
+     "Mar 2024": "26.78%",
+     "Jun 2024": "25.88%",
+     "Sep 2024": "26.50%",
+     "Dec 2024": "25.62%",
+     "Mar 2025": "27.75%",
+     "Jun 2025": "25.37%",
+     "Sep 2025": "25.10%",
+     "Dec 2025": "24.75%",
+     "Mar 2026": "25.66%",
+     "Jun 2026": "26.02%"
+    },
+    "Net Profit": {
+     "Jun 2023": 2.03,
+     "Sep 2023": 6.16,
+     "Dec 2023": 7.03,
+     "Mar 2024": 8.85,
+     "Jun 2024": 4.01,
+     "Sep 2024": 8.3,
+     "Dec 2024": 4.47,
+     "Mar 2025": 8.6,
+     "Jun 2025": 4.56,
+     "Sep 2025": 9.38,
+     "Dec 2025": 9.79,
+     "Mar 2026": 10.15,
+     "Jun 2026": 9.58
+    },
+    "EPS in Rs": {
+     "Jun 2023": 2.03,
+     "Sep 2023": 6.16,
+     "Dec 2023": 7.03,
+     "Mar 2024": 8.85,
+     "Jun 2024": 4.01,
+     "Sep 2024": 8.3,
+     "Dec 2024": 4.47,
+     "Mar 2025": 8.6,
+     "Jun 2025": 4.56,
+     "Sep 2025": 9.38,
+     "Dec 2025": 9.79,
+     "Mar 2026": 10.15,
+     "Jun 2026": 9.58
+    }
+   }
+  },
+  "profitLoss": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "TTM"
+   ],
+   "data": {
+    "Sales": {
+     "Mar 2015": 64,
+     "Mar 2016": 64,
+     "Mar 2017": 68,
+     "Mar 2018": 105,
+     "Mar 2019": 140,
+     "Mar 2020": 82,
+     "Mar 2021": 113,
+     "Mar 2022": 190,
+     "Mar 2023": 202,
+     "Mar 2024": 241,
+     "Mar 2025": 262,
+     "Mar 2026": 333,
+     "TTM": 367
+    },
+    "Expenses": {
+     "Mar 2015": 62,
+     "Mar 2016": 62,
+     "Mar 2017": 66,
+     "Mar 2018": 94,
+     "Mar 2019": 124,
+     "Mar 2020": 77,
+     "Mar 2021": 104,
+     "Mar 2022": 170,
+     "Mar 2023": 181,
+     "Mar 2024": 206,
+     "Mar 2025": 220,
+     "Mar 2026": 279,
+     "TTM": 306
+    },
+    "Operating Profit": {
+     "Mar 2015": 2,
+     "Mar 2016": 2,
+     "Mar 2017": 2,
+     "Mar 2018": 12,
+     "Mar 2019": 17,
+     "Mar 2020": 5,
+     "Mar 2021": 9,
+     "Mar 2022": 20,
+     "Mar 2023": 21,
+     "Mar 2024": 35,
+     "Mar 2025": 42,
+     "Mar 2026": 54,
+     "TTM": 61
+    },
+    "OPM %": {
+     "Mar 2015": "2.5%",
+     "Mar 2016": "3.4%",
+     "Mar 2017": "2.4%",
+     "Mar 2018": "11%",
+     "Mar 2019": "12%",
+     "Mar 2020": "6%",
+     "Mar 2021": "8%",
+     "Mar 2022": "11%",
+     "Mar 2023": "10%",
+     "Mar 2024": "15%",
+     "Mar 2025": "16%",
+     "Mar 2026": "16%",
+     "TTM": "17%"
+    },
+    "Other Income": {
+     "Mar 2015": 1,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 1,
+     "Mar 2019": 3,
+     "Mar 2020": 1,
+     "Mar 2021": 0,
+     "Mar 2022": 1,
+     "Mar 2023": 0,
+     "Mar 2024": 1,
+     "Mar 2025": 0,
+     "Mar 2026": 0,
+     "TTM": 0
+    },
+    "Interest": {
+     "Mar 2015": 1,
+     "Mar 2016": 1,
+     "Mar 2017": 0,
+     "Mar 2018": 0,
+     "Mar 2019": 0,
+     "Mar 2020": 0,
+     "Mar 2021": 0,
+     "Mar 2022": 0,
+     "Mar 2023": 0,
+     "Mar 2024": 0,
+     "Mar 2025": 1,
+     "Mar 2026": 2,
+     "TTM": 2
+    },
+    "Depreciation": {
+     "Mar 2015": 1,
+     "Mar 2016": 1,
+     "Mar 2017": 1,
+     "Mar 2018": 1,
+     "Mar 2019": 1,
+     "Mar 2020": 1,
+     "Mar 2021": 3,
+     "Mar 2022": 3,
+     "Mar 2023": 3,
+     "Mar 2024": 4,
+     "Mar 2025": 6,
+     "Mar 2026": 7,
+     "TTM": 8
+    },
+    "Profit before tax": {
+     "Mar 2015": 0,
+     "Mar 2016": 1,
+     "Mar 2017": 1,
+     "Mar 2018": 11,
+     "Mar 2019": 18,
+     "Mar 2020": 4,
+     "Mar 2021": 7,
+     "Mar 2022": 18,
+     "Mar 2023": 17,
+     "Mar 2024": 32,
+     "Mar 2025": 35,
+     "Mar 2026": 45,
+     "TTM": 52
+    },
+    "Tax %": {
+     "Mar 2015": "-26%",
+     "Mar 2016": "35%",
+     "Mar 2017": "20%",
+     "Mar 2018": "35%",
+     "Mar 2019": "30%",
+     "Mar 2020": "30%",
+     "Mar 2021": "11%",
+     "Mar 2022": "30%",
+     "Mar 2023": "26%",
+     "Mar 2024": "26%",
+     "Mar 2025": "27%",
+     "Mar 2026": "25%"
+    },
+    "Net Profit": {
+     "Mar 2015": 0,
+     "Mar 2016": 0,
+     "Mar 2017": 1,
+     "Mar 2018": 7,
+     "Mar 2019": 13,
+     "Mar 2020": 3,
+     "Mar 2021": 6,
+     "Mar 2022": 13,
+     "Mar 2023": 13,
+     "Mar 2024": 24,
+     "Mar 2025": 25,
+     "Mar 2026": 34,
+     "TTM": 39
+    },
+    "EPS in Rs": {
+     "Mar 2015": 5.8,
+     "Mar 2016": 8.17,
+     "Mar 2017": 13,
+     "Mar 2018": 7.04,
+     "Mar 2019": 12.64,
+     "Mar 2020": 2.73,
+     "Mar 2021": 6.03,
+     "Mar 2022": 12.83,
+     "Mar 2023": 12.88,
+     "Mar 2024": 24.09,
+     "Mar 2025": 25.43,
+     "Mar 2026": 33.86,
+     "TTM": 38.9
+    },
+    "Dividend Payout %": {
+     "Mar 2015": "0%",
+     "Mar 2016": "0%",
+     "Mar 2017": "0%",
+     "Mar 2018": "14%",
+     "Mar 2019": "8%",
+     "Mar 2020": "0%",
+     "Mar 2021": "0%",
+     "Mar 2022": "12%",
+     "Mar 2023": "12%",
+     "Mar 2024": "6%",
+     "Mar 2025": "6%",
+     "Mar 2026": "4%"
+    }
+   }
+  },
+  "balanceSheet": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Equity Capital": {
+     "Mar 2015": 0.5,
+     "Mar 2016": 0.6,
+     "Mar 2017": 0.6,
+     "Mar 2018": 10,
+     "Mar 2019": 10,
+     "Mar 2020": 10,
+     "Mar 2021": 10,
+     "Mar 2022": 10,
+     "Mar 2023": 10,
+     "Mar 2024": 10,
+     "Mar 2025": 10,
+     "Mar 2026": 10
+    },
+    "Reserves": {
+     "Mar 2015": 1,
+     "Mar 2016": 2,
+     "Mar 2017": 3,
+     "Mar 2018": 43,
+     "Mar 2019": 56,
+     "Mar 2020": 57,
+     "Mar 2021": 62,
+     "Mar 2022": 75,
+     "Mar 2023": 87,
+     "Mar 2024": 109,
+     "Mar 2025": 133,
+     "Mar 2026": 165
+    },
+    "Borrowings": {
+     "Mar 2015": 8,
+     "Mar 2016": 4,
+     "Mar 2017": 4,
+     "Mar 2018": 0,
+     "Mar 2019": 0,
+     "Mar 2020": 1,
+     "Mar 2021": 0,
+     "Mar 2022": 0,
+     "Mar 2023": 0,
+     "Mar 2024": 0,
+     "Mar 2025": 3,
+     "Mar 2026": 1
+    },
+    "Other Liabilities": {
+     "Mar 2015": 17,
+     "Mar 2016": 18,
+     "Mar 2017": 25,
+     "Mar 2018": 41,
+     "Mar 2019": 43,
+     "Mar 2020": 31,
+     "Mar 2021": 62,
+     "Mar 2022": 58,
+     "Mar 2023": 42,
+     "Mar 2024": 61,
+     "Mar 2025": 72,
+     "Mar 2026": 90
+    },
+    "Total Liabilities": {
+     "Mar 2015": 27,
+     "Mar 2016": 25,
+     "Mar 2017": 33,
+     "Mar 2018": 95,
+     "Mar 2019": 109,
+     "Mar 2020": 98,
+     "Mar 2021": 134,
+     "Mar 2022": 143,
+     "Mar 2023": 139,
+     "Mar 2024": 180,
+     "Mar 2025": 218,
+     "Mar 2026": 265
+    },
+    "Fixed Assets": {
+     "Mar 2015": 3,
+     "Mar 2016": 3,
+     "Mar 2017": 3,
+     "Mar 2018": 5,
+     "Mar 2019": 6,
+     "Mar 2020": 36,
+     "Mar 2021": 37,
+     "Mar 2022": 40,
+     "Mar 2023": 44,
+     "Mar 2024": 47,
+     "Mar 2025": 55,
+     "Mar 2026": 61
+    },
+    "CWIP": {
+     "Mar 2015": 0,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 0,
+     "Mar 2019": 6,
+     "Mar 2020": 1,
+     "Mar 2021": 1,
+     "Mar 2022": 0,
+     "Mar 2023": 0,
+     "Mar 2024": 3,
+     "Mar 2025": 5,
+     "Mar 2026": 1
+    },
+    "Investments": {
+     "Mar 2015": 1,
+     "Mar 2016": 0,
+     "Mar 2017": 0,
+     "Mar 2018": 8,
+     "Mar 2019": 1,
+     "Mar 2020": 1,
+     "Mar 2021": 20,
+     "Mar 2022": 5,
+     "Mar 2023": 5,
+     "Mar 2024": 5,
+     "Mar 2025": 0,
+     "Mar 2026": 0
+    },
+    "Other Assets": {
+     "Mar 2015": 22,
+     "Mar 2016": 22,
+     "Mar 2017": 30,
+     "Mar 2018": 83,
+     "Mar 2019": 97,
+     "Mar 2020": 60,
+     "Mar 2021": 76,
+     "Mar 2022": 98,
+     "Mar 2023": 91,
+     "Mar 2024": 125,
+     "Mar 2025": 158,
+     "Mar 2026": 204
+    },
+    "Total Assets": {
+     "Mar 2015": 27,
+     "Mar 2016": 25,
+     "Mar 2017": 33,
+     "Mar 2018": 95,
+     "Mar 2019": 109,
+     "Mar 2020": 98,
+     "Mar 2021": 134,
+     "Mar 2022": 143,
+     "Mar 2023": 139,
+     "Mar 2024": 180,
+     "Mar 2025": 218,
+     "Mar 2026": 265
+    }
+   }
+  },
+  "cashFlow": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Cash from Operating Activity": {
+     "Mar 2015": 0,
+     "Mar 2016": 6,
+     "Mar 2017": -2,
+     "Mar 2018": 10,
+     "Mar 2019": -11,
+     "Mar 2020": 2,
+     "Mar 2021": 23,
+     "Mar 2022": -7,
+     "Mar 2023": 5,
+     "Mar 2024": 17,
+     "Mar 2025": 7,
+     "Mar 2026": 14
+    },
+    "Cash from Investing Activity": {
+     "Mar 2015": 1,
+     "Mar 2016": 1,
+     "Mar 2017": -1,
+     "Mar 2018": -10,
+     "Mar 2019": -3,
+     "Mar 2020": -1,
+     "Mar 2021": -20,
+     "Mar 2022": 10,
+     "Mar 2023": -7,
+     "Mar 2024": -10,
+     "Mar 2025": -11,
+     "Mar 2026": -11
+    },
+    "Cash from Financing Activity": {
+     "Mar 2015": -2,
+     "Mar 2016": -2,
+     "Mar 2017": -4,
+     "Mar 2018": 39,
+     "Mar 2019": 2,
+     "Mar 2020": -1,
+     "Mar 2021": -1,
+     "Mar 2022": -1,
+     "Mar 2023": -1,
+     "Mar 2024": -2,
+     "Mar 2025": 1,
+     "Mar 2026": -3
+    },
+    "Net Cash Flow": {
+     "Mar 2015": -1,
+     "Mar 2016": 6,
+     "Mar 2017": -6,
+     "Mar 2018": 39,
+     "Mar 2019": -11,
+     "Mar 2020": 0,
+     "Mar 2021": 2,
+     "Mar 2022": 3,
+     "Mar 2023": -3,
+     "Mar 2024": 6,
+     "Mar 2025": -3,
+     "Mar 2026": 0
+    },
+    "Free Cash Flow": {
+     "Mar 2015": -2,
+     "Mar 2016": 6,
+     "Mar 2017": -3,
+     "Mar 2018": 8,
+     "Mar 2019": -19,
+     "Mar 2020": -21,
+     "Mar 2021": 18,
+     "Mar 2022": -11,
+     "Mar 2023": -2,
+     "Mar 2024": 6,
+     "Mar 2025": -9,
+     "Mar 2026": 3
+    },
+    "CFO/OP": {
+     "Mar 2015": "-20%",
+     "Mar 2016": "309%",
+     "Mar 2017": "-93%",
+     "Mar 2018": "125%",
+     "Mar 2019": "-32%",
+     "Mar 2020": "63%",
+     "Mar 2021": "257%",
+     "Mar 2022": "-6%",
+     "Mar 2023": "45%",
+     "Mar 2024": "70%",
+     "Mar 2025": "42%",
+     "Mar 2026": "48%"
+    }
+   }
+  },
+  "ratios": {
+   "headers": [
+    "Mar 2015",
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Debtor Days": {
+     "Mar 2015": 13,
+     "Mar 2016": 19,
+     "Mar 2017": 56,
+     "Mar 2018": 14,
+     "Mar 2019": 23,
+     "Mar 2020": 15,
+     "Mar 2021": 12,
+     "Mar 2022": 11,
+     "Mar 2023": 23,
+     "Mar 2024": 33,
+     "Mar 2025": 48,
+     "Mar 2026": 51
+    },
+    "Inventory Days": {
+     "Mar 2015": 125,
+     "Mar 2016": 78,
+     "Mar 2017": 127,
+     "Mar 2018": 142,
+     "Mar 2019": 183,
+     "Mar 2020": 306,
+     "Mar 2021": 285,
+     "Mar 2022": 208,
+     "Mar 2023": 184,
+     "Mar 2024": 203,
+     "Mar 2025": 243,
+     "Mar 2026": 259
+    },
+    "Days Payable": {
+     "Mar 2015": 114,
+     "Mar 2016": 119,
+     "Mar 2017": 176,
+     "Mar 2018": 183,
+     "Mar 2019": 143,
+     "Mar 2020": 155,
+     "Mar 2021": 208,
+     "Mar 2022": 114,
+     "Mar 2023": 73,
+     "Mar 2024": 97,
+     "Mar 2025": 124,
+     "Mar 2026": 128
+    },
+    "Cash Conversion Cycle": {
+     "Mar 2015": 25,
+     "Mar 2016": -22,
+     "Mar 2017": 7,
+     "Mar 2018": -27,
+     "Mar 2019": 63,
+     "Mar 2020": 165,
+     "Mar 2021": 89,
+     "Mar 2022": 105,
+     "Mar 2023": 134,
+     "Mar 2024": 139,
+     "Mar 2025": 167,
+     "Mar 2026": 182
+    },
+    "Working Capital Days": {
+     "Mar 2015": 10,
+     "Mar 2016": -15,
+     "Mar 2017": -1,
+     "Mar 2018": -2,
+     "Mar 2019": 59,
+     "Mar 2020": 102,
+     "Mar 2021": 25,
+     "Mar 2022": 60,
+     "Mar 2023": 81,
+     "Mar 2024": 86,
+     "Mar 2025": 113,
+     "Mar 2026": 120
+    },
+    "ROCE %": {
+     "Mar 2015": "8%",
+     "Mar 2016": "19%",
+     "Mar 2017": "18%",
+     "Mar 2018": "36%",
+     "Mar 2019": "30%",
+     "Mar 2020": "6%",
+     "Mar 2021": "10%",
+     "Mar 2022": "23%",
+     "Mar 2023": "19%",
+     "Mar 2024": "30%",
+     "Mar 2025": "27%",
+     "Mar 2026": "29%"
+    }
+   }
+  },
+  "shareholding": {
+   "headers": [
+    "Sep 2023",
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026",
+    "",
+    "Mar 2018",
+    "Mar 2019",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Promoters": {
+     "Sep 2023": "44.18%",
+     "Dec 2023": "69.56%",
+     "Mar 2024": "69.82%",
+     "Jun 2024": "72.56%",
+     "Sep 2024": "73.09%",
+     "Dec 2024": "73.11%",
+     "Mar 2025": "73.17%",
+     "Jun 2025": "73.17%",
+     "Sep 2025": "73.17%",
+     "Dec 2025": "73.22%"
+    },
+    "FIIs": {
+     "Sep 2023": "0.00%",
+     "Dec 2023": "0.00%",
+     "Mar 2024": "0.00%",
+     "Jun 2024": "0.00%",
+     "Sep 2024": "0.00%",
+     "Dec 2024": "5.79%",
+     "Mar 2025": "0.66%",
+     "Jun 2025": "1.32%",
+     "Sep 2025": "1.11%",
+     "Dec 2025": "0.57%"
+    },
+    "DIIs": {
+     "Sep 2023": "12.67%",
+     "Dec 2023": "14.88%",
+     "Mar 2024": "13.79%",
+     "Jun 2024": "14.38%",
+     "Sep 2024": "11.03%",
+     "Dec 2024": "1.46%",
+     "Mar 2025": "0.18%",
+     "Jun 2025": "0.27%",
+     "Sep 2025": "0.52%",
+     "Dec 2025": "0.39%"
+    },
+    "Public": {
+     "Sep 2023": "43.15%",
+     "Dec 2023": "15.55%",
+     "Mar 2024": "16.38%",
+     "Jun 2024": "13.07%",
+     "Sep 2024": "15.89%",
+     "Dec 2024": "19.64%",
+     "Mar 2025": "25.99%",
+     "Jun 2025": "25.24%",
+     "Sep 2025": "25.20%",
+     "Dec 2025": "25.82%"
+    },
+    "No. of Shareholders": {
+     "Sep 2023": 226,
+     "Dec 2023": 289,
+     "Mar 2024": 330,
+     "Jun 2024": 772,
+     "Sep 2024": 3928,
+     "Dec 2024": 10166,
+     "Mar 2025": 11984,
+     "Jun 2025": 17769,
+     "Sep 2025": 15968,
+     "Dec 2025": 16120
+    }
+   }
+  },
+  "documents": {
+   "announcements": [
+    {
+     "title": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/MACPOWER_12102026171411_Compliance_certifcate_under_SEBI_DP_Regulations_2018.pdf"
+    },
+    {
+     "title": "Trading Window",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/MACPOWER_28092026104754_Notice_for_Closure_of_Trading_Window_for_Q2_ended_September_30_2026.pdf"
+    },
+    {
+     "title": "Shareholders meeting",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/MACPOWER_24092026190221_Voting_results_along_with_scrutinizer_report_for_23rd_AGM.pdf"
+    },
+    {
+     "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/MACPOWER_24092026103236_Intimation_for_Management_Meet_29th_Sept_2026_and_2nd_Oct_2026.pdf"
+    },
+    {
+     "title": "Shareholders meeting",
+     "description": "",
+     "link": "https://nsearchives.nseindia.com/corporate/MACPOWER_23092026160509_Proceedings_of_23rd_Annual_General_Meeting_held_on_Sept_23_2026.pdf"
+    }
+   ],
+   "annualReports": [
+    {
+     "year": "Annual Report 2026",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_30460_MACPOWER_2025_2026_A_24085207_20082026174346.pdf"
+    },
+    {
+     "year": "Annual Report 2025",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_27672_MACPOWER_2024_2025_A_20337932_25082025193919.pdf"
+    },
+    {
+     "year": "Annual Report 2024",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_25540_MACPOWER_2023_2024_03092024154416.pdf"
+    },
+    {
+     "year": "Annual Report 2023",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_22998_MACPOWER_2022_2023_28082023165816_08282023170019.zip"
+    },
+    {
+     "year": "Annual Report 2022",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_21060_MACPOWER_2021_2022_02092022122616_09022022130001.zip"
+    },
+    {
+     "year": "Annual Report 2021",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_19234_MACPOWER_2020_2021_03092021122750_09032021130005.zip"
+    },
+    {
+     "year": "Annual Report 2020",
+     "source": "",
+     "link": "https://archives.nseindia.com/annual_reports/AR_17451_MACPOWER_2019_2020_06092020114158_06092020120002.zip"
+    }
+   ],
+   "creditRatings": [],
+   "concalls": [
+    {
+     "month": "Aug 2026",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_04082026181859_Q1FY27_Conference_Call_dated_30_07_2026_Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_29072026172955_InvestorPresentationQ1FY27.pdf"
+    },
+    {
+     "month": "Jul 2026",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_29072026172604_InvestorPresentationQ1FY27.pdf"
+    },
+    {
+     "month": "Jun 2026",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_02062026164328_Q4FY26_Conference_Call_dated_28_05_2026_Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_27052026201346_NSESubmittedInvestorPresentationforQ4FY26.pdf",
+     "recording": "https://www.youtube.com/watch?v=Bs2NFJ5dGHE"
+    },
+    {
+     "month": "May 2026",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_27052026201233_NSESubmittedInvestorPresentationforQ4FY26.pdf"
+    },
+    {
+     "month": "Feb 2026",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_14022026122318_Q3n9MFY26_Conference_Call_dated_11_02_2026_Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_10022026180205_InvestorPresentationforQ3FY26.pdf"
+    },
+    {
+     "month": "Nov 2025",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_18112025143320_Q2_H1FY26_Conference_Call_dated_14_11_2025_Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_13112025173924_IP_Q2_H1FY26.pdf"
+    },
+    {
+     "month": "Aug 2025",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_11082025164411_Q1FY26ConferenceCalldated07082025Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_06082025183739_InvestorPresentationforQ1FY26.pdf"
+    },
+    {
+     "month": "Jun 2025",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_04062025142213_Q4nFY25ConferenceCalldated02062025Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_30052025160417_InvestorPresentationforQ4nFY25.pdf",
+     "recording": "https://youtu.be/8GV9pzdngXM"
+    },
+    {
+     "month": "Feb 2025",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_25022025102445_Q3n9MFY25ConferenceCalldated20022025Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_13022025203700_InvestorPresentationforQ3n9MFY25.pdf",
+     "recording": "https://youtu.be/bmbUQfHttwY"
+    },
+    {
+     "month": "Nov 2024",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_18112024180115_Q2FY25ConferenceCalldated14112024Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_12112024191231_InvestorPresentationforQ2_H1FY25.pdf"
+    },
+    {
+     "month": "Aug 2024",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_20082024100506_Q1FY25ConferenceCalldated14082024Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_13082024190423_InvestorPresentationforQ1FY25.pdf",
+     "recording": "https://youtu.be/dy8O6_8EBHE"
+    },
+    {
+     "month": "Aug 2024",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_13082024190113_InvestorPresentationforQ1FY25.pdf"
+    },
+    {
+     "month": "Jun 2024",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_06062024181121_Q4FY24ConferenceCalldated03062024Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_27052024175759_InvestorPresentationforQ4FY24.pdf"
+    },
+    {
+     "month": "Jan 2024",
+     "transcript": "https://macpowercnc.com/wp-content/uploads/sites/395/2023/06/Q3FY24-Conference-Call-dated-29.01.2024-Transcript.pdf",
+     "ppt": "https://macpowercnc.com/wp-content/uploads/sites/395/2023/06/Investor-Presentation-for-Q3FY24.pdf"
+    },
+    {
+     "month": "Jan 2024",
+     "transcript": "https://www.macpowercnc.com/albums/investor_doc/Q3FY24ConferenceCalldated29.01.2024Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_29012024133306_InvestorPresentationforQ3FY24.pdf"
+    },
+    {
+     "month": "Oct 2023",
+     "transcript": "https://nsearchives.nseindia.com/corporate/MACPOWER_26102023163929_Q2FY24ConferenceCalldated23102023Transcript.pdf",
+     "ppt": "https://nsearchives.nseindia.com/corporate/MACPOWER_22102023144507_InvestorPresentationforQ2FY24.pdf"
+    },
+    {
+     "month": "Aug 2023",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_12082023124317_IPQ1FY24.pdf"
+    },
+    {
+     "month": "Aug 2023",
+     "ppt": "https://www.macpowercnc.com/albums/investor_doc/IPQ1FY24.pdf"
+    },
+    {
+     "month": "May 2023",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_29052023123549_InvestorPresentationforQ4FY23.pdf"
+    },
+    {
+     "month": "May 2023",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_29052023123549_InvestorPresentationforQ4FY23.pdf"
+    },
+    {
+     "month": "Feb 2023",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_11022023183248_InvestorPresentationfortheQ3FY23.pdf"
+    },
+    {
+     "month": "Nov 2022",
+     "transcript": "https://archives.nseindia.com/corporate/MACPOWER_17112022173142_NSEQ2FY23ConferenceCalldated11.11.2022Transcript.pdf"
+    },
+    {
+     "month": "Nov 2022",
+     "transcript": "https://www.macpowercnc.com/albums/investor_doc/NSE-Q2FY23ConferenceCalldated11.11.2022Transcript.pdf",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_10112022184506_NSEQ2FY23InvestorPresentation.pdf"
+    },
+    {
+     "month": "Aug 2022",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_06082022145327_FinalMacpowerCNCMachinesQ1FY23InvestorPresentation.pdf"
+    },
+    {
+     "month": "Jun 2022",
+     "transcript": "https://archives.nseindia.com/corporate/MACPOWER_03062022123523_MacpowerQ4Fy22ConferenceCallTranscriptnse.pdf",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_28052022191213_MacpowerCNCMachinesQ4FY22InvestorPresentation.pdf"
+    },
+    {
+     "month": "Feb 2022",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_10022022150934_Q3n9MFY22InvestorPresentation.pdf"
+    },
+    {
+     "month": "Oct 2021",
+     "transcript": "https://archives.nseindia.com/corporate/MACPOWER_29102021161353_Final.pdf",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_25102021121657_Presentation.pdf"
+    },
+    {
+     "month": "Aug 2021",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_16082021154545_PPT.pdf"
+    },
+    {
+     "month": "Jun 2021",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_28062021152631_InvestorPresentation.pdf"
+    },
+    {
+     "month": "Apr 2021",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_21042021140646_InvestorPresentation.pdf"
+    },
+    {
+     "month": "Aug 2020",
+     "ppt": "https://archives.nseindia.com/corporate/MACPOWER_10082020135713_PROJECT.pdf"
+    }
+   ]
+  },
+  "CAGRs": {
+   "Compounded Sales Growth": {
+    "10 Years": "18%",
+    "5 Years": "24%",
+    "3 Years": "18%",
+    "TTM": "35%"
+   },
+   "Compounded Profit Growth": {
+    "10 Years": "53%",
+    "5 Years": "42%",
+    "3 Years": "38%",
+    "TTM": "47%"
+   },
+   "Stock Price CAGR": {
+    "10 Years": "%",
+    "5 Years": "58%",
+    "3 Years": "82%",
+    "1 Year": "137%"
+   },
+   "Return on Equity": {
+    "10 Years": "17%",
+    "5 Years": "19%",
+    "3 Years": "21%",
+    "Last Year": "21%"
+   }
+  }
+ }
+}

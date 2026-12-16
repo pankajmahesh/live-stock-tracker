@@ -6,6 +6,7 @@ Writes a JSON report to logs/harness/ and prints a summary. Exit code 1 if any c
 """
 import datetime as dt
 import json
+import os
 import sys
 import urllib.request
 from pathlib import Path
@@ -20,6 +21,7 @@ from dbconfig import TARGET  # noqa: E402
 
 IST = ZoneInfo("Asia/Kolkata")
 REPORT_DIR = ROOT / "logs" / "harness"
+BACKEND_URL = os.getenv("BACKEND_INTERNAL_URL", "http://127.0.0.1:8000").rstrip("/")
 
 
 def get_json(url: str, timeout: int = 20):
@@ -41,7 +43,7 @@ def run_checks() -> list[dict]:
 
     # ---- services
     try:
-        h = get_json("http://localhost:8000/api/health")
+        h = get_json(f"{BACKEND_URL}/api/health")
         add("backend health", "PASS" if h.get("backend") == "ok" else "FAIL", f"backend={h.get('backend')}")
     except Exception as e:
         add("backend health", "FAIL", f"unreachable: {e}")
@@ -309,6 +311,30 @@ def run_checks() -> list[dict]:
     except Exception as e:
         add("data quality rules", "FAIL", f"rules did not run: {e}")
 
+    # The backend must be connected to PostgreSQL; a silent SQLite fallback
+    # would make dashboard results diverge from scheduled writes.
+    try:
+        h = get_json(f"{BACKEND_URL}/api/health")
+        database = h.get("database", "missing")
+        add("backend database link", "PASS" if database == "ok" else "FAIL", f"database={database}")
+    except Exception as e:
+        add("backend database link", "FAIL", f"health unreadable: {e}")
+
+    with psycopg.connect(TARGET) as conn, conn.cursor() as cur:
+        cur.execute("""
+            WITH p AS (
+                SELECT security_id, close_price,
+                       row_number() OVER (PARTITION BY security_id ORDER BY trade_date)
+                     - row_number() OVER (PARTITION BY security_id, close_price ORDER BY trade_date) AS grp
+                FROM prices_daily WHERE trade_date >= current_date - interval '400 days'
+            ), runs AS (SELECT security_id, count(*) AS n FROM p GROUP BY security_id, close_price, grp)
+            SELECT s.symbol, max(r.n) FROM runs r JOIN securities s ON s.id=r.security_id
+            WHERE r.n >= 10 AND coalesce(s.is_active, true) GROUP BY s.symbol ORDER BY s.symbol
+        """)
+        flat = cur.fetchall()
+    add("active stocks with flat price runs", "PASS" if not flat else "FAIL",
+        "none" if not flat else f"{len(flat)} stock(s): " + ", ".join(f"{symbol} ({days})" for symbol, days in flat[:8]))
+
     return results
 
 
@@ -322,6 +348,11 @@ def main() -> int:
     for r in results:
         print(f"{r['status']:5s} {r['check']}: {r['detail']}")
     print(f"\n{counts['PASS']} pass, {counts['WARN']} warn, {counts['FAIL']} fail. Report: {out}")
+    if counts["FAIL"]:
+        sys.path.insert(0, str(Path(__file__).parent))
+        from alert import send_alert
+        failures = [r for r in results if r["status"] == "FAIL"]
+        send_alert("\n".join([f"Harness {stamp}: {counts['FAIL']} FAIL"] + [f"- {r['check']}: {r['detail']}" for r in failures]))
     return 1 if counts["FAIL"] else 0
 
 

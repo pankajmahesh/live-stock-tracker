@@ -1,14 +1,11 @@
-"""Small PostgreSQL adapter for the active FastAPI backend."""
-import os
-from urllib.parse import urlparse
-
-import psycopg2
-from psycopg2.extras import RealDictCursor
+"""Small PostgreSQL adapter using the project's psycopg 3 driver."""
+import psycopg
+from psycopg.rows import dict_row
 
 
 def get_pg_connection():
     from pg import pg_url
-    return psycopg2.connect(pg_url())
+    return psycopg.connect(pg_url())
 
 
 def get_postgres_client():
@@ -16,6 +13,7 @@ def get_postgres_client():
     return get_pg_connection()
 
 
+def query_conviction_history(symbol=None, limit=None):
     """Return PostgreSQL conviction history using the active schema."""
     sql = """
         SELECT s.symbol, cr.final_conviction AS conviction_score,
@@ -32,14 +30,14 @@ def get_postgres_client():
     sql += " ORDER BY cr.run_at DESC LIMIT %s"
     params.append(limit or 100)
     with get_pg_connection() as conn:
-        with conn.cursor(cursor_factory=RealDictCursor) as cur:
+        with conn.cursor(row_factory=dict_row) as cur:
             cur.execute(sql, params)
             return cur.fetchall()
 
 
 def execute_query(sql, params=(), fetch_one=False):
     with get_pg_connection() as conn:
-        with conn.cursor(cursor_factory=RealDictCursor) as cur:
+        with conn.cursor(row_factory=dict_row) as cur:
             cur.execute(sql, params)
             if fetch_one:
                 return cur.fetchone()

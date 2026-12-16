@@ -1,0 +1,569 @@
+{
+ "symbol": "NTPCGREEN",
+ "url": "https://www.screener.in/company/NTPCGREEN/",
+ "fetched_at": "2026-10-12T20:13:56.985Z",
+ "status": "ok",
+ "data": {
+  "analysis": {
+   "pros": [
+    "Debtor days have improved from 92.1 to 59.0 days."
+   ],
+   "cons": [
+    "Stock is trading at 4.20 times its book value",
+    "Though the company is reporting repeated profits, it is not paying out dividend",
+    "Company has low interest coverage ratio.",
+    "Company has a low return on equity of 3.45% over last 3 years."
+   ]
+  },
+  "quarters": {
+   "headers": [
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Sales": {
+     "Dec 2023": 443,
+     "Mar 2024": 500,
+     "Jun 2024": 544,
+     "Sep 2024": 469,
+     "Dec 2024": 461,
+     "Mar 2025": 549,
+     "Jun 2025": 560,
+     "Sep 2025": 461,
+     "Dec 2025": 447,
+     "Mar 2026": 499,
+     "Jun 2026": 570
+    },
+    "Expenses": {
+     "Dec 2023": 49,
+     "Mar 2024": 59,
+     "Jun 2024": 58,
+     "Sep 2024": 70,
+     "Dec 2024": 76,
+     "Mar 2025": 77,
+     "Jun 2025": 79,
+     "Sep 2025": 67,
+     "Dec 2025": 74,
+     "Mar 2026": 81,
+     "Jun 2026": 77
+    },
+    "Operating Profit": {
+     "Dec 2023": 394,
+     "Mar 2024": 441,
+     "Jun 2024": 486,
+     "Sep 2024": 399,
+     "Dec 2024": 385,
+     "Mar 2025": 472,
+     "Jun 2025": 481,
+     "Sep 2025": 394,
+     "Dec 2025": 373,
+     "Mar 2026": 418,
+     "Jun 2026": 494
+    },
+    "OPM %": {
+     "Dec 2023": "89%",
+     "Mar 2024": "88%",
+     "Jun 2024": "89%",
+     "Sep 2024": "85%",
+     "Dec 2024": "83%",
+     "Mar 2025": "86%",
+     "Jun 2025": "86%",
+     "Sep 2025": "86%",
+     "Dec 2025": "83%",
+     "Mar 2026": "84%",
+     "Jun 2026": "87%"
+    },
+    "Other Income": {
+     "Dec 2023": 17,
+     "Mar 2024": 47,
+     "Jun 2024": 20,
+     "Sep 2024": 23,
+     "Dec 2024": 70,
+     "Mar 2025": 138,
+     "Jun 2025": 71,
+     "Sep 2025": 44,
+     "Dec 2025": 27,
+     "Mar 2026": 34,
+     "Jun 2026": 31
+    },
+    "Interest": {
+     "Dec 2023": 171,
+     "Mar 2024": 172,
+     "Jun 2024": 165,
+     "Sep 2024": 167,
+     "Dec 2024": 164,
+     "Mar 2025": 161,
+     "Jun 2025": 164,
+     "Sep 2025": 150,
+     "Dec 2025": 153,
+     "Mar 2026": 159,
+     "Jun 2026": 155
+    },
+    "Depreciation": {
+     "Dec 2023": 157,
+     "Mar 2024": 165,
+     "Jun 2024": 165,
+     "Sep 2024": 164,
+     "Dec 2024": 168,
+     "Mar 2025": 170,
+     "Jun 2025": 167,
+     "Sep 2025": 167,
+     "Dec 2025": 167,
+     "Mar 2026": 167,
+     "Jun 2026": 163
+    },
+    "Profit before tax": {
+     "Dec 2023": 83,
+     "Mar 2024": 150,
+     "Jun 2024": 176,
+     "Sep 2024": 90,
+     "Dec 2024": 123,
+     "Mar 2025": 279,
+     "Jun 2025": 222,
+     "Sep 2025": 121,
+     "Dec 2025": 80,
+     "Mar 2026": 127,
+     "Jun 2026": 206
+    },
+    "Tax %": {
+     "Dec 2023": "30%",
+     "Mar 2024": "31%",
+     "Jun 2024": "26%",
+     "Sep 2024": "29%",
+     "Dec 2024": "27%",
+     "Mar 2025": "26%",
+     "Jun 2025": "26%",
+     "Sep 2025": "29%",
+     "Dec 2025": "24%",
+     "Mar 2026": "26%",
+     "Jun 2026": "26%"
+    },
+    "Net Profit": {
+     "Dec 2023": 59,
+     "Mar 2024": 104,
+     "Jun 2024": 131,
+     "Sep 2024": 64,
+     "Dec 2024": 89,
+     "Mar 2025": 205,
+     "Jun 2025": 165,
+     "Sep 2025": 86,
+     "Dec 2025": 60,
+     "Mar 2026": 94,
+     "Jun 2026": 153
+    },
+    "EPS in Rs": {
+     "Dec 2023": 0.12,
+     "Mar 2024": 0.18,
+     "Jun 2024": 0.23,
+     "Sep 2024": 0.09,
+     "Dec 2024": 0.11,
+     "Mar 2025": 0.24,
+     "Jun 2025": 0.2,
+     "Sep 2025": 0.1,
+     "Dec 2025": 0.07,
+     "Mar 2026": 0.11,
+     "Jun 2026": 0.18
+    }
+   }
+  },
+  "profitLoss": {
+   "headers": [
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026",
+    "TTM"
+   ],
+   "data": {
+    "Sales": {
+     "Mar 2023": 170,
+     "Mar 2024": 1951,
+     "Mar 2025": 2023,
+     "Mar 2026": 1967,
+     "TTM": 1977
+    },
+    "Expenses": {
+     "Mar 2023": 14,
+     "Mar 2024": 203,
+     "Mar 2025": 281,
+     "Mar 2026": 299,
+     "TTM": 298
+    },
+    "Operating Profit": {
+     "Mar 2023": 155,
+     "Mar 2024": 1748,
+     "Mar 2025": 1741,
+     "Mar 2026": 1667,
+     "TTM": 1679
+    },
+    "OPM %": {
+     "Mar 2023": "91%",
+     "Mar 2024": "90%",
+     "Mar 2025": "86%",
+     "Mar 2026": "85%",
+     "TTM": "85%"
+    },
+    "Other Income": {
+     "Mar 2023": 1,
+     "Mar 2024": 78,
+     "Mar 2025": 251,
+     "Mar 2026": 177,
+     "TTM": 136
+    },
+    "Interest": {
+     "Mar 2023": 50,
+     "Mar 2024": 679,
+     "Mar 2025": 657,
+     "Mar 2026": 628,
+     "TTM": 617
+    },
+    "Depreciation": {
+     "Mar 2023": 50,
+     "Mar 2024": 633,
+     "Mar 2025": 667,
+     "Mar 2026": 667,
+     "TTM": 664
+    },
+    "Profit before tax": {
+     "Mar 2023": 56,
+     "Mar 2024": 513,
+     "Mar 2025": 668,
+     "Mar 2026": 550,
+     "TTM": 534
+    },
+    "Tax %": {
+     "Mar 2023": "-209%",
+     "Mar 2024": "28%",
+     "Mar 2025": "27%",
+     "Mar 2026": "26%"
+    },
+    "Net Profit": {
+     "Mar 2023": 174,
+     "Mar 2024": 370,
+     "Mar 2025": 489,
+     "Mar 2026": 406,
+     "TTM": 394
+    },
+    "EPS in Rs": {
+     "Mar 2023": 0.37,
+     "Mar 2024": 0.65,
+     "Mar 2025": 0.58,
+     "Mar 2026": 0.48,
+     "TTM": 0.46
+    },
+    "Dividend Payout %": {
+     "Mar 2023": "0%",
+     "Mar 2024": "0%",
+     "Mar 2025": "0%",
+     "Mar 2026": "0%"
+    }
+   }
+  },
+  "balanceSheet": {
+   "headers": [
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Equity Capital": {
+     "Mar 2023": 4720,
+     "Mar 2024": 5720,
+     "Mar 2025": 8426,
+     "Mar 2026": 8426
+    },
+    "Reserves": {
+     "Mar 2023": 174,
+     "Mar 2024": 545,
+     "Mar 2025": 10060,
+     "Mar 2026": 10466
+    },
+    "Borrowings": {
+     "Mar 2023": 5174,
+     "Mar 2024": 8294,
+     "Mar 2025": 8204,
+     "Mar 2026": 9025
+    },
+    "Other Liabilities": {
+     "Mar 2023": 6811,
+     "Mar 2024": 3764,
+     "Mar 2025": 3735,
+     "Mar 2026": 3675
+    },
+    "Total Liabilities": {
+     "Mar 2023": 16879,
+     "Mar 2024": 18322,
+     "Mar 2025": 30426,
+     "Mar 2026": 31592
+    },
+    "Fixed Assets": {
+     "Mar 2023": 14000,
+     "Mar 2024": 15184,
+     "Mar 2025": 15300,
+     "Mar 2026": 14601
+    },
+    "CWIP": {
+     "Mar 2023": 902,
+     "Mar 2024": 284,
+     "Mar 2025": 39,
+     "Mar 2026": 101
+    },
+    "Investments": {
+     "Mar 2023": 1094,
+     "Mar 2024": 1445,
+     "Mar 2025": 10792,
+     "Mar 2026": 14709
+    },
+    "Other Assets": {
+     "Mar 2023": 882,
+     "Mar 2024": 1409,
+     "Mar 2025": 4295,
+     "Mar 2026": 2182
+    },
+    "Total Assets": {
+     "Mar 2023": 16879,
+     "Mar 2024": 18322,
+     "Mar 2025": 30426,
+     "Mar 2026": 31592
+    }
+   }
+  },
+  "cashFlow": {
+   "headers": [
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Cash from Operating Activity": {
+     "Mar 2023": 38,
+     "Mar 2024": 1605,
+     "Mar 2025": 1888,
+     "Mar 2026": 1773
+    },
+    "Cash from Investing Activity": {
+     "Mar 2023": -9777,
+     "Mar 2024": -4922,
+     "Mar 2025": -13013,
+     "Mar 2026": -1932
+    },
+    "Cash from Financing Activity": {
+     "Mar 2023": 9749,
+     "Mar 2024": 3420,
+     "Mar 2025": 11013,
+     "Mar 2026": 236
+    },
+    "Net Cash Flow": {
+     "Mar 2023": 10,
+     "Mar 2024": 103,
+     "Mar 2025": -113,
+     "Mar 2026": 78
+    },
+    "Free Cash Flow": {
+     "Mar 2023": 35,
+     "Mar 2024": -3121,
+     "Mar 2025": 1145,
+     "Mar 2026": 1436
+    },
+    "CFO/OP": {
+     "Mar 2023": "24%",
+     "Mar 2024": "92%",
+     "Mar 2025": "109%",
+     "Mar 2026": "107%"
+    }
+   }
+  },
+  "ratios": {
+   "headers": [
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "data": {
+    "Debtor Days": {
+     "Mar 2023": 700,
+     "Mar 2024": 131,
+     "Mar 2025": 86,
+     "Mar 2026": 59
+    },
+    "Cash Conversion Cycle": {
+     "Mar 2023": 700,
+     "Mar 2024": 131,
+     "Mar 2025": 86,
+     "Mar 2026": 59
+    },
+    "Working Capital Days": {
+     "Mar 2023": -8312,
+     "Mar 2024": -196,
+     "Mar 2025": -170,
+     "Mar 2026": -155
+    },
+    "ROCE %": {
+     "Mar 2024": "10%",
+     "Mar 2025": "6%",
+     "Mar 2026": "4%"
+    }
+   }
+  },
+  "shareholding": {
+   "headers": [
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026",
+    "",
+    "Mar 2025",
+    "Mar 2026",
+    "Jun 2026"
+   ],
+   "data": {
+    "Promoters": {
+     "Dec 2024": "89.01%",
+     "Mar 2025": "89.01%",
+     "Jun 2025": "89.01%"
+    },
+    "FIIs": {
+     "Dec 2024": "1.98%",
+     "Mar 2025": "1.61%",
+     "Jun 2025": "1.67%"
+    },
+    "DIIs": {
+     "Dec 2024": "4.87%",
+     "Mar 2025": "5.07%",
+     "Jun 2025": "5.21%"
+    },
+    "Public": {
+     "Dec 2024": "4.14%",
+     "Mar 2025": "4.30%",
+     "Jun 2025": "4.12%"
+    },
+    "No. of Shareholders": {
+     "Dec 2024": 1407563,
+     "Mar 2025": 1301463,
+     "Jun 2025": 1230466
+    }
+   }
+  },
+  "documents": {
+   "announcements": [
+    {
+     "title": "Declaration Of Commercial Operation Of NTPC Renewable Energy Limited A Wholly Owned Subsidiary Of NTPC Green Energy Limited W.E.F. 00:00 Hrs Of 10.10.2026.",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7a71087-5f95-458f-b592-0a9177ed5fb2.pdf"
+    },
+    {
+     "title": "Declaration Of Commercial Operation Of Project Sixteen Renewable Power Private Limited, A Step-Down Subsidiary Of Our Joint Venture ONGC NTPC Green Private Limited.",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=220d0ed8-e214-42ae-98b9-2d1f249090d5.pdf"
+    },
+    {
+     "title": "Declaration Of Commercial Operations",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1cb74576-eb09-4c99-a45f-baf41754bfeb.pdf"
+    },
+    {
+     "title": "Declaration Of Commercial Operations",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2447fee4-1f71-46e9-bc06-df3966619947.pdf"
+    },
+    {
+     "title": "Closure of Trading Window",
+     "description": "",
+     "link": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8688eae0-0214-4d12-82cc-dd2b7dc86688.pdf"
+    }
+   ],
+   "annualReports": [
+    {
+     "year": "Annual Report 2026",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a92a4df5-d24b-4161-b195-0f5a7997ff05.pdf"
+    },
+    {
+     "year": "Annual Report 2025",
+     "source": "",
+     "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/24491623-2828-49b8-85d4-b7a3a5ed19e4.pdf"
+    }
+   ],
+   "creditRatings": [
+    {
+     "title": "Rating update",
+     "date": "17 Jun",
+     "source": "fitch",
+     "link": "https://www.indiaratings.co.in/pressrelease/83457"
+    },
+    {
+     "title": "Rating update",
+     "date": "2 Jun",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/NTPCGreenEnergyLimited_June 02_ 2026_RR_397730.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "18 Jun 2025",
+     "source": "fitch",
+     "link": "https://www.indiaratings.co.in/pressrelease/76973"
+    },
+    {
+     "title": "Rating update",
+     "date": "2 Jun 2025",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/NTPCGreenEnergyLimited_June 02_ 2025_RR_367293.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "28 Mar 2025",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/NTPCGreenEnergyLimited_March 28_ 2025_RR_366409.html"
+    },
+    {
+     "title": "Rating update",
+     "date": "21 Feb 2025",
+     "source": "crisil",
+     "link": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/NTPCGreenEnergyLimited_February 21_ 2025_RR_363521.html"
+    }
+   ],
+   "concalls": []
+  },
+  "CAGRs": {
+   "Compounded Sales Growth": {
+    "10 Years": "%",
+    "5 Years": "%",
+    "3 Years": "126%",
+    "TTM": "-3%"
+   },
+   "Compounded Profit Growth": {
+    "10 Years": "%",
+    "5 Years": "%",
+    "3 Years": "33%",
+    "TTM": "-25%"
+   },
+   "Stock Price CAGR": {
+    "10 Years": "%",
+    "5 Years": "%",
+    "3 Years": "%",
+    "1 Year": "-6%"
+   },
+   "Return on Equity": {
+    "10 Years": "%",
+    "5 Years": "%",
+    "3 Years": "3%",
+    "Last Year": "2%"
+   }
+  }
+ }
+}

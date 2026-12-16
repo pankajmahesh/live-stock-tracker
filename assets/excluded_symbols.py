@@ -89,4 +89,8 @@ EXCLUDED_SYMBOLS = frozenset({
     "VOLTAS",
     "VRLLOG",
     "WCIL",
+    # Stale price feeds: re-admit only after history is repaired.
+    "CHOLAHLDNG", "DALBHARAT", "DCI", "FORCEMOT", "FSL", "GLOBAL", "GRAUWEIL", "GVT&D", "INFOBEAN", "JTLIND",
+    "KAPSTON", "KENNAMET", "MARINE", "PATANJALI", "POCL", "PNBHOUSING", "PREMIERPOL", "PRICOLLTD", "SAKAR",
+    "SILVERTUC", "SOUTHWEST", "TECHNOE", "TEMBO", "UNIVASTU",
 })

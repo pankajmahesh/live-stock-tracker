@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-11-09",
+  "rule": "Stocks in the Top 15 whose filings or disclosures give a US or North America revenue share above zero",
+  "stocks": [
+    {
+      "symbol": "EXCELSOFT",
+      "company": "Excelsoft Technologies",
+      "us_share_pct": 60.65,
+      "measure": "North America share of revenue (US alone not disclosed)",
+      "period": "FY25",
+      "source": "DRHP revenue table, quoted in IndiaInfoline management discussion",
+      "url": "https://www.indiainfoline.com/company/excelsoft-technologies-ltd/management-discussions",
+      "confidence": "medium"
+    },
+    {
+      "symbol": "INDIAGLYCO",
+      "company": "India Glycols",
+      "us_share_pct": 0.08,
+      "measure": "USA sales Rs 832.50 lakh as % of revenue (Note 57, p.151)",
+      "period": "FY26",
+      "source": "Annual Report FY26",
+      "url": "https://www.indiaglycols.com/wp-content/uploads/annual-report-2025-26.pdf",
+      "confidence": "high"
+    }
+  ]
+}

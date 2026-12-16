@@ -1,0 +1,15 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+yfinance>=0.2.40
+requests>=2.31
+apscheduler>=3.10
+python-dotenv>=1.0
+aiohttp>=3.9
+pandas>=2.0
+numpy>=1.24
+pydantic>=2.0
+mysql-connector-python>=8.2
+pytz>=2024.1
+python-multipart>=0.0.9
+psycopg[binary]>=3.2
+psycopg2-binary>=2.9

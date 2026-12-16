@@ -1,0 +1,11 @@
+# Allowlist for the frontend build. Only the files Vite needs go into the build context.
+*
+
+!package.json
+!package-lock.json
+!index.html
+!vite.config.ts
+!tsconfig.json
+!tsconfig.node.json
+!src/
+!deploy/nginx.conf.template

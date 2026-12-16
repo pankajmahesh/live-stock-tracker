@@ -1,0 +1,919 @@
+sector,rank_in_sector,symbol,company_name,segment,fund_score,metrics_used,roe,roce,profit_cagr_3y_pct,sales_cagr_3y_pct,fcf_cr,debt_to_equity,pe_ratio,quality_score,price,ret_3m_pct,ret_6m_pct,ret_12m_pct,pct_from_52w_high,above_200dma,trend_positive_periods
+Basic Materials,1,NATIONALUM,National Aluminium Company Limited,corporate,95.7,5,0.2940,0.3960,,,4399.50,0.0000,8.70,74.56,318.0000,-13.0,-23.7,45.5,-27.7,no,1
+Basic Materials,2,IGIL,International Gemological Institute Limited,corporate,84.6,7,0.5580,0.6920,44.00,37.00,438.74,0.1000,22.50,43.71,319.0000,-8.8,-7.1,-7.8,-17.8,no,0
+Basic Materials,3,SHARDACROP,Sharda Cropchem Limited,corporate,83.8,7,0.2320,0.3020,28.00,12.00,158.40,0.0000,10.40,70.82,732.0000,-20.0,-30.5,-10.5,-42.3,no,0
+Basic Materials,4,NMDC,NMDC Limited,corporate,83.6,5,0.2340,0.2760,,,1825.50,0.1900,8.40,73.71,71.0000,-15.5,-16.3,-4.0,-25.2,no,0
+Basic Materials,5,VEEDOL,Veedol Corporation Limited,corporate,82.2,5,0.1950,0.2410,,,159.20,0.0200,10.70,62.16,1357.0000,-4.4,-0.0,-24.6,-23.4,no,0
+Basic Materials,6,HINDCOPPER,Hindustan Copper Limited,corporate,78.9,5,0.3290,0.4240,,,1017.23,0.0300,37.50,44.94,460.0000,-4.6,-11.0,37.9,-38.2,no,1
+Basic Materials,7,SANDUMA,The Sandur Manganese & Iron Ores Limited,corporate,76.8,5,0.2300,0.2420,,,987.71,0.3100,11.70,71.29,176.0000,-11.3,-12.7,-13.7,-33.2,no,0
+Basic Materials,8,ASHAPURMIN,Ashapura Minechem Limited,corporate,75.1,7,0.2800,0.2090,224.00,25.00,183.52,0.8800,11.20,60.78,475.0000,-31.0,-9.2,-28.3,-47.1,no,0
+Basic Materials,9,HINDZINC,Hindustan Zinc Limited,corporate,75.0,7,0.7660,0.6950,9.00,6.00,11733.00,0.3900,13.60,37.92,530.0000,3.4,-1.2,9.9,-23.6,no,2
+Basic Materials,10,GULFOILLUB,Gulf Oil Lubricants India Limited,corporate,74.5,5,0.2410,0.2590,,,298.46,0.3700,13.40,57.71,1070.4000,5.2,21.9,-9.4,-12.4,yes,2
+Basic Materials,11,KRONOX,Kronox Lab Sciences Limited,corporate,73.9,5,0.2680,0.3600,,,20.59,0.0100,27.80,46.10,213.0000,45.0,63.6,41.1,-2.5,yes,3
+Basic Materials,12,DDEVPLSTIK,Ddev Plastiks Industries Limited,corporate,73.4,5,0.2180,0.3100,,,-11.25,0.0600,12.70,62.94,259.0000,-12.4,12.1,-17.2,-18.5,no,1
+Basic Materials,13,VEDL,Vedanta Limited,corporate,73.2,5,0.3820,0.1610,,,18623.00,0.6600,9.11,73.47,247.0000,-4.0,-65.9,-45.5,-67.4,no,0
+Basic Materials,14,PIDILITIND,Pidilite Industries Limited,corporate,72.4,5,0.2390,0.3100,,,2235.68,0.0400,57.60,40.69,1512.0000,-4.4,12.1,-1.8,-13.2,no,1
+Basic Materials,15,APLAPOLLO,APL Apollo Tubes Limited,corporate,72.0,5,0.2540,0.3180,,,1408.94,0.0900,49.20,42.58,2163.0000,19.3,8.4,23.2,-5.9,yes,3
+Basic Materials,16,ACUTAAS,Acutaas Chemicals Limited,corporate,71.4,7,0.2400,0.3160,63.00,29.00,-35.81,0.0200,67.60,43.00,3158.0000,-10.1,30.0,107.7,-15.8,yes,2
+Basic Materials,17,GOCLCORP,GOCL Corporation Limited,corporate,68.4,5,0.5600,0.0698,,,-54.20,0.0000,6.57,82.12,367.0000,-8.2,34.1,5.1,-18.8,yes,2
+Basic Materials,18,POCL,Pondy Oxides And Chemicals Limited,corporate,68.2,7,0.1920,0.2340,41.00,26.00,-94.21,0.1900,23.10,41.98,448.0000,-22.2,-7.9,-18.8,-29.9,no,0
+Basic Materials,19,BEPL,Bhansali Engineering Polymers Limited,corporate,68.1,7,0.1730,0.2380,10.00,-2.00,132.95,0.0000,15.90,59.27,130.0000,18.7,37.4,30.8,-6.1,yes,3
+Basic Materials,20,GRAUWEIL,Grauer & Weil (India) Limited,corporate,67.4,7,0.1520,0.2060,12.00,7.00,98.21,0.0100,22.00,42.75,80.0000,-0.8,-32.6,-32.6,-32.6,no,0
+Basic Materials,21,JSL,Jindal Stainless Limited,corporate,66.8,5,0.1770,0.1930,,,736.83,0.3800,18.10,54.84,721.0000,-1.4,-7.0,-8.0,-17.7,no,0
+Basic Materials,22,WELCORP,Welspun Corp Limited,corporate,66.2,5,0.1940,0.2290,,,672.07,0.2600,31.20,42.49,2564.0000,60.7,170.0,221.3,-4.8,yes,3
+Basic Materials,23,ADVENZYMES,Advanced Enzyme Technologies Limited,corporate,65.7,7,0.1020,0.1400,34.00,13.00,104.40,0.0200,19.00,65.11,271.0000,-17.1,-10.2,-13.8,-31.5,no,0
+Basic Materials,24,20MICRONS,20 Microns Limited,corporate,65.6,7,0.1450,0.1730,18.00,11.00,77.24,0.3200,10.20,73.83,198.0000,-4.5,22.2,-7.5,-13.3,yes,1
+Basic Materials,25,RSL,Rajputana Stainless Limited,corporate,63.9,5,0.1920,0.2530,,,19.10,0.1900,24.30,49.88,172.0000,32.7,38.0,,-13.9,yes,2
+Basic Materials,26,RPEL,Raghav Productivity Enhancers Limited,corporate,63.8,5,0.2430,0.3030,,,23.22,0.0200,136.00,46.02,1820.0000,42.5,160.2,155.0,-4.5,yes,3
+Basic Materials,27,JAINREC,Jain Resource Recycling Limited,corporate,63.7,7,0.3040,0.2570,79.00,70.00,-693.55,0.8200,27.30,38.88,287.0000,-13.1,-31.9,-16.7,-49.8,no,0
+Basic Materials,28,ELANTAS,ELANTAS Beck India Limited,corporate,63.1,5,0.1570,0.2120,,,96.23,0.0000,62.10,24.40,13912.0000,45.1,,,-6.6,yes,1
+Basic Materials,29,LLOYDSME,Lloyds Metals and Energy Limited,corporate,63.1,7,0.3660,0.2730,52.00,60.00,-7040.19,1.4900,21.40,41.39,1819.0000,-1.0,20.4,37.3,-14.0,yes,2
+Basic Materials,30,SIRCA,Sirca Paints India Limited,corporate,63.0,7,0.1580,0.2030,12.00,23.00,16.60,0.0700,34.80,30.54,434.0000,2.8,-4.7,-18.4,-23.5,no,1
+Basic Materials,31,BERGEPAINT,Berger Paints India Limited,corporate,62.4,7,0.1730,0.2160,10.00,3.00,1022.07,0.0900,45.40,29.97,471.0000,-2.8,3.2,-11.0,-19.4,no,1
+Basic Materials,32,ORIENTCEM,Orient Cement Limited,corporate,62.3,7,0.1730,0.1650,41.00,-2.00,-70.23,0.0300,10.90,67.96,113.0000,-18.7,-20.0,-49.3,-49.0,no,0
+Basic Materials,33,PDMJEPAPER,Pudumjee Paper Products Limited,corporate,62.3,7,0.1280,0.1810,12.00,2.00,7.98,0.0700,9.87,65.04,100.0000,12.5,12.4,-23.1,-22.3,yes,2
+Basic Materials,34,SAMBHV,Sambhv Steel Tubes Limited,corporate,61.8,7,0.1870,0.1940,33.00,37.00,-75.04,0.3500,28.80,43.31,160.0000,31.4,39.1,41.7,-2.6,yes,3
+Basic Materials,35,MWL,Mangalam Worldwide Limited,corporate,61.5,7,0.1800,0.1770,56.00,23.00,-1.38,0.7900,23.20,43.09,41.0000,11.1,52.2,73.4,-8.7,yes,3
+Basic Materials,36,KSCL,Kaveri Seed Company Limited,corporate,61.1,7,0.1500,0.1580,4.00,9.00,-155.86,0.0000,14.60,54.93,725.0000,-16.6,-23.3,-32.9,-33.7,no,0
+Basic Materials,37,JAIBALAJI,Jai Balaji Industries Limited,corporate,61.1,7,0.3070,0.3610,-1.00,-2.00,109.50,0.2100,20.30,49.55,76.0000,-2.5,2.3,-33.2,-33.6,no,1
+Basic Materials,38,HARIOMPIPE,Hariom Pipe Industries Limited,corporate,60.6,7,0.1240,0.1570,17.00,37.00,32.27,0.5800,15.20,61.85,337.0000,-15.5,19.1,-26.9,-29.2,no,1
+Basic Materials,39,INDIGOPNTS,Indigo Paints Limited,corporate,60.5,7,0.1370,0.1860,4.00,7.00,87.64,0.0200,29.80,35.52,1037.0000,-1.9,26.0,-2.3,-23.2,yes,1
+Basic Materials,40,OCCLLTD,OCCL Limited,corporate,60.0,6,0.1220,0.1300,1260.00,,-5.12,0.2100,15.00,59.67,232.0000,92.2,175.5,100.3,0.0,yes,3
+Basic Materials,41,ASIANPAINT,Asian Paints Limited,corporate,59.8,7,0.2180,0.2630,2.00,1.00,5600.86,0.1800,46.40,31.62,2372.0000,-11.1,0.6,1.2,-20.2,no,2
+Basic Materials,42,SUMICHEM,Sumitomo Chemical India Limited,corporate,59.0,7,0.1620,0.2210,3.00,-3.00,401.30,0.0200,36.20,24.91,409.0000,-23.0,-2.4,-21.4,-27.2,no,0
+Basic Materials,43,CHAMBLFERT,Chambal Fertilisers and Chemicals Limited,corporate,58.8,7,0.2000,0.2520,22.00,-9.00,-754.45,0.1000,7.87,64.71,397.0000,-16.4,-17.0,-23.1,-22.5,no,0
+Basic Materials,44,MANINDS,Man Industries (India) Limited,corporate,58.6,7,0.0918,0.1620,49.00,18.00,131.95,0.3000,32.70,49.22,892.0000,54.7,83.6,129.3,-15.7,yes,3
+Basic Materials,45,SCODATUBES,Scoda Tubes Limited,corporate,58.6,7,0.1440,0.1650,55.00,19.00,-129.76,0.4800,20.00,61.34,121.0000,-23.4,-21.5,-29.8,-33.7,no,0
+Basic Materials,46,PRIVISCL,Privi Speciality Chemicals Limited,corporate,58.1,5,0.2600,0.2230,,,230.06,0.7200,38.00,43.38,3352.0000,-9.2,13.9,30.0,-10.9,yes,2
+Basic Materials,47,INDIAGLYCO,India Glycols Limited,corporate,57.8,7,0.1130,0.1240,36.00,17.00,-54.31,0.5800,7.46,65.75,340.0000,-71.6,-66.1,-67.0,-74.0,no,0
+Basic Materials,48,APCOTEXIND,Apcotex Industries Limited,corporate,57.8,7,0.2440,0.1980,-2.00,10.00,158.97,0.1600,83.30,37.90,598.0000,12.8,59.2,67.3,-12.6,yes,3
+Basic Materials,49,SHAILY,Shaily Engineering Plastics Limited,corporate,57.8,5,0.2690,0.2930,,,40.14,0.2500,82.20,42.97,3115.0000,15.6,61.3,29.4,-9.4,yes,3
+Basic Materials,50,VENUSPIPES,Venus Pipes and Tubes Limited,corporate,57.7,7,0.1700,0.2130,32.00,28.00,-76.25,0.4300,39.80,38.83,1926.0000,13.5,63.1,53.2,-12.0,yes,3
+Basic Materials,51,MAHSEAMLES,Maharashtra Seamless Limited,corporate,57.6,7,0.1070,0.1430,-5.00,-6.00,763.13,0.0000,10.70,70.08,604.0000,2.6,-3.9,3.8,-19.3,yes,2
+Basic Materials,52,DMCC,DMCC Speciality Chemicals Limited,corporate,57.4,7,0.1150,0.1480,65.00,15.00,-23.77,0.4400,21.40,47.74,329.0000,34.5,29.3,9.9,-3.3,yes,3
+Basic Materials,53,GPIL,Godawari Power & Ispat Limited,corporate,57.2,7,0.1530,0.2050,4.00,-4.00,68.63,0.0800,17.00,55.33,210.0000,-17.2,-27.9,-13.5,-31.8,no,0
+Basic Materials,54,HEIDELBERG,HeidelbergCement India Limited,corporate,56.8,7,0.1010,0.1470,12.00,1.00,145.70,0.0100,23.30,51.84,125.0000,-16.7,-13.4,-34.0,-34.5,no,0
+Basic Materials,55,GANESHBE,Ganesh Benzoplast Limited,corporate,56.5,7,0.1070,0.1450,-1.00,11.00,14.98,0.1200,11.10,68.67,94.0000,7.7,12.1,16.5,-24.5,yes,3
+Basic Materials,56,GHCL,GHCL Limited,corporate,56.5,7,0.1300,0.1740,-25.00,-12.00,423.63,0.0200,7.76,69.85,388.0000,-12.1,-19.5,-37.3,-40.0,no,0
+Basic Materials,57,EUROPRATIK,Euro Pratik Sales Limited,corporate,56.4,7,0.2930,0.3690,-5.00,-7.00,-14.20,0.0800,19.70,26.67,161.0000,-45.4,-28.9,-35.3,-55.4,no,0
+Basic Materials,58,INDOAMIN,Indo Amines Limited,corporate,56.2,5,0.1970,0.1890,,,0.36,0.7900,13.70,59.21,150.0000,22.2,43.1,12.8,-5.8,yes,3
+Basic Materials,59,SOTL,Savita Oil Technologies Limited,corporate,56.0,7,0.0826,0.1340,-11.00,6.00,106.67,0.0000,12.60,50.08,748.0000,30.2,118.6,85.8,-6.8,yes,3
+Basic Materials,60,ULTRACEMCO,UltraTech Cement Limited,corporate,56.0,7,0.1110,0.1270,15.00,10.00,5638.09,0.3100,36.60,34.84,10797.0000,-6.4,-6.4,-11.6,-17.5,no,0
+Basic Materials,61,BANSALWIRE,Bansal Wire Industries Limited,corporate,55.5,7,0.1210,0.1380,30.00,18.00,100.55,0.3900,34.40,46.24,315.0000,0.5,10.4,-2.2,-13.4,yes,2
+Basic Materials,62,KANSAINER,Kansai Nerolac Paints Limited,corporate,55.3,7,0.0882,0.1200,8.00,3.00,681.25,0.0500,22.60,49.47,180.0000,-9.1,-4.0,-26.3,-29.5,no,0
+Basic Materials,63,COROMANDEL,Coromandel International Limited,corporate,54.8,7,0.1640,0.2200,0.00,1.00,17.07,0.1200,27.40,35.12,1749.0000,-18.3,-19.2,-23.4,-29.4,no,0
+Basic Materials,64,SURYAROSNI,Surya Roshni Limited,corporate,54.7,7,0.1090,0.1560,-6.00,-2.00,240.90,0.0300,14.40,55.63,216.0000,-16.1,-6.5,-25.4,-31.3,no,0
+Basic Materials,65,GSPCROP,GSP Crop Science Limited,corporate,54.7,5,0.1650,0.1890,,,-17.85,0.3400,21.70,55.30,462.0000,7.3,21.0,,-26.5,no,2
+Basic Materials,66,BHARATWIRE,Bharat Wire Ropes Limited,corporate,54.4,7,0.4220,0.1870,5.00,0.00,23.55,1.8500,12.30,37.73,164.0000,-22.5,-4.7,-3.5,-36.6,no,0
+Basic Materials,67,IPL,India Pesticides Limited,corporate,54.4,7,0.1250,0.1660,-5.00,6.00,-29.83,0.1100,13.50,55.33,128.0000,-17.5,-13.0,-36.8,-35.3,no,0
+Basic Materials,68,STALLION,Stallion India Fluorochemicals Limited,corporate,54.4,7,0.0893,0.1180,56.00,24.00,-9.96,0.0500,48.60,35.24,210.0000,4.6,50.9,-37.0,-48.7,yes,2
+Basic Materials,69,ACC,ACC Limited,corporate,54.4,7,0.1090,0.1120,33.00,5.00,-2791.17,0.0200,11.30,63.97,1145.0000,-17.0,-19.4,-39.2,-40.6,no,0
+Basic Materials,70,HINDALCO,Hindalco Industries Limited,corporate,54.1,7,0.1300,0.1320,45.00,14.00,-19846.00,0.7300,9.69,71.51,887.0000,-8.2,-8.1,16.7,-21.8,no,1
+Basic Materials,71,IMFA,Indian Metals and Ferro Alloys Limited,corporate,53.7,7,0.1680,0.1840,22.00,2.00,-1017.40,0.3500,12.30,59.57,1196.0000,-16.2,-14.4,-3.0,-28.1,no,0
+Basic Materials,72,RALLIS,Rallis India Limited,corporate,53.6,7,0.0961,0.1280,30.00,-1.00,127.44,0.0500,24.60,50.49,203.0000,-13.8,-21.9,-31.6,-31.8,no,0
+Basic Materials,73,CLEAN,Clean Science and Technology Limited,corporate,52.9,7,0.1530,0.2070,-6.00,-4.00,73.48,0.0000,36.20,23.56,812.0000,4.3,9.6,-25.6,-25.4,no,2
+Basic Materials,74,PREMEXPLN,Premier Explosives Limited,corporate,52.6,5,0.1880,0.2300,,,-29.10,0.1100,108.00,36.95,689.0000,3.1,50.2,3.2,-14.8,yes,3
+Basic Materials,75,HSCL,Himadri Speciality Chemical Limited,corporate,52.6,5,0.1780,0.2210,,,-67.73,0.1600,41.70,38.88,665.5500,-2.2,39.7,40.5,-18.0,yes,2
+Basic Materials,76,STARCEMENT,Star Cement Limited,corporate,52.4,7,0.1320,0.1660,-6.00,-4.00,271.66,0.1900,17.90,45.87,171.0000,-19.5,-22.9,-37.8,-37.5,no,0
+Basic Materials,77,BAYERCROP,Bayer CropScience Limited,corporate,51.6,7,0.1580,0.2010,1.00,3.00,1014.00,0.3400,327.00,21.22,3678.0000,-11.9,-26.6,-26.8,-28.3,no,0
+Basic Materials,78,BHAGERIA,Bhageria Industries Limited,corporate,51.5,7,0.0703,0.0941,49.00,20.00,-44.75,0.1800,24.60,53.33,371.0000,89.6,149.5,125.2,-4.3,yes,3
+Basic Materials,79,JKLAKSHMI,JK Lakshmi Cement Limited,corporate,51.5,7,0.1070,0.1200,9.00,4.00,373.57,0.6700,15.40,56.63,473.0000,-15.4,-23.6,-43.6,-45.6,no,0
+Basic Materials,80,SPIC,Southern Petrochemical Industries Corporation Limited,corporate,51.4,7,0.1500,0.1680,-16.00,1.00,75.60,0.5100,6.00,63.53,61.0000,-8.6,-8.7,-33.5,-33.9,no,0
+Basic Materials,81,SAIL,Steel Authority of India Limited,corporate,51.0,7,0.0657,0.0792,31.00,2.00,10281.23,0.5300,14.80,73.57,170.0000,3.8,2.9,30.4,-16.1,yes,3
+Basic Materials,82,AEROENTER,Aeroflex Enterprises Limited,corporate,50.4,7,0.0841,0.1260,39.00,-57.00,-61.05,0.0500,10.00,58.82,129.0000,9.4,53.3,52.4,-14.6,yes,3
+Basic Materials,83,PLASTIBLEN,Plastiblends India Limited,corporate,50.0,7,0.0759,0.1070,8.00,1.00,-6.62,0.0300,10.60,63.30,183.0000,-2.8,33.9,7.9,-6.7,yes,2
+Basic Materials,84,SOLARINDS,Solar Industries India Limited,corporate,50.0,5,0.3260,0.3810,,,-1118.25,0.2400,91.20,45.02,20201.0000,9.4,37.7,42.9,-11.0,yes,3
+Basic Materials,85,ANDHRSUGAR,The Andhra Sugars Limited,corporate,49.7,7,0.0614,0.0844,-19.00,0.00,222.98,0.0000,10.70,68.39,90.0000,6.1,9.2,14.9,-11.9,yes,3
+Basic Materials,86,KAMDHENU,Kamdhenu Limited,corporate,49.1,5,0.1470,0.1690,,,54.46,0.4300,34.20,44.54,37.0000,18.7,70.9,33.4,-12.9,yes,3
+Basic Materials,87,JAICORPLTD,Jai Corp Limited,corporate,49.0,7,0.1200,0.1180,25.00,-5.00,2.56,0.1900,16.00,62.84,86.0000,-22.6,-20.6,-46.6,-50.2,no,0
+Basic Materials,88,HITECH,Hi-Tech Pipes Limited,corporate,48.4,7,0.0588,0.0977,24.00,23.00,-148.45,0.2000,19.30,57.08,71.0000,-17.2,-15.0,-37.8,-39.5,no,0
+Basic Materials,89,INDOBORAX,Indo Borax & Chemicals Limited,corporate,48.3,7,0.1010,0.1540,-10.00,0.00,86.86,0.0000,31.50,31.60,483.0000,6.9,103.8,117.1,-7.6,yes,3
+Basic Materials,90,GOODLUCK,Goodluck India Limited,corporate,48.0,7,0.1300,0.1440,26.00,10.00,-147.39,0.7500,27.60,44.71,598.0000,6.3,52.4,30.7,0.0,yes,3
+Basic Materials,91,TATASTEEL,Tata Steel Limited,corporate,47.9,7,0.1170,0.1250,4.00,-1.00,20505.41,0.9000,18.50,58.63,176.0000,-8.2,-14.5,2.0,-20.2,no,1
+Basic Materials,92,MBAPL,Madhya Bharat Agro Products Limited,corporate,47.9,7,0.3130,0.1930,6.00,24.00,-525.93,1.5600,48.20,39.94,173.0000,30.6,53.4,88.0,-5.1,yes,3
+Basic Materials,93,AVTNPL,AVT Natural Products Limited,corporate,47.9,7,0.1220,0.1420,-10.00,6.00,-11.38,0.2000,17.60,51.62,98.0000,33.9,52.1,39.5,-3.4,yes,3
+Basic Materials,94,GULPOLY,Gulshan Polyols Limited,corporate,47.7,7,0.0391,0.0630,36.00,25.00,181.08,0.7100,23.60,68.79,165.0000,-13.2,-5.0,14.8,-24.8,no,1
+Basic Materials,95,JGCHEM,J.G. Chemicals Limited,corporate,47.4,7,0.1320,0.1770,-8.00,-5.00,4.55,0.0100,33.10,28.78,650.0000,39.7,76.4,50.4,-6.6,yes,3
+Basic Materials,96,RATNAVEER,Ratnaveer Precision Engineering Limited,corporate,47.4,7,0.1160,0.1190,37.00,31.00,-162.63,0.5000,44.80,42.62,322.0000,90.8,113.6,120.5,-2.8,yes,3
+Basic Materials,97,SHYAMMETL,Shyam Metalics and Energy Limited,corporate,47.1,7,0.0970,0.1300,24.00,4.00,-613.68,0.0900,27.30,50.05,1162.0000,4.5,30.4,17.0,-2.5,yes,3
+Basic Materials,98,AMBUJACEM,Ambuja Cements Limited,corporate,46.8,7,0.0885,0.0561,14.00,8.00,-982.80,0.0100,18.40,53.87,352.0000,-19.7,-21.3,-38.8,-39.9,no,0
+Basic Materials,99,BMWVENTLTD,BMW Ventures Limited,corporate,46.5,7,0.1150,0.1200,5.00,4.00,-7.24,0.5800,14.20,63.57,66.0000,11.9,12.7,5.5,-7.0,yes,3
+Basic Materials,100,JSWSTEEL,JSW Steel Limited,corporate,44.7,7,0.1020,0.1100,12.00,0.00,10498.00,0.9900,24.00,42.15,1187.0000,-6.2,-2.2,1.4,-12.7,no,1
+Basic Materials,101,PIIND,PI Industries Limited,corporate,44.6,7,0.1120,0.1500,8.00,0.00,-643.80,0.0300,30.10,42.52,2215.0000,-16.3,-27.0,-40.0,-44.3,no,0
+Basic Materials,102,EIDPARRY,E.I.D.- Parry (India) Limited,corporate,44.2,6,0.0785,0.1700,,3.00,-75.84,0.4000,15.50,56.50,704.0000,-10.3,-18.4,-32.5,-35.8,no,0
+Basic Materials,103,JINDALSAW,Jindal Saw Limited,corporate,43.9,7,0.0820,0.1040,12.00,-1.00,695.38,0.3700,27.70,67.40,299.0000,8.6,38.4,38.4,-11.5,yes,3
+Basic Materials,104,DALBHARAT,Dalmia Bharat Limited,corporate,43.6,7,0.0611,0.0759,-11.00,40.00,222.00,0.4100,28.20,50.26,1630.0000,-7.0,-15.7,-26.4,-26.7,no,0
+Basic Materials,105,VSSL,Vardhman Special Steels Limited,corporate,42.9,7,0.1210,0.1650,6.00,0.00,-136.74,0.1500,38.30,41.62,363.0000,21.7,42.7,27.7,-13.9,yes,3
+Basic Materials,106,GREENPLY,Greenply Industries Limited,corporate,42.2,7,0.1180,0.1430,-9.00,7.00,89.68,0.5800,35.20,30.25,310.0000,0.0,46.1,5.6,-5.3,yes,2
+Basic Materials,107,EMAMIPAP,Emami Paper Mills Limited,corporate,42.0,7,0.1240,0.1140,-3.00,-7.00,167.60,1.8100,7.61,69.78,122.0000,37.2,67.4,17.6,-2.8,yes,3
+Basic Materials,108,JUBLINGREA,Jubilant Ingrevia Limited,corporate,41.7,7,0.0952,0.1140,3.00,-3.00,224.91,0.2500,31.40,35.06,641.0000,-14.0,-2.7,-11.5,-18.5,no,0
+Basic Materials,109,TNPL,Tamil Nadu Newsprint and Papers Limited,corporate,40.6,7,0.1120,0.0641,-14.00,-4.00,198.82,0.7000,3.73,67.79,140.0000,1.0,5.6,-7.0,-10.0,yes,2
+Basic Materials,110,MOIL,MOIL Limited,corporate,40.5,7,0.0831,0.1140,3.00,3.00,-168.54,0.0000,45.80,46.21,234.0000,-15.8,-24.5,-38.0,-39.4,no,0
+Basic Materials,111,MIDHANI,Mishra Dhatu Nigam Limited,corporate,40.3,7,0.0892,0.1140,-6.00,12.00,105.33,0.2700,60.60,24.46,421.0000,2.4,28.1,12.9,-10.5,yes,3
+Basic Materials,112,AETHER,Aether Industries Limited,corporate,40.3,7,0.0966,0.1190,12.00,13.00,-480.93,0.1900,95.10,25.20,1652.0000,20.2,46.0,131.4,-3.9,yes,3
+Basic Materials,113,GSFC,Gujarat State Fertilizers & Chemicals Limited,corporate,39.6,7,0.0551,0.0716,-20.00,-1.00,-171.64,0.0000,8.45,52.26,148.0000,-5.5,-10.1,-21.2,-23.5,no,0
+Basic Materials,114,SUNFLAG,Sunflag Iron and Steel Company Limited,corporate,39.0,7,0.0237,0.0407,-2.00,4.00,262.38,0.0600,37.50,66.00,430.0000,30.5,77.3,66.3,-6.9,yes,3
+Basic Materials,115,SAURASHCEM,Saurashtra Cement Limited,corporate,37.4,7,0.0229,0.0251,44.00,0.00,7.11,0.1100,35.00,58.33,51.0000,-6.2,-18.5,-52.3,-51.5,no,0
+Basic Materials,116,ARFIN,Arfin India Limited,corporate,37.2,7,0.0943,0.1480,10.00,5.00,7.36,0.7600,97.00,27.00,107.0000,26.6,16.3,121.1,0.0,yes,3
+Basic Materials,117,JTLIND,JTL Industries Limited,corporate,37.1,7,0.0731,0.0961,-1.00,5.00,-213.24,0.1600,27.80,49.37,84.0000,6.6,29.4,22.5,-9.9,yes,3
+Basic Materials,118,NUVOCO,Nuvoco Vistas Corporation Limited,corporate,37.0,7,0.0417,0.0699,-7.00,4.00,775.48,0.5300,27.50,54.62,324.0000,-7.5,2.9,-26.4,-26.0,no,1
+Basic Materials,119,RESPONIND,Responsive Industries Limited,corporate,36.1,7,0.1030,0.1080,4.00,-7.00,22.57,0.1300,39.80,42.83,151.0000,-16.6,3.8,-16.0,-30.9,no,1
+Basic Materials,120,CENTURYPLY,Century Plyboards (India) Limited,corporate,36.1,7,0.1080,0.1150,-9.00,9.00,45.26,0.6800,50.00,18.71,674.0000,-14.4,-8.0,-10.4,-20.7,no,0
+Basic Materials,121,GREENLAM,Greenlam Industries Limited,corporate,35.3,7,0.0502,0.0812,6.00,9.00,201.07,0.9800,57.80,20.60,209.0000,-16.1,-2.6,-16.8,-23.1,no,0
+Basic Materials,122,JKPAPER,JK Paper Limited,corporate,34.4,7,0.0477,0.0739,-36.00,2.00,269.56,0.4700,21.00,58.23,395.0000,2.1,2.8,-8.5,-13.4,yes,2
+Basic Materials,123,MANALIPETC,Manali Petrochemicals Limited,corporate,33.6,7,0.0438,0.0725,-32.00,-9.00,47.73,0.1100,12.20,59.03,84.0000,27.8,44.6,9.6,-13.1,yes,3
+Basic Materials,124,TNPETRO,Tamilnadu Petroproducts Limited,corporate,33.5,7,0.0920,0.1090,-3.00,-12.00,-357.12,0.4600,7.57,60.72,122.0000,19.2,27.5,2.7,-18.3,yes,3
+Basic Materials,125,JKCEMENT,J.K. Cement Limited,corporate,33.2,5,0.1560,0.1510,,,-393.46,0.8800,38.60,25.20,4918.5000,-11.8,-13.0,-28.5,-29.5,no,0
+Basic Materials,126,JINDALSTEL,Jindal Steel Limited,corporate,32.5,7,0.0822,0.0970,15.00,2.00,-2369.92,0.4400,33.70,49.85,1030.0000,-2.1,-16.5,1.0,-21.0,no,1
+Basic Materials,127,MUKANDLTD,Mukand Limited,corporate,32.3,7,0.0557,0.0444,32.00,-5.00,-549.37,1.1100,4.05,61.86,174.0000,30.4,33.5,37.4,-6.1,yes,3
+Basic Materials,128,TATVA,Tatva Chintan Pharma Chem Limited,corporate,30.7,7,0.0554,0.0718,-4.00,7.00,-82.29,0.1500,82.30,17.57,1920.0000,26.9,47.2,63.1,-10.1,yes,3
+Basic Materials,129,SHK,S H Kelkar and Company Limited,corporate,30.2,6,0.0371,0.0585,,13.00,56.66,0.7600,40.20,53.39,137.0000,5.2,-2.1,-38.4,-40.2,no,1
+Basic Materials,130,SHIVALIK,Shivalik Rasayan Limited,corporate,29.7,7,0.0218,0.0476,-19.00,22.00,-50.65,0.2000,41.60,56.86,353.0000,59.7,25.4,-18.8,-25.5,yes,2
+Basic Materials,131,BALAMINES,Balaji Amines Limited,corporate,29.0,7,0.0874,0.1100,-10.00,-9.00,-355.87,0.0700,33.10,36.31,2074.0000,-12.1,88.5,49.4,-20.9,yes,2
+Basic Materials,132,WSTCSTPAPR,West Coast Paper Mills Limited,corporate,29.0,7,0.0425,0.0617,-36.00,-4.00,19.03,0.1000,23.80,59.53,861.0000,58.1,81.4,78.5,0.0,yes,3
+Basic Materials,133,BODALCHEM,Bodal Chemicals Limited,corporate,28.5,7,0.0197,0.0559,-29.00,8.00,140.21,0.7000,32.20,55.24,169.0000,187.8,159.5,186.4,-14.3,yes,3
+Basic Materials,134,DEEPAKFERT,Deepak Fertilisers And Petrochemicals Corporation Limited,corporate,28.3,7,0.1090,0.1140,-3.00,-6.00,-1364.19,0.8300,17.70,42.20,1327.0000,-10.1,29.3,-6.6,-16.7,yes,1
+Basic Materials,135,NOCIL,NOCIL Limited,corporate,28.2,7,0.0260,0.0393,-28.00,-7.00,77.25,0.0000,39.20,45.19,163.0000,-3.9,-4.9,-12.4,-22.3,no,0
+Basic Materials,136,NRAIL,N R Agarwal Industries Limited,corporate,28.1,7,0.0604,0.0849,-22.00,7.00,-198.65,1.0100,19.60,59.17,787.0000,72.1,60.7,73.8,0.0,yes,3
+Basic Materials,137,CHEMCON,Chemcon Speciality Chemicals Limited,corporate,27.5,7,0.0470,0.0635,-25.00,-7.00,32.35,0.1100,28.70,48.50,222.0000,21.0,51.6,-15.1,-15.9,yes,2
+Basic Materials,138,MOL,Meghmani Organics Limited,corporate,27.1,7,0.0190,0.0671,-20.00,-6.00,176.69,0.4700,23.10,57.13,58.0000,20.2,16.9,-29.8,-31.1,yes,2
+Basic Materials,139,ANURAS,Anupam Rasayan India Ltd,corporate,26.4,7,0.0555,0.0738,-1.00,9.00,-220.83,0.5700,76.00,20.12,1182.0000,-9.4,-10.2,4.5,-16.8,no,1
+Basic Materials,140,AARTIIND,Aarti Industries Limited,corporate,26.1,7,0.0713,0.0686,-9.00,9.00,-343.48,0.8300,33.80,40.00,491.0000,-3.7,9.7,21.9,-14.3,yes,2
+Basic Materials,141,PCBL,PCBL Chemical Limited,corporate,25.9,7,0.0556,0.0775,-18.00,-2.00,849.52,1.2500,46.50,35.00,312.0000,-1.5,16.8,-16.6,-15.8,yes,1
+Basic Materials,142,DEEPAKNTR,Deepak Nitrite Limited,corporate,25.8,7,0.0982,0.1140,-25.00,-5.00,-659.43,0.2800,27.90,28.78,1634.0000,-3.4,9.4,-9.0,-14.1,no,1
+Basic Materials,143,LXCHEM,Laxmi Organic Industries Limited,corporate,20.5,7,0.0411,0.0472,-16.00,1.00,-427.56,0.2700,38.90,38.38,178.0000,5.1,35.0,-14.2,-15.7,yes,2
+Basic Materials,144,GRASIM,Grasim Industries Limited,corporate,20.4,7,0.0498,0.0801,-41.00,15.00,-33435.90,2.2000,34.50,49.78,2895.0000,-6.7,7.0,3.8,-14.4,no,2
+Basic Materials,145,KUANTUM,Kuantum Papers Limited,corporate,18.5,7,0.0345,0.0524,-38.00,-6.00,-107.89,0.7100,17.90,53.45,76.0000,2.1,-5.0,-27.1,-27.9,no,1
+Basic Materials,146,BHAGCHEM,Bhagiradha Chemicals & Industries Limited,corporate,17.5,7,0.0263,0.0453,-17.00,1.00,-148.13,0.3400,105.00,17.79,225.0000,-22.4,2.5,-10.1,-26.9,no,1
+Basic Materials,147,NEOGEN,Neogen Chemicals Limited,corporate,17.5,7,0.0358,0.0646,-3.00,8.00,-787.20,1.7100,216.00,12.62,2570.0000,13.5,75.5,62.8,-2.1,yes,3
+Basic Materials,148,ACI,Archean Chemical Industries Limited,corporate,16.2,7,0.0542,0.0741,-26.00,-10.00,-242.53,0.2400,59.90,27.88,476.0000,-11.3,-21.8,-25.3,-27.9,no,0
+Basic Materials,149,SHREDIGCEM,Shree Digvijay Cement Company Limited,corporate,14.6,7,0.0684,0.0640,-24.00,1.00,-490.29,1.4100,53.10,37.55,65.0000,-9.6,-6.9,-26.4,-28.6,no,0
+Communication Services,1,INDUSTOWER,Indus Towers Limited,corporate,74.3,5,0.1860,0.1950,,,7058.20,0.5300,14.00,68.49,382.0000,-4.1,-11.4,11.0,-18.7,no,1
+Communication Services,2,BHARTIARTL,Bharti Airtel Limited,corporate,73.7,7,0.2030,0.1760,235.00,13.00,75515.40,1.3100,36.10,33.95,1848.0000,-7.2,-3.9,-8.1,-16.9,no,0
+Communication Services,3,ROUTE,Route Mobile Limited,corporate,70.0,7,0.1260,0.1740,13.00,13.00,554.72,0.0200,7.74,72.58,445.0000,-23.2,-9.2,-41.5,-40.5,no,0
+Communication Services,4,BHARTIHEXA,Bharti Hexacom Limited,corporate,68.6,5,0.2600,0.2140,,,2981.10,0.8600,41.90,37.91,1613.0000,-4.5,2.2,-13.5,-19.1,no,1
+Communication Services,5,AFFLE,Affle 3i Limited,corporate,67.1,7,0.1380,0.1680,18.00,20.00,291.25,0.0000,42.40,26.67,1457.0000,-6.1,0.3,-27.2,-26.8,no,1
+Communication Services,6,JUSTDIAL,Just Dial Limited,corporate,51.8,7,0.0363,0.0481,52.00,13.00,264.48,0.0200,41.00,59.72,677.0000,-15.9,16.3,-22.8,-18.9,yes,1
+Communication Services,7,SAREGAMA,Saregama India Limited,corporate,46.6,7,0.1270,0.1730,9.00,6.00,-113.96,0.0400,42.20,25.46,508.0000,1.3,48.1,7.9,-12.1,yes,3
+Communication Services,8,SUNTV,Sun TV Network Limited,corporate,45.7,7,0.1220,0.1640,-4.00,4.00,-412.58,0.0100,15.90,59.15,664.0000,27.7,2.1,9.8,-3.3,yes,3
+Communication Services,9,HMVL,Hindustan Media Ventures Limited,corporate,41.3,7,0.0333,0.1080,48.00,1.00,69.54,0.0500,3.60,70.23,79.0000,-17.2,9.8,-8.8,-28.9,no,1
+Communication Services,10,NAUKRI,Info Edge (India) Limited,corporate,40.4,6,0.0181,0.0345,,12.00,1001.40,0.0100,53.60,52.10,1236.0000,2.7,22.7,-8.1,-12.4,yes,2
+Communication Services,11,JAGRAN,Jagran Prakashan Limited,corporate,38.2,7,0.0902,0.1220,4.00,1.00,223.97,0.0500,7.13,71.62,62.0000,-2.7,4.3,-1.4,-9.5,yes,1
+Communication Services,12,TATACOMM,Tata Communications Limited,corporate,37.8,7,0.3260,0.1460,-3.00,1.00,2045.92,3.5500,45.80,27.10,1678.0000,-9.7,11.4,-6.3,-19.0,no,1
+Communication Services,13,RAILTEL,RailTel Corporation of India Limited,corporate,35.7,5,0.1200,0.1620,,,44.09,0.0300,43.00,29.44,255.0000,-18.0,-12.4,-33.4,-33.9,no,0
+Communication Services,14,ZEEL,Zee Entertainment Enterprises Limited,corporate,30.9,7,0.0240,0.0272,-30.00,1.00,547.70,0.0200,34.00,54.42,74.0000,-27.1,-5.9,-32.0,-35.0,no,0
+Communication Services,15,PFOCUS,Prime Focus Limited,corporate,28.2,7,0.1570,0.1130,8.00,-12.00,492.15,2.7400,122.00,25.19,280.0000,-0.1,-18.9,62.1,-23.4,yes,1
+Consumer Cyclical,1,HEROMOTOCO,Hero MotoCorp Limited,corporate,90.3,5,0.2550,0.3350,,,7214.52,0.0100,17.60,45.04,5182.0000,3.5,-3.8,-7.4,-18.9,no,1
+Consumer Cyclical,2,FORCEMOT,Force Motors Limited,corporate,88.2,5,0.2610,0.3600,,,757.47,0.0000,20.60,42.21,17556.0000,-3.6,-22.8,5.6,-33.9,no,1
+Consumer Cyclical,3,TENNIND,Tenneco Clean Air India Limited,corporate,87.4,5,0.4440,0.6080,,,1314.45,0.0400,30.30,39.47,473.0000,-17.9,-16.4,,-28.3,no,0
+Consumer Cyclical,4,INDIAMART,IndiaMART InterMESH Limited,corporate,82.0,5,0.2070,0.2800,,,687.22,0.0100,19.60,42.71,1631.2000,-16.8,-22.0,-31.5,-34.4,no,0
+Consumer Cyclical,5,TMCV,Tata Motors Limited,corporate,80.9,5,0.3400,0.3590,,,12733.00,0.4400,20.70,35.38,416.0000,-2.0,-3.7,,-18.1,no,0
+Consumer Cyclical,6,EICHERMOT,Eicher Motors Limited,corporate,80.7,5,0.2400,0.3050,,,3529.58,0.0200,33.80,40.03,7183.0000,-1.6,1.6,3.6,-12.5,no,2
+Consumer Cyclical,7,IRCTC,Indian Railway Catering & Tourism Corporation Limited,corporate,77.6,7,0.3440,0.4610,12.00,14.00,1195.15,0.0200,27.30,35.90,474.0000,-5.9,-13.1,-33.3,-35.2,no,0
+Consumer Cyclical,8,TRAVELFOOD,Travel Food Services Limited,corporate,77.2,5,0.3530,0.4240,,,353.52,0.1700,33.40,37.14,1214.0000,-8.8,-7.5,-11.4,-15.7,no,0
+Consumer Cyclical,9,BORANA,Borana Weaves Limited,corporate,76.5,7,0.3450,0.3250,58.00,42.00,-134.58,0.2500,10.40,72.05,266.0000,-13.0,-18.1,15.5,-36.7,no,1
+Consumer Cyclical,10,BANCOINDIA,Banco Products (India) Limited,corporate,75.9,5,0.3020,0.3090,,,241.22,0.3600,17.50,36.27,603.0000,-9.2,3.1,-22.6,-25.6,no,1
+Consumer Cyclical,11,BUILDPRO,Shankara Buildpro Limited,corporate,74.7,5,0.2590,0.3900,,,77.53,0.1100,21.20,34.56,241.0000,-9.2,5.4,,-14.3,yes,1
+Consumer Cyclical,12,BAJAJ-AUTO,Bajaj Auto Limited,corporate,74.2,5,0.2920,0.2820,,,1874.28,0.5800,23.80,41.94,10385.0000,0.0,5.1,13.7,-17.7,yes,2
+Consumer Cyclical,13,ARROWGREEN,Arrow Greentech Limited,corporate,73.8,5,0.2120,0.2960,,,38.92,0.0100,19.80,44.74,835.3000,22.5,45.0,57.6,-10.3,yes,3
+Consumer Cyclical,14,MAYURUNIQ,Mayur Uniquoters Limited,corporate,73.6,5,0.1800,0.2450,,,108.95,0.0100,16.50,64.09,792.0000,-3.8,38.7,60.4,-10.9,yes,2
+Consumer Cyclical,15,FIEMIND,Fiem Industries Limited,corporate,73.0,5,0.2260,0.2930,,,31.70,0.0500,17.20,50.82,1811.0000,-20.8,-18.9,-10.5,-34.7,no,0
+Consumer Cyclical,16,MARUTI,Maruti Suzuki India Limited,corporate,72.7,7,0.1430,0.1890,29.00,16.00,8702.30,0.0000,24.70,49.00,11467.0000,-16.4,-13.7,-30.9,-34.8,no,0
+Consumer Cyclical,17,MSUMI,Motherson Sumi Wiring India Limited,corporate,72.3,7,0.3240,0.3890,9.00,18.00,559.90,0.1100,36.10,37.17,35.0000,-15.7,-12.1,-24.8,-34.9,no,0
+Consumer Cyclical,18,RADHIKAJWE,Radhika Jeweltech Limited,corporate,70.8,7,0.2070,0.2500,36.00,27.00,-13.93,0.1500,9.97,68.42,68.0000,-0.0,1.7,-24.4,-29.4,yes,1
+Consumer Cyclical,19,SHARDAMOTR,Sharda Motor Industries Limited,corporate,70.5,7,0.2520,0.3450,8.00,8.00,271.19,0.0400,15.40,48.45,896.0000,6.3,11.8,-13.1,-22.5,yes,2
+Consumer Cyclical,20,CARRARO,Carraro India Limited,corporate,70.0,5,0.2670,0.2930,,,102.33,0.2700,20.60,42.76,508.0000,-9.3,3.7,9.5,-16.8,no,2
+Consumer Cyclical,21,SJS,S.J.S. Enterprises Limited,corporate,69.6,5,0.2200,0.2860,,,140.58,0.0300,35.20,43.20,2023.0000,-5.3,17.2,33.9,-20.2,yes,2
+Consumer Cyclical,22,HYUNDAI,Hyundai Motor India Limited,corporate,67.9,7,0.2990,0.3840,5.00,5.00,3054.74,0.0500,32.30,32.85,1992.0000,1.7,14.1,-16.4,-18.3,no,2
+Consumer Cyclical,23,SHRINGARMS,Shringar House of Mangalsutra Limited,corporate,67.4,7,0.2630,0.2680,70.00,33.00,-290.40,0.2800,24.80,51.52,307.0000,31.1,60.9,45.5,0.0,yes,3
+Consumer Cyclical,24,KALYANKJIL,Kalyan Jewellers India Limited,corporate,66.0,7,0.2480,0.2120,47.00,39.00,911.41,0.9700,40.30,40.59,562.0000,6.5,27.8,18.9,-11.1,yes,3
+Consumer Cyclical,25,STUDDS,Studds Accessories Limited,corporate,65.5,5,0.1700,0.2290,,,39.27,0.0200,22.00,55.08,410.0000,-6.2,-7.4,,-26.8,no,0
+Consumer Cyclical,26,EIHOTEL,EIH Limited,corporate,65.3,7,0.1450,0.2070,21.00,14.00,296.54,0.0500,25.20,47.30,296.0000,-14.8,-7.0,-24.2,-28.1,no,0
+Consumer Cyclical,27,SEDEMAC,SEDEMAC Mechatronics Limited,corporate,65.2,7,0.2690,0.3530,128.00,36.00,-47.47,0.1600,119.00,39.91,3173.0000,16.4,90.7,,-10.9,yes,2
+Consumer Cyclical,28,TPLPLASTEH,TPL Plastech Limited,corporate,65.0,5,0.1830,0.2230,,,36.43,0.1100,18.00,54.84,70.0000,-14.9,1.4,-3.5,-21.4,no,1
+Consumer Cyclical,29,CHALET,Chalet Hotels Limited,corporate,64.9,7,0.1900,0.1700,60.00,32.00,728.51,0.6400,33.20,30.88,834.0000,-4.7,7.2,-12.4,-16.5,no,1
+Consumer Cyclical,30,GOLDIAM,Goldiam International Limited,corporate,64.3,5,0.2000,0.2580,,,7.98,0.0700,22.10,47.98,310.0000,-15.0,20.3,10.5,-20.5,yes,2
+Consumer Cyclical,31,RBZJEWEL,RBZ Jewellers Limited,corporate,64.2,7,0.2010,0.2200,35.00,30.00,-40.35,0.5700,13.30,67.58,193.0000,23.5,38.0,27.8,-8.3,yes,3
+Consumer Cyclical,32,LUMAXTECH,Lumax Auto Technologies Limited,corporate,64.1,7,0.2640,0.2120,41.00,40.00,212.62,1.0200,37.50,47.55,1897.0000,22.4,-1.1,54.9,-14.0,yes,2
+Consumer Cyclical,33,THOMASCOOK,Thomas Cook (India) Limited,corporate,63.2,7,0.0921,0.1490,306.00,16.00,517.05,0.2100,21.00,64.16,101.0000,-2.3,-3.4,-37.7,-40.2,no,0
+Consumer Cyclical,34,FMGOETZE,Federal-Mogul Goetze (India) Limited,corporate,62.7,7,0.1350,0.1860,23.00,6.00,199.23,0.0000,13.90,70.06,457.0000,14.1,20.3,9.8,-14.5,yes,3
+Consumer Cyclical,35,TRENT,Trent Limited,corporate,62.6,5,0.2770,0.2830,,,904.77,0.3700,87.20,36.84,2955.0000,2.6,14.1,-37.1,-38.8,yes,2
+Consumer Cyclical,36,M&M,Mahindra & Mahindra Limited,corporate,62.2,7,0.2030,0.1510,27.00,19.00,2051.91,1.4700,18.60,43.27,2863.0000,-8.6,-11.3,-17.4,-24.8,no,0
+Consumer Cyclical,37,REDTAPE,REDTAPE Limited,corporate,62.1,7,0.2660,0.2450,22.00,18.00,88.09,0.7000,25.30,38.05,113.0000,-14.9,-5.7,-14.3,-23.5,no,0
+Consumer Cyclical,38,SENCO,Senco Gold Limited,corporate,61.7,7,0.2560,0.2120,53.00,27.00,-849.88,1.0700,9.60,69.77,329.0000,-11.8,3.1,4.5,-20.4,no,2
+Consumer Cyclical,39,STOVEKRAFT,Stove Kraft Limited,corporate,61.7,7,0.6750,0.3180,5.00,8.00,146.57,0.1700,33.10,31.69,843.0000,4.3,39.9,19.7,-5.6,yes,3
+Consumer Cyclical,40,JAMNAAUTO,Jamna Auto Industries Limited,corporate,61.3,7,0.2230,0.2600,18.00,4.00,253.75,0.1300,24.10,40.95,146.0000,10.7,17.1,50.2,-6.3,yes,3
+Consumer Cyclical,41,PNGJL,P N Gadgil Jewellers Limited,corporate,61.1,7,0.2350,0.2100,94.00,33.00,-781.92,0.8900,19.60,45.89,598.0000,0.5,-7.3,-9.9,-18.1,yes,1
+Consumer Cyclical,42,VAIBHAVGBL,Vaibhav Global Limited,corporate,60.9,7,0.1790,0.1640,22.00,9.00,277.05,0.2500,12.00,67.34,204.0000,-20.4,-5.0,-7.6,-27.6,no,0
+Consumer Cyclical,43,APOLLOTYRE,Apollo Tyres Limited,corporate,60.6,7,0.1310,0.1390,54.00,5.00,2264.07,0.2200,12.00,68.06,411.0000,-6.5,-7.4,-16.9,-24.9,no,0
+Consumer Cyclical,44,SKYGOLD,Sky Gold and Diamonds Limited,corporate,60.5,7,0.2890,0.2690,125.00,60.00,-140.23,0.7300,45.20,44.50,1010.0000,55.0,146.0,183.7,0.0,yes,3
+Consumer Cyclical,45,THANGAMAYL,Thangamayil Jewellery Limited,corporate,60.0,5,0.2810,0.2550,,,248.49,0.6400,38.80,45.31,4810.5000,-25.1,15.9,137.1,-34.0,yes,2
+Consumer Cyclical,46,PASUPTAC,Pasupati Acrylon Limited,corporate,59.8,7,0.1760,0.2120,25.00,7.00,35.46,0.2500,6.95,74.30,82.0000,24.7,60.8,70.4,-5.6,yes,3
+Consumer Cyclical,47,CEATLTD,CEAT Limited,corporate,59.6,5,0.1610,0.1920,,,639.01,0.6500,20.90,59.99,3212.0000,-11.0,-7.4,-7.5,-23.0,no,0
+Consumer Cyclical,48,TBZ,Tribhovandas Bhimji Zaveri Limited,corporate,59.6,7,0.2710,0.2190,72.00,10.00,15.57,1.0600,20.40,42.81,723.0000,154.0,368.5,258.8,-5.3,yes,3
+Consumer Cyclical,49,ENDURANCE,Endurance Technologies Limited,corporate,59.4,7,0.1490,0.1780,22.00,16.00,554.91,0.1900,34.70,28.99,2426.0000,-9.9,1.0,-15.3,-20.6,no,1
+Consumer Cyclical,50,TIMEX,Timex Group India Limited,corporate,58.9,7,1.5800,0.8280,19.00,28.00,89.09,0.9500,82.60,33.92,705.0000,31.4,,,-2.1,yes,1
+Consumer Cyclical,51,INDORAMA,Indo Rama Synthetics (India) Limited,corporate,58.3,7,0.3440,0.1790,103.00,5.00,110.10,2.2000,14.60,42.31,94.0000,91.9,143.9,56.4,-15.1,yes,3
+Consumer Cyclical,52,SHRIPISTON,SPR Auto Technologies Limited,corporate,58.2,7,0.2140,0.2080,22.00,11.00,433.72,0.6800,34.50,43.55,4374.0000,3.3,19.9,61.1,-9.0,yes,3
+Consumer Cyclical,53,GABRIEL,Gabriel India Limited,corporate,58.0,7,0.2020,0.2560,23.00,13.00,105.46,0.1100,69.40,39.64,1448.0000,12.5,51.4,12.7,-11.5,yes,3
+Consumer Cyclical,54,TITAN,Titan Company Limited,corporate,58.0,7,0.3770,0.2050,12.00,27.00,4688.00,1.9500,68.10,43.67,4434.0000,-3.1,0.2,25.9,-14.2,yes,2
+Consumer Cyclical,55,AGI,AGI Greenpac Limited,corporate,57.8,7,0.1570,0.1950,11.00,5.00,174.88,0.1000,13.50,60.97,769.0000,11.8,42.3,-13.7,-12.2,yes,2
+Consumer Cyclical,56,TALBROAUTO,Talbros Automotive Components Limited,corporate,57.4,7,0.1490,0.1840,24.00,10.00,43.19,0.1100,21.80,57.09,375.0000,1.1,48.0,38.5,-17.6,yes,3
+Consumer Cyclical,57,V2RETAIL,V2 Retail Limited,corporate,56.2,7,0.2290,0.1930,130.00,54.00,-334.28,1.1000,34.80,34.41,166.0000,-31.2,-21.8,-35.6,-40.7,no,0
+Consumer Cyclical,58,MANYAVAR,Vedant Fashions Limited,corporate,56.0,7,0.2670,0.3070,-5.00,3.00,469.14,0.3000,30.50,30.61,516.0000,27.0,20.8,-26.3,-27.4,yes,2
+Consumer Cyclical,59,CANTABIL,Cantabil Retail India Limited,corporate,55.7,7,0.2210,0.1940,13.00,16.00,132.52,1.1400,20.60,46.88,247.0000,-9.1,2.9,-0.7,-23.0,no,1
+Consumer Cyclical,60,CARYSIL,Carysil Limited,corporate,55.3,7,0.1740,0.1800,36.00,15.00,-2.84,0.4600,26.80,35.06,1044.0000,-13.2,20.5,10.1,-19.0,yes,2
+Consumer Cyclical,61,STYLAMIND,Stylam Industries Limited,corporate,55.0,7,0.1990,0.2660,15.00,6.00,-14.44,0.0400,32.80,37.87,3287.0000,-2.7,44.3,58.8,-13.9,yes,2
+Consumer Cyclical,62,BHARATSE,Bharat Seats Limited,corporate,54.9,5,0.2040,0.2020,,,55.76,0.4800,27.90,35.87,207.5000,-11.7,22.7,5.5,-15.7,yes,2
+Consumer Cyclical,63,JAYBARMARU,Jay Bharat Maruti Limited,corporate,54.8,7,0.2230,0.1660,55.00,3.00,47.23,0.7600,9.51,71.96,121.0000,-39.2,34.7,27.5,-39.2,yes,2
+Consumer Cyclical,64,ZFCVINDIA,ZF Commercial Vehicle Control Systems India Limited,corporate,54.7,7,0.1460,0.1940,16.00,6.00,664.22,0.0100,48.40,28.43,2159.0000,-8.4,-9.5,-3.0,-21.0,no,0
+Consumer Cyclical,65,SAFARI,Safari Industries (India) Limited,corporate,54.6,7,0.1590,0.1930,1.00,19.00,102.92,0.1000,38.80,25.06,1314.0000,-22.3,-15.4,-41.3,-48.1,no,0
+Consumer Cyclical,66,PRICOLLTD,Pricol Limited,corporate,54.5,5,0.2180,0.2450,,,-42.12,0.3000,30.40,41.77,680.0000,6.6,14.7,26.7,-18.5,yes,3
+Consumer Cyclical,67,MOTHERSON,Samvardhana Motherson International Limited,corporate,54.4,7,0.1120,0.1340,32.00,16.00,5230.40,0.4700,37.50,43.52,162.0000,9.9,31.3,50.6,-8.6,yes,3
+Consumer Cyclical,68,ITDC,India Tourism Development Corporation Limited,corporate,54.4,7,0.2100,0.2990,14.00,5.00,60.22,0.0000,68.80,35.31,670.0000,-3.0,4.8,7.0,-16.5,yes,2
+Consumer Cyclical,69,CARTRADE,CarTrade Tech Limited,corporate,54.2,7,0.0965,0.1180,54.00,25.00,230.38,0.0600,64.20,33.17,3068.0000,7.8,71.3,24.9,-4.5,yes,3
+Consumer Cyclical,70,CIEINDIA,CIE Automotive India Limited,corporate,53.9,7,0.1180,0.1470,9.00,4.00,880.57,0.0700,16.00,59.23,379.0000,-17.5,-20.7,-8.0,-22.9,no,0
+Consumer Cyclical,71,SAMHI,SAMHI Hotels Limited,corporate,53.6,7,0.2450,0.0890,26.00,10.00,71.02,0.8500,7.65,68.45,144.0000,-18.9,-8.9,-26.9,-31.1,no,0
+Consumer Cyclical,72,INDHOTEL,The Indian Hotels Company Limited,corporate,53.5,7,0.1420,0.1710,20.00,13.00,1434.83,0.2200,53.00,31.43,735.0000,-2.6,13.0,-1.2,-5.0,yes,1
+Consumer Cyclical,73,ITCHOTELS,ITC Hotels Limited,corporate,53.0,5,0.0789,0.1120,,,699.59,0.0100,35.30,42.00,158.0000,-15.7,0.0,-27.4,-31.1,no,0
+Consumer Cyclical,74,PGIL,Pearl Global Industries Limited,corporate,52.6,5,0.2100,0.1990,,,207.02,0.6500,38.00,43.26,1290.0000,25.3,64.5,91.6,-5.8,yes,3
+Consumer Cyclical,75,ORIENTELEC,Orient Electric Limited,corporate,52.5,7,0.1420,0.1990,11.00,10.00,75.91,0.1200,30.80,27.28,177.0000,-2.3,2.3,-15.8,-19.7,no,1
+Consumer Cyclical,76,FILATEX,Filatex India Limited,corporate,51.3,7,0.1290,0.1900,27.00,-1.00,53.14,0.1000,24.70,54.87,108.0000,72.1,142.6,96.8,-5.5,yes,3
+Consumer Cyclical,77,EUREKAFORB,Eureka Forbes Limited,corporate,50.3,7,0.0428,0.0591,89.00,9.00,162.26,0.0100,32.40,53.09,351.0000,-27.9,-32.3,-37.9,-48.2,no,0
+Consumer Cyclical,78,MVGJL,Manoj Vaibhav Gems 'N' Jewellers Limited,corporate,50.1,5,0.1510,0.1580,,,21.76,0.5900,8.66,75.55,212.0000,28.2,24.8,14.0,-5.4,yes,3
+Consumer Cyclical,79,CELLO,Cello World Limited,corporate,50.0,7,0.1320,0.1740,8.00,7.00,35.73,0.0100,26.10,40.71,369.0000,-1.0,-14.0,-40.0,-45.2,no,0
+Consumer Cyclical,80,GHCLTEXTIL,GHCL Textiles Limited,corporate,49.7,6,0.0434,0.0575,1755.00,,-63.38,0.0900,13.00,70.37,131.0000,18.4,52.8,65.4,-9.0,yes,3
+Consumer Cyclical,81,SONACOMS,Sona BLW Precision Forgings Limited,corporate,49.6,7,0.1130,0.1420,19.00,19.00,167.22,0.0700,68.90,36.25,814.0000,19.1,39.9,83.4,-4.7,yes,3
+Consumer Cyclical,82,THELEELA,Leela Palaces Hotels & Resorts Limited,corporate,49.5,7,0.0821,0.0873,134.00,16.00,261.12,0.2800,44.80,49.53,619.0000,20.2,38.1,27.5,-1.5,yes,3
+Consumer Cyclical,83,VMART,V-Mart Retail Limited,corporate,49.3,7,0.1420,0.1320,144.00,15.00,335.98,1.0100,46.90,29.13,807.0000,8.6,32.9,-7.6,-7.2,yes,2
+Consumer Cyclical,84,TIMETECHNO,Time Technoplast Limited,corporate,49.1,7,0.1310,0.1650,24.00,9.00,-137.17,0.1800,18.10,57.20,179.0000,-2.1,-3.8,-17.7,-20.7,no,0
+Consumer Cyclical,85,CAMPUS,Campus Activewear Limited,corporate,48.7,7,0.2950,0.3180,9.00,6.00,44.50,0.6800,44.20,,196.0000,-13.5,-17.1,-31.0,-30.9,no,0
+Consumer Cyclical,86,KROSS,Kross Limited,corporate,48.6,7,0.1200,0.1640,21.00,11.00,-72.43,0.1100,27.10,51.20,270.0000,28.7,27.4,28.6,-14.8,yes,3
+Consumer Cyclical,87,ASKAUTOLTD,ASK Automotive Limited,corporate,48.6,7,0.2510,0.2540,19.00,9.00,-182.61,0.5200,37.70,42.40,602.0000,29.2,38.2,24.1,-11.7,yes,3
+Consumer Cyclical,88,NRBBEARING,NRB Bearings Limited,corporate,48.5,7,0.1560,0.1840,11.00,5.00,136.02,0.1600,33.20,30.10,511.0000,21.0,101.4,99.2,-5.9,yes,3
+Consumer Cyclical,89,YATRA,Yatra Online Limited,corporate,48.4,7,0.0623,0.0723,145.00,35.00,30.89,0.1200,44.20,53.50,96.0000,-12.3,-6.0,-39.8,-49.5,no,0
+Consumer Cyclical,90,JUNIPER,Juniper Hotels Limited,corporate,48.1,7,0.0619,0.0804,99.00,11.00,196.37,0.4200,25.70,58.75,216.0000,9.0,-2.8,-17.6,-23.1,yes,1
+Consumer Cyclical,91,BRIGHOTEL,Brigade Hotel Ventures Limited,corporate,47.8,7,0.1120,0.1280,71.00,15.00,-60.83,0.3200,30.80,56.46,56.0000,-12.6,-11.6,-31.5,-34.0,no,0
+Consumer Cyclical,92,LEMONTREE,Lemon Tree Hotels Limited,corporate,47.8,7,0.1920,0.1410,16.00,13.00,403.28,1.4400,34.60,26.82,114.0000,-2.3,-0.1,-32.3,-33.4,no,0
+Consumer Cyclical,93,KPRMILL,K.P.R. Mill Limited,corporate,47.7,7,0.1570,0.1960,0.00,-3.00,793.02,0.1000,40.80,28.17,1114.0000,-3.9,23.2,8.5,-12.0,yes,2
+Consumer Cyclical,94,WHEELS,Wheels India Limited,corporate,47.6,7,0.1580,0.1880,31.00,6.00,200.57,0.7400,38.20,37.10,2417.0000,56.0,125.6,150.0,-4.5,yes,3
+Consumer Cyclical,95,BELRISE,Belrise Industries Limited,corporate,47.5,7,0.1260,0.1450,22.00,12.00,257.81,0.2900,44.60,45.38,232.0000,1.0,14.8,54.8,-10.2,yes,3
+Consumer Cyclical,96,AVL,Aditya Vision Limited,corporate,47.4,7,0.1870,0.1710,23.00,26.00,39.48,0.8300,53.50,35.85,578.0000,-8.8,15.0,4.2,-13.3,yes,2
+Consumer Cyclical,97,JKTYRE,JK Tyre & Industries Limited,corporate,47.2,5,0.1600,0.1550,,,19.87,0.8100,13.50,70.67,338.6500,-16.3,-20.0,-11.5,-44.4,no,0
+Consumer Cyclical,98,HUHTAMAKI,Huhtamaki India Limited,corporate,47.1,7,0.1300,0.1760,34.00,-6.00,182.32,0.6000,20.60,61.00,228.0000,4.3,30.2,-3.0,-29.4,yes,2
+Consumer Cyclical,99,SUNDRMFAST,Sundram Fasteners Limited,corporate,46.8,7,0.1490,0.1760,7.00,4.00,464.99,0.1500,38.30,30.61,1121.0000,18.9,44.9,15.6,-10.2,yes,3
+Consumer Cyclical,100,IRISDOREME,Iris Clothings Limited,corporate,46.5,7,0.1440,0.1600,25.00,19.00,-21.23,0.2400,63.10,36.87,60.0000,31.7,74.2,80.6,-12.9,yes,3
+Consumer Cyclical,101,TVSMOTOR,TVS Motor Company Limited,corporate,45.6,7,0.3360,0.1740,35.00,21.00,-1368.49,3.4300,55.20,42.00,4038.0000,9.7,5.9,13.4,-11.4,yes,3
+Consumer Cyclical,102,TAJGVK,Krishna GVK Luxury Hotels Limited,corporate,45.6,7,0.1200,0.1330,14.00,7.00,-30.66,0.1300,13.90,51.53,322.0000,-11.1,-3.8,-23.9,-26.3,no,0
+Consumer Cyclical,103,MENONBE,Menon Bearings Limited,corporate,44.3,7,0.2230,0.2550,0.00,0.00,-3.62,0.2500,36.30,33.57,283.0000,57.0,138.1,131.6,-13.5,yes,3
+Consumer Cyclical,104,COMSYN,Commercial Syn Bags Limited,corporate,44.1,7,0.1610,0.1390,49.00,10.00,-3.25,0.7200,36.60,32.02,257.0000,34.2,70.2,64.7,-15.0,yes,3
+Consumer Cyclical,105,VARROC,Varroc Engineering Limited,corporate,43.4,5,0.1510,0.1900,,,68.15,0.5200,43.90,39.24,821.0000,21.9,56.7,33.7,-8.3,yes,3
+Consumer Cyclical,106,BOROLTD,Borosil Limited,corporate,43.3,7,0.0882,0.1110,33.00,17.00,-18.75,0.1700,44.80,35.47,270.0000,11.4,13.1,-17.7,-21.6,yes,2
+Consumer Cyclical,107,MINDACORP,Minda Corporation Limited,corporate,41.9,7,0.1470,0.1270,-3.00,13.00,281.40,0.5600,38.60,29.13,648.0000,-3.7,27.6,14.1,-12.9,yes,2
+Consumer Cyclical,108,EXIDEIND,Exide Industries Limited,corporate,41.9,7,0.0597,0.0854,8.00,6.00,1260.53,0.1100,35.80,46.01,385.0000,-5.6,22.6,-0.1,-19.3,yes,1
+Consumer Cyclical,109,GOCOLORS,Go Fashion (India) Limited,corporate,41.5,7,0.1930,0.2270,-10.00,8.00,125.55,0.3700,86.00,,285.0000,-16.0,1.1,-57.5,-57.8,no,1
+Consumer Cyclical,110,NYKAA,FSN E-Commerce Ventures Limited,corporate,41.3,7,0.1530,0.1720,16.00,9.00,490.43,0.8600,366.00,31.86,337.0000,2.9,30.0,27.7,-4.4,yes,3
+Consumer Cyclical,111,SSWL,Steel Strips Wheels Limited,corporate,41.1,7,0.1100,0.1480,1.00,9.00,138.84,0.4600,30.60,44.48,408.0000,62.5,91.3,88.7,-4.6,yes,3
+Consumer Cyclical,112,ABLBL,Aditya Birla Lifestyle Brands Limited,corporate,41.1,5,0.1490,0.1500,,,893.01,2.1400,41.80,21.01,74.0000,-24.5,-28.7,-47.2,-47.6,no,0
+Consumer Cyclical,113,LAOPALA,La Opala RG Limited,corporate,40.7,7,0.1020,0.1420,-12.00,-12.00,66.33,0.0100,18.30,49.16,156.0000,-14.0,-9.6,-32.9,-33.5,no,0
+Consumer Cyclical,114,SPORTKING,Sportking India Limited,corporate,40.3,7,0.1210,0.1320,-8.00,4.00,258.02,0.5300,16.50,57.72,222.0000,4.1,49.9,109.9,-11.1,yes,3
+Consumer Cyclical,115,SANSERA,Sansera Engineering Limited,corporate,40.2,7,0.1180,0.1450,27.00,14.00,-125.50,0.1900,71.30,32.44,4119.0000,30.7,80.5,197.2,-9.3,yes,3
+Consumer Cyclical,116,UNITEDPOLY,United Polyfab Gujarat Limited,corporate,40.0,5,0.2110,0.1780,,,11.56,0.8000,41.40,36.99,51.0000,58.0,78.9,14.7,-2.1,yes,3
+Consumer Cyclical,117,RUPA,Rupa & Company Limited,corporate,39.8,7,0.0736,0.0959,13.00,4.00,37.18,0.2400,13.50,61.68,134.0000,-19.4,0.2,-31.1,-31.9,no,1
+Consumer Cyclical,118,GNA,G N A Axles Limited,corporate,39.3,7,0.1220,0.1430,-4.00,-2.00,55.76,0.2200,17.40,54.92,530.0000,-2.9,23.5,75.7,-13.1,yes,2
+Consumer Cyclical,119,ORIENTHOT,Oriental Hotels Limited,corporate,38.5,7,0.0949,0.1210,7.00,8.00,92.79,0.1700,37.60,45.22,144.0000,5.0,45.9,10.1,-4.0,yes,3
+Consumer Cyclical,120,SANDHAR,Sandhar Technologies Limited,corporate,37.8,7,0.1150,0.1230,18.00,8.00,-88.94,0.8600,15.30,53.34,541.0000,-14.4,9.6,-0.0,-27.7,no,1
+Consumer Cyclical,121,JUBLFOOD,Jubilant FoodWorks Limited,corporate,37.6,7,0.2100,0.1480,-14.00,10.00,883.62,2.1400,73.40,24.19,426.0000,-0.2,-3.9,-29.5,-31.6,no,0
+Consumer Cyclical,122,HIMATSEIDE,Himatsingka Seide Limited,corporate,37.4,7,0.0297,0.0880,49.00,-3.00,176.96,1.2300,13.40,65.95,60.0000,-32.6,-33.7,-49.7,-54.2,no,0
+Consumer Cyclical,123,WHIRLPOOL,Whirlpool of India Limited,corporate,37.3,7,0.0771,0.1070,12.00,6.00,34.59,0.0900,37.20,45.98,856.0000,2.4,-2.5,-31.2,-43.6,no,1
+Consumer Cyclical,124,JTEKTINDIA,JTEKT India Limited,corporate,37.2,7,0.1240,0.1590,0.00,9.00,-344.70,0.0900,40.00,25.53,114.0000,-20.5,-15.1,-26.4,-32.5,no,0
+Consumer Cyclical,125,ARVIND,Arvind Limited,corporate,36.9,7,0.1080,0.1470,-1.00,-3.00,344.49,0.4100,31.90,43.19,525.0000,-5.8,32.5,78.7,-13.3,yes,2
+Consumer Cyclical,126,RELAXO,Relaxo Footwears Limited,corporate,36.0,7,0.0833,0.1120,5.00,-1.00,211.13,0.1100,39.90,32.11,297.0000,-25.2,-1.2,-32.6,-34.4,no,0
+Consumer Cyclical,127,PASHUPATI,Pashupati Cotspin Limited,corporate,35.8,7,0.0653,0.0999,36.00,14.00,36.56,0.6000,73.50,26.18,80.0000,-17.5,-27.7,2.4,-28.8,no,1
+Consumer Cyclical,128,TBOTEK,TBO Tek Limited,corporate,35.3,5,0.1740,0.1830,,,-87.54,0.4900,66.60,34.30,1643.0000,12.5,38.4,5.7,-6.9,yes,3
+Consumer Cyclical,129,DIVGIITTS,Divgi TorqTransfer Systems Limited,corporate,34.6,7,0.0759,0.1020,-3.00,9.00,-3.23,0.0000,47.60,24.69,946.0000,3.0,41.9,55.0,-24.8,yes,3
+Consumer Cyclical,130,PARKHOTELS,Apeejay Surrendra Park Hotels Limited,corporate,34.0,7,0.0509,0.0943,14.00,11.00,-113.44,0.2800,34.50,52.97,103.0000,-21.5,-10.8,-31.7,-31.3,no,0
+Consumer Cyclical,131,ARVINDFASN,Arvind Fashions Limited,corporate,32.2,7,0.1410,0.1960,-22.00,-1.00,295.36,1.4200,40.70,17.14,404.0000,-16.7,-17.7,-23.9,-29.1,no,0
+Consumer Cyclical,132,AMBER,Amber Enterprises India Limited,corporate,31.5,7,0.0599,0.1030,44.00,17.00,-1054.66,0.6200,114.00,21.29,6620.0000,-14.6,-7.4,-20.2,-24.8,no,0
+Consumer Cyclical,133,LANDMARK,Landmark Cars Limited,corporate,31.4,7,0.0683,0.0924,-7.00,18.00,202.57,1.5000,40.10,42.05,462.0000,-8.6,6.9,-22.0,-31.1,yes,1
+Consumer Cyclical,134,EMIL,Electronics Mart India Limited,corporate,29.8,7,0.0624,0.0817,-7.00,10.00,309.52,1.2300,36.50,28.29,185.0000,36.8,79.8,26.9,-14.6,yes,3
+Consumer Cyclical,135,JBMA,JBM Auto Limited,corporate,29.0,7,0.1570,0.1510,4.00,13.00,-361.92,1.9700,56.20,21.90,544.0000,-21.7,-14.2,-17.7,-26.4,no,0
+Consumer Cyclical,136,VTL,Vardhman Textiles Limited,corporate,28.8,7,0.0686,0.0855,-1.00,-1.00,-629.82,0.1800,17.80,59.40,536.0000,-19.2,-5.2,30.4,-22.0,no,1
+Consumer Cyclical,137,BATAINDIA,Bata India Limited,corporate,27.4,7,0.1060,0.1270,-19.00,1.00,529.07,0.8700,45.50,17.68,621.0000,-6.2,-12.7,-44.2,-45.1,no,0
+Consumer Cyclical,138,BALKRISIND,Balkrishna Industries Limited,corporate,26.8,7,0.0966,0.1120,-1.00,3.00,-753.97,0.3800,27.50,34.89,2031.0000,-7.8,-10.6,-9.7,-26.5,no,0
+Consumer Cyclical,139,PRECAM,Precision Camshafts Limited,corporate,26.5,7,0.0303,0.0728,-25.00,-3.00,42.07,0.0600,34.20,52.31,112.0000,-22.0,-22.4,-41.0,-41.6,no,0
+Consumer Cyclical,140,VOLTAS,Voltas Limited,corporate,25.5,7,0.0610,0.0904,-12.00,11.00,-61.77,0.1600,73.70,12.26,1058.0000,-24.5,-24.4,-25.3,-34.0,no,0
+Consumer Cyclical,141,STYLEBAAZA,Baazar Style Retail Limited,corporate,25.0,7,0.0219,0.0757,18.00,33.00,-22.62,2.2100,106.00,24.10,396.0000,25.6,28.0,17.6,-14.6,yes,3
+Consumer Cyclical,142,ICIL,Indo Count Industries Limited,corporate,24.1,7,0.0552,0.0819,-15.00,4.00,370.57,0.5700,58.80,37.40,448.0000,10.2,82.6,63.9,-7.1,yes,3
+Consumer Cyclical,143,JINDWORLD,Jindal Worldwide Limited,corporate,22.3,7,0.0779,0.0863,-21.00,1.00,192.06,0.6500,49.80,15.23,41.0000,38.3,71.6,12.4,-29.4,yes,3
+Consumer Cyclical,144,ASAHIINDIA,Asahi India Glass Limited,corporate,22.3,7,0.1030,0.1150,-4.00,6.00,-164.57,0.5600,53.50,17.47,930.0000,2.0,13.7,4.7,-11.7,yes,3
+Consumer Cyclical,145,MUNJALAU,Munjal Auto Industries Limited,corporate,21.8,7,0.0373,0.0977,-3.00,-3.00,-28.66,0.9500,20.20,44.75,104.0000,-1.0,31.9,7.5,-14.5,yes,2
+Consumer Cyclical,146,UFLEX,Uflex Limited,corporate,21.3,7,0.0427,0.0703,-13.00,5.00,-1057.04,1.2500,6.56,59.18,624.0000,39.0,64.3,13.0,-11.8,yes,3
+Consumer Cyclical,147,ORICONENT,Oricon Enterprises Limited,corporate,20.0,7,0.0117,0.0164,-54.00,-48.00,-23.74,0.0000,49.30,53.87,52.0000,-11.3,-24.6,-6.8,-25.9,no,0
+Consumer Cyclical,148,GOKEX,Gokaldas Exports Limited,corporate,19.3,7,0.0309,0.0765,2.00,7.00,-176.54,0.5900,48.00,37.10,701.0000,-20.2,1.7,-13.2,-29.3,no,1
+Consumer Cyclical,149,MHRIL,Mahindra Holidays & Resorts India Limited,corporate,18.3,7,0.0990,0.0812,-53.00,7.00,110.14,4.9200,82.40,17.43,199.0000,-15.6,-25.2,-43.9,-43.9,no,0
+Consumer Cyclical,150,RICOAUTO,Rico Auto Industries Limited,corporate,18.1,7,0.0769,0.0915,-7.00,-1.00,29.62,0.9300,43.50,55.77,115.0000,-10.4,-2.4,27.8,-27.2,no,1
+Consumer Cyclical,151,AYMSYNTEX,AYM Syntex Limited,corporate,14.9,7,0.0113,0.0537,-5.00,-2.00,28.54,0.3200,86.70,45.29,273.0000,14.5,45.0,48.2,-13.7,yes,3
+Consumer Cyclical,152,STANLEY,Stanley Lifestyles Limited,corporate,13.7,7,0.0180,0.0555,7.00,-5.00,29.60,0.6600,105.00,48.46,128.0000,-20.1,-6.7,-57.3,-56.8,no,0
+Consumer Cyclical,153,SANATHAN,Sanathan Textiles Limited,corporate,10.8,7,0.0378,0.0689,6.00,-3.00,-292.05,0.8100,73.80,44.81,553.0000,20.2,26.9,5.8,-0.0,yes,3
+Consumer Defensive,1,CRIZAC,Crizac Limited,corporate,85.0,5,0.4030,0.5230,,,127.25,0.0000,12.60,38.29,154.0000,-18.2,-26.4,-40.9,-49.1,no,0
+Consumer Defensive,2,GILLETTE,Gillette India Limited,corporate,81.7,5,0.6650,0.9070,,,563.36,0.0000,34.20,38.01,7071.5000,-9.0,-7.2,-23.4,-22.8,no,0
+Consumer Defensive,3,BBTC,The Bombay Burmah Trading Corporation Limited,corporate,77.0,5,0.1870,0.3300,,,2185.83,0.2300,7.00,81.87,1230.2000,-17.3,-14.6,-33.8,-40.5,no,0
+Consumer Defensive,4,AVANTIFEED,Avanti Feeds Limited,corporate,75.3,5,0.1830,0.2440,,,423.88,0.0000,18.00,61.76,724.0000,-24.1,-49.9,6.4,-52.8,no,1
+Consumer Defensive,5,GOKULAGRO,Gokul Agro Resources Limited,corporate,72.0,5,0.3000,0.3670,,,219.40,0.4100,14.60,47.85,218.0000,-3.0,4.1,7.4,-18.0,yes,2
+Consumer Defensive,6,GODFRYPHLP,Godfrey Phillips India Limited,corporate,72.0,5,0.2340,0.3020,,,205.97,0.0400,20.90,37.75,1882.0000,-11.6,-10.4,-44.2,-46.1,no,0
+Consumer Defensive,7,ITC,ITC Limited,corporate,70.6,7,0.2930,0.3890,3.00,3.00,16281.42,0.0300,16.60,36.86,265.0000,-6.0,-10.9,-31.9,-35.5,no,0
+Consumer Defensive,8,MARICO,Marico Limited,corporate,69.6,7,0.4280,0.4700,18.00,8.00,1765.00,0.1300,54.20,41.78,793.0000,-7.4,4.3,10.1,-11.7,no,2
+Consumer Defensive,9,NESTLEIND,Nestlé India Limited,corporate,69.5,7,0.7420,0.8530,13.00,11.00,925.89,0.0900,69.40,41.76,1380.0000,-6.6,9.3,13.4,-13.4,no,2
+Consumer Defensive,10,MANORAMA,Manorama Industries Limited,corporate,68.8,7,0.3930,0.3490,99.00,57.00,195.58,0.5200,48.90,46.67,1956.0000,23.2,50.2,30.1,-8.8,yes,3
+Consumer Defensive,11,JYOTHYLAB,Jyothy Labs Limited,corporate,67.3,7,0.1900,0.2460,14.00,6.00,345.25,0.0300,18.70,49.76,194.0000,-6.7,-13.3,-38.9,-40.9,no,0
+Consumer Defensive,12,HINDUNILVR,Hindustan Unilever Limited,corporate,65.8,7,0.3100,0.2840,15.00,2.00,9638.00,0.0300,39.90,34.16,1903.0000,-12.9,-12.3,-24.6,-27.8,no,0
+Consumer Defensive,13,COLPAL,Colgate-Palmolive (India) Limited,corporate,65.2,7,1.5800,1.7900,8.00,5.00,1729.84,0.0100,113.00,34.96,1818.0000,-10.6,-5.2,-17.3,-20.9,no,0
+Consumer Defensive,14,BRITANNIA,Britannia Industries Limited,corporate,64.6,7,0.5350,0.5600,9.00,6.00,2406.03,0.2700,44.40,35.52,4912.0000,-7.5,-12.6,-16.7,-21.0,no,0
+Consumer Defensive,15,UNITDSPR,United Spirits Limited,corporate,64.3,5,0.2140,0.2640,,,1278.00,0.0500,53.80,39.20,1403.7000,-2.3,10.9,4.2,-12.9,no,2
+Consumer Defensive,16,GODREJAGRO,Godrej Agrovet Limited,corporate,63.7,5,0.1980,0.2250,,,984.49,0.3000,21.00,46.22,630.0000,14.3,9.2,-4.3,-6.9,yes,2
+Consumer Defensive,17,EMAMILTD,Emami Limited,corporate,62.8,7,0.2620,0.2810,12.00,2.00,757.22,0.0600,21.50,28.84,379.0000,-13.2,-13.8,-30.6,-32.5,no,0
+Consumer Defensive,18,CUPID,Cupid Limited,corporate,62.1,7,0.2760,0.3390,52.00,31.00,21.43,0.1300,346.00,43.41,351.0000,62.3,280.6,608.2,-3.9,yes,3
+Consumer Defensive,19,BAJAJCON,Bajaj Consumer Care Limited,corporate,61.5,7,0.2470,0.3000,11.00,5.00,163.44,0.0200,29.80,41.80,480.0000,-14.8,19.6,89.2,-25.0,yes,2
+Consumer Defensive,20,GLOBAL,Global Education Limited,corporate,61.3,7,0.2200,0.2920,3.00,13.00,7.76,0.0000,27.90,42.35,143.0000,38.2,39.1,132.3,-3.0,yes,3
+Consumer Defensive,21,GANESHCP,Ganesh Consumer Products Limited,corporate,60.2,7,0.1420,0.1930,16.00,13.00,35.76,0.0700,14.40,63.32,162.0000,-15.3,-18.4,-46.5,-46.3,no,0
+Consumer Defensive,22,SKMEGGPROD,SKM Egg Products Export (India) Limited,corporate,59.2,7,0.2970,0.3070,11.00,5.00,38.41,0.3600,10.10,66.51,211.0000,-40.6,20.9,23.2,-42.0,no,2
+Consumer Defensive,23,HONASA,Honasa Consumer Limited,corporate,57.5,7,0.1570,0.1920,59.00,18.00,133.91,0.1000,60.60,39.33,452.0000,-0.5,37.1,66.4,-6.2,yes,2
+Consumer Defensive,24,CCL,CCL Products (India) Limited,corporate,57.1,7,0.1800,0.1580,18.00,18.00,788.49,0.5600,33.00,35.78,1093.0000,-13.3,-2.7,28.9,-13.3,no,1
+Consumer Defensive,25,VINCOFE,Vintage Coffee and Beverages Limited,corporate,56.4,7,0.1660,0.1820,129.00,107.00,-142.26,0.2200,32.30,34.53,177.0000,7.8,24.7,25.4,-7.9,yes,3
+Consumer Defensive,26,DODLA,Dodla Dairy Limited,corporate,56.0,5,0.1640,0.1670,,,132.87,0.0300,24.40,42.97,1014.1000,-8.9,-4.5,-23.6,-24.8,no,0
+Consumer Defensive,27,VSTIND,VST Industries Limited,corporate,55.5,7,0.2490,0.3440,-4.00,4.00,175.86,0.0000,55.70,31.44,203.0000,-15.5,-7.0,-18.1,-21.6,no,0
+Consumer Defensive,28,GMBREW,G.M. Breweries Limited,corporate,54.5,7,0.1250,0.1800,10.00,8.00,-141.14,0.0000,11.50,62.12,875.0000,-4.3,-9.3,-6.3,-30.2,no,0
+Consumer Defensive,29,RADICO,Radico Khaitan Limited,corporate,53.3,5,0.2030,0.2420,,,498.04,0.1500,86.20,42.78,4550.0000,12.6,62.5,52.2,-3.8,yes,3
+Consumer Defensive,30,VADILALIND,Vadilal Industries Limited,corporate,53.3,5,0.1960,0.2200,,,46.51,0.2700,23.70,39.43,7153.5000,6.5,62.6,36.8,-8.5,yes,3
+Consumer Defensive,31,DABUR,Dabur India Limited,corporate,51.8,7,0.1700,0.2030,3.00,3.00,2158.48,0.1100,33.80,26.56,390.0000,-12.5,-10.5,-21.7,-27.7,no,0
+Consumer Defensive,32,TATACONSUM,Tata Consumer Products Limited,corporate,50.4,7,0.0735,0.0924,17.00,18.00,1973.28,0.1300,57.60,30.90,999.0000,-12.3,-11.0,-13.1,-23.6,no,0
+Consumer Defensive,33,ADFFOODS,ADF Foods Limited,corporate,50.0,5,0.1770,0.2180,,,-25.20,0.1000,32.00,35.56,283.5500,-8.9,50.5,40.7,-11.1,yes,2
+Consumer Defensive,34,REGAAL,Regaal Resources Limited,corporate,49.7,7,0.1650,0.1200,53.00,32.00,-245.53,1.2600,14.30,65.13,90.0000,5.5,9.0,-5.1,-14.3,yes,2
+Consumer Defensive,35,PICCADIL,Piccadily Agro Industries Limited,corporate,49.7,7,0.1740,0.1800,78.00,19.00,-75.13,0.5900,40.30,32.88,598.0000,-19.9,2.6,-11.9,-26.8,no,1
+Consumer Defensive,36,PATANJALI,Patanjali Foods Limited,corporate,47.4,7,0.1600,0.1210,30.00,8.00,-1306.65,0.2100,18.40,46.30,366.0000,-11.0,-20.9,-38.1,-40.1,no,0
+Consumer Defensive,37,GODREJCP,Godrej Consumer Products Limited,corporate,47.1,7,0.1610,0.1880,0.00,7.00,1918.94,0.3500,42.30,24.82,871.0000,-19.6,-19.1,-22.1,-31.3,no,0
+Consumer Defensive,38,BIKAJI,Bikaji Foods International Limited,corporate,47.0,5,0.1750,0.1980,,,125.68,0.1900,45.30,28.41,475.0000,-25.8,-26.0,-35.4,-37.9,no,0
+Consumer Defensive,39,BCLIND,BCL Industries Limited,corporate,46.6,7,0.1340,0.1390,4.00,5.00,260.19,0.6300,7.56,66.49,30.0000,-20.0,-5.8,-24.3,-25.4,no,0
+Consumer Defensive,40,PARAGMILK,Parag Milk Foods Limited,corporate,45.8,7,0.1210,0.1340,31.00,9.00,40.23,0.4800,28.20,53.27,305.0000,32.0,43.6,6.7,-20.4,yes,3
+Consumer Defensive,41,BECTORFOOD,Mrs. Bectors Food Specialities Limited,corporate,44.4,7,0.1140,0.1410,16.00,15.00,3.45,0.1500,43.10,23.42,212.0000,24.7,10.1,-17.5,-24.4,yes,2
+Consumer Defensive,42,HERITGFOOD,Heritage Foods Limited,corporate,44.1,7,0.1260,0.1480,25.00,11.00,-145.21,0.3300,28.80,45.26,418.0000,17.7,16.8,-20.9,-20.6,yes,2
+Consumer Defensive,43,UGARSUGAR,The Ugar Sugar Works Limited,corporate,41.8,7,0.6020,0.2730,-49.00,-6.00,19.78,1.3000,9.54,44.94,58.0000,47.7,50.2,36.2,-8.6,yes,3
+Consumer Defensive,44,ABDL,Allied Blenders and Distillers Limited,corporate,40.3,7,0.1430,0.1840,279.00,7.00,12.52,0.6900,90.10,35.58,757.0000,13.7,42.8,35.0,-2.2,yes,3
+Consumer Defensive,45,ALLTIME,All Time Plastics Limited,corporate,39.7,7,0.0896,0.1150,11.00,11.00,-46.28,0.1400,32.40,51.83,201.0000,-22.6,-15.1,-33.0,-41.4,no,0
+Consumer Defensive,46,APEX,Apex Frozen Foods Limited,corporate,37.8,7,0.0760,0.1040,3.00,-5.00,89.14,0.0100,21.40,57.09,344.0000,-17.0,-21.1,48.6,-33.5,no,1
+Consumer Defensive,47,MAGADSUGAR,Magadh Sugar & Energy Limited,corporate,37.3,7,0.0739,0.0775,8.00,9.00,62.84,0.7900,16.60,65.31,594.0000,17.9,24.8,7.0,-3.6,yes,3
+Consumer Defensive,48,DMART,Avenue Supermarts Limited,corporate,37.2,7,0.1290,0.1720,8.00,17.00,-646.61,0.1600,70.80,23.41,3402.0000,-14.3,-24.5,-20.1,-27.5,no,0
+Consumer Defensive,49,GAEL,Gujarat Ambuja Exports Limited,corporate,35.8,7,0.0972,0.1250,-3.00,5.00,-154.77,0.1300,19.00,54.21,176.0000,15.3,11.9,68.4,-5.4,yes,3
+Consumer Defensive,50,MAWANASUG,Mawana Sugars Limited,corporate,34.8,7,0.0809,0.0835,31.00,2.00,40.68,0.8000,20.20,68.59,182.0000,54.7,89.0,106.3,0.0,yes,3
+Consumer Defensive,51,HATSUN,Hatsun Agro Product Limited,corporate,34.7,5,0.1670,0.1290,,,1117.98,1.1000,72.90,36.12,1121.5000,21.1,25.5,30.8,-11.3,yes,3
+Consumer Defensive,52,UTTAMSUGAR,Uttam Sugar Mills Limited,corporate,33.2,7,0.1200,0.1140,-7.00,1.00,212.68,0.8200,16.20,69.10,394.0000,51.6,44.7,37.1,0.0,yes,3
+Consumer Defensive,53,DALMIASUG,Dalmia Bharat Sugar and Industries Limited,corporate,31.1,7,0.0730,0.0818,-2.00,4.00,95.05,0.5600,19.30,64.80,485.0000,32.9,28.5,35.3,-4.8,yes,3
+Consumer Defensive,54,GRMOVER,GRM Overseas Limited,corporate,27.8,7,0.1420,0.1400,0.00,-3.00,-55.35,0.6100,24.60,38.46,94.0000,-4.8,-46.5,-32.1,-47.7,no,0
+Consumer Defensive,55,ZYDUSWELL,Zydus Wellness Limited,corporate,27.7,7,0.0398,0.0491,-11.00,32.00,124.70,0.5500,71.80,44.11,511.0000,-14.3,-4.7,8.2,-18.2,yes,1
+Consumer Defensive,56,TRIVENI,Triveni Engineering & Industries Limited,corporate,25.2,7,0.0868,0.0902,-18.00,4.00,5.03,0.6500,21.40,49.54,256.0000,-47.1,-35.0,-28.1,-47.6,no,0
+Consumer Defensive,57,DHAMPURSUG,Dhampur Sugar Mills Limited,corporate,24.8,7,0.0547,0.0643,-26.00,-7.00,213.50,0.7500,18.50,68.41,206.0000,35.7,41.8,41.5,0.0,yes,3
+Consumer Defensive,58,AVADHSUGAR,Avadh Sugar & Energy Limited,corporate,18.7,7,0.0563,0.0683,-13.00,-1.00,48.76,1.2500,29.70,56.33,990.0000,85.9,111.9,131.3,0.0,yes,3
+Consumer Defensive,59,GOPAL,Gopal Snacks Limited,corporate,17.6,7,0.0472,0.1170,-43.00,3.00,-106.27,0.3200,57.20,9.33,252.0000,-3.7,-3.8,-25.6,-29.7,no,0
+Consumer Defensive,60,SULA,Sula Vineyards Limited,corporate,16.3,7,0.0461,0.0755,-58.00,-2.00,68.54,0.5700,43.20,44.48,140.0000,-11.2,-17.8,-47.4,-47.8,no,0
+Consumer Defensive,61,DBOL,Dhampur Bio Organics Limited,corporate,16.1,7,0.0261,0.0498,-38.00,-5.00,175.51,1.0300,37.90,66.67,145.0000,24.1,22.6,80.8,0.0,yes,3
+Energy,1,BPCL,Bharat Petroleum Corporation Limited,corporate,76.2,5,0.2880,0.2560,,,31344.17,0.5400,8.01,89.84,291.0000,-6.9,-3.0,-11.7,-26.8,no,0
+Energy,2,CASTROLIND,Castrol India Limited,corporate,72.7,7,0.4590,0.6030,6.00,6.00,992.81,0.0300,17.80,38.21,198.0000,9.1,12.2,3.1,-3.9,yes,3
+Energy,3,IOC,Indian Oil Corporation Limited,corporate,71.5,5,0.2050,0.1870,,,47779.35,0.6000,5.28,84.25,128.0000,-7.8,-10.5,-15.1,-31.8,no,0
+Energy,4,DEEPINDS,Deep Industries Limited,corporate,71.1,7,0.1920,0.1650,58.00,33.00,33.64,0.1000,11.90,68.86,765.0000,61.4,62.8,56.9,-8.5,yes,3
+Energy,5,CHENNPETRO,Chennai Petroleum Corporation Limited,corporate,69.0,7,0.3180,0.3490,-5.00,-6.00,2041.90,0.1800,5.20,77.33,1463.0000,35.2,58.9,92.3,-11.5,yes,3
+Energy,6,COALINDIA,Coal India Limited,corporate,67.9,7,0.2820,0.3500,3.00,-7.00,30714.96,0.1200,8.09,75.38,418.0000,-3.3,-4.3,13.6,-13.5,no,1
+Energy,7,REFEX,Refex Industries Limited,corporate,60.6,7,0.1780,0.2270,29.00,8.00,-92.53,0.1500,12.10,52.06,263.0000,-24.6,9.5,-29.3,-32.4,no,1
+Energy,8,PETRONET,Petronet LNG Limited,corporate,60.5,7,0.1830,0.2260,5.00,-10.00,2230.94,0.1100,10.40,66.24,294.0000,4.8,10.6,6.8,-9.5,yes,3
+Energy,9,JINDRILL,Jindal Drilling & Industries Limited,corporate,60.0,7,0.1020,0.1370,7.00,25.00,127.58,0.0500,8.52,70.95,578.0000,-9.0,4.1,-1.9,-16.1,yes,1
+Energy,10,SOUTHWEST,South West Pinnacle Exploration Limited,corporate,58.9,7,0.1750,0.2010,54.00,25.00,-35.09,0.3900,15.40,63.28,205.0000,-15.6,-22.6,44.4,-30.4,no,1
+Energy,11,ASIANENE,Asian Energy Services Limited,corporate,56.9,7,0.1280,0.1630,55.00,65.00,-7.66,0.3200,34.60,42.70,479.0000,27.4,48.8,32.3,-18.6,yes,3
+Energy,12,HINDPETRO,Hindustan Petroleum Corporation Limited,corporate,56.2,5,0.3090,0.2220,,,27779.19,0.8500,42.00,89.22,339.0000,-10.3,-0.9,-22.5,-30.6,no,0
+Energy,13,PANAMAPET,Panama Petrochem Limited,corporate,54.9,7,0.1560,0.1920,-7.00,5.00,-123.70,0.0800,6.31,62.43,497.0000,19.3,89.8,81.1,-8.8,yes,3
+Energy,14,ONGC,Oil and Natural Gas Corporation Limited,corporate,52.2,7,0.1160,0.1420,-10.00,-3.00,58728.86,0.4700,6.41,71.59,225.0000,-10.7,-22.7,-4.6,-26.3,no,0
+Energy,15,GANDHAR,Gandhar Oil Refinery (India) Limited,corporate,46.1,7,0.1050,0.1330,-7.00,5.00,48.01,0.2300,9.82,55.15,304.0000,48.4,122.0,121.4,-0.1,yes,3
+Energy,16,LIKHITHA,Likhitha Infrastructure Limited,corporate,43.4,7,0.0997,0.1370,-13.00,9.00,-11.85,0.0000,27.10,52.73,224.0000,-8.9,-2.8,-5.5,-18.1,yes,0
+Energy,17,ANTELOPUS,Antelopus Selan Energy Limited,corporate,42.8,7,0.0181,0.0345,43.00,33.00,-98.22,0.0100,53.60,61.52,1091.0000,23.4,72.3,95.8,-15.8,yes,3
+Energy,18,RELIANCE,Reliance Industries Limited,corporate,42.4,7,0.0891,0.1030,-2.00,-2.00,69197.00,0.4500,21.10,52.98,1204.0000,-10.7,-11.8,-15.7,-27.2,no,0
+Energy,19,MRPL,Mangalore Refinery and Petrochemicals Limited,corporate,42.1,7,0.1450,0.1800,-9.00,-7.00,1118.93,1.0800,11.00,61.28,173.0000,10.1,1.1,23.6,-16.5,yes,3
+Energy,20,CONFIPET,Confidence Petroleum India Limited,corporate,41.9,7,0.0676,0.0923,6.00,30.00,283.02,0.5400,20.60,61.26,83.0000,10.9,49.5,93.5,-11.2,yes,3
+Energy,21,AEGISLOG,Aegis Logistics Limited,corporate,40.8,5,0.1630,0.1330,,,1206.80,0.6900,39.10,35.33,1421.0000,14.3,127.3,73.2,-6.0,yes,3
+Energy,22,AEGISVOPAK,Aegis Vopak Terminals Limited,corporate,40.7,7,0.1100,0.0756,279.00,30.00,0.56,0.8700,116.00,26.09,280.0000,0.2,49.5,1.7,-11.7,yes,3
+Energy,23,TRUALT,TruAlt Bioenergy Limited,corporate,36.0,7,0.0838,0.1040,31.00,31.00,-806.31,1.0900,24.50,47.31,446.0000,3.8,7.8,-13.8,-17.0,yes,2
+Energy,24,OIL,Oil India Limited,corporate,31.3,7,0.0936,0.1040,-13.00,-1.00,-2487.18,0.3000,11.00,56.87,448.0000,0.5,-7.1,8.9,-14.5,no,2
+Energy,25,GMDCLTD,Gujarat Mineral Development Corporation Limited,corporate,24.8,7,0.0422,0.1080,-35.00,-10.00,-290.31,0.0400,26.80,42.45,478.0000,-18.7,-22.5,-20.2,-36.2,no,0
+Energy,26,HINDOILEXP,Hindustan Oil Exploration Company Limited,corporate,23.5,7,0.0213,0.0349,-22.00,-9.00,2.63,0.0400,90.70,54.48,170.0000,9.6,8.1,4.1,-12.7,yes,3
+Energy,27,ADANIENT,Adani Enterprises Limited,corporate,12.5,7,0.0448,0.0580,13.00,-27.00,-31012.21,1.3200,154.00,22.94,2708.0000,-16.1,25.7,5.9,-16.7,yes,2
+Financial Services,1,SBIFUNDS,SBI Funds Management Limited,bank_nbfc,80.8,5,0.4300,0.5650,,,2459.52,0.0000,34.20,,513.5000,,,,-15.4,no,0
+Financial Services,2,IEX,Indian Energy Exchange Limited,bank_nbfc,80.7,5,0.3940,0.5140,,,417.99,0.0100,18.60,,108.0000,-10.5,-17.6,-21.4,-30.4,no,0
+Financial Services,3,BSE,BSE Limited,bank_nbfc,80.5,5,0.4600,0.6000,,,2588.52,0.0000,48.60,,3372.0000,-12.5,0.8,34.4,-24.4,yes,2
+Financial Services,4,MCX,Multi Commodity Exchange of India Limited,bank_nbfc,79.7,5,0.5630,0.7140,,,2962.38,0.0000,54.80,,3229.0000,15.0,20.3,86.1,-3.4,yes,3
+Financial Services,5,HDFCAMC,HDFC Asset Management Company Limited,bank_nbfc,79.5,5,0.3290,0.4290,,,2505.19,0.0000,34.00,,2341.0000,-13.4,-7.6,-17.0,-18.9,no,0
+Financial Services,6,ICICIAMC,ICICI Prudential Asset Management Company Limited,bank_nbfc,77.6,4,0.8580,1.1500,,,3166.33,,49.40,,2826.0000,-5.9,-10.9,,-15.5,no,0
+Financial Services,7,CRAMC,Canara Robeco Asset Management Company Limited,bank_nbfc,75.5,5,0.3030,0.4010,,,166.21,0.0300,19.40,,223.0000,-15.9,-13.5,,-36.0,no,0
+Financial Services,8,NAM-INDIA,Nippon Life India Asset Management Limited,bank_nbfc,74.2,5,0.3450,0.4380,,,1387.06,0.0200,41.80,,1073.0000,-11.2,17.0,22.3,-15.3,yes,2
+Financial Services,9,GROWW,Billionbrains Garage Ventures Limited,bank_nbfc,73.4,7,0.2880,0.3730,59.00,49.00,-32.68,0.0300,49.80,,196.0000,-4.8,-0.4,,-12.5,yes,0
+Financial Services,10,ABSLAMC,Aditya Birla Sun Life AMC Limited,bank_nbfc,72.7,5,0.2520,0.3220,,,764.44,0.0200,28.40,,985.0000,-12.1,-0.4,17.2,-16.1,yes,1
+Financial Services,11,NUVAMA,Nuvama Wealth Management Limited,bank_nbfc,69.7,7,0.2740,0.1750,347.00,51.00,-3042.21,2.8000,30.80,,1745.0000,-6.0,41.6,28.6,-8.2,yes,2
+Financial Services,12,MUTHOOTFIN,Muthoot Finance Limited,bank_nbfc,68.3,7,0.3090,0.1580,43.00,38.00,-47545.39,4.0200,9.30,,2596.0000,-13.3,-25.9,-17.9,-35.5,no,0
+Financial Services,13,CDSL,Central Depository Services (India) Limited,bank_nbfc,68.1,5,0.2450,0.3200,,,345.92,0.0000,57.30,,1301.0000,-9.9,-0.3,-20.5,-22.3,no,0
+Financial Services,14,JMFINANCIL,JM Financial Limited,bank_nbfc,67.9,7,0.1190,0.1160,39.00,30.00,516.50,1.0900,11.00,,120.0000,-4.2,-9.8,-32.0,-32.1,no,0
+Financial Services,15,ANANDRATHI,Anand Rathi Wealth Limited,bank_nbfc,66.9,5,0.4730,0.5920,,,267.63,0.0500,76.70,,2130.0000,1.2,17.5,44.1,-5.5,yes,3
+Financial Services,16,CGCL,Capri Global Capital Limited,bank_nbfc,65.4,7,0.1650,0.1170,80.00,47.00,-8787.44,3.3500,21.20,,248.0000,-4.4,33.9,31.0,-12.2,yes,2
+Financial Services,17,PRUDENT,Prudent Corporate Advisory Services Limited,bank_nbfc,64.8,5,0.2860,0.3750,,,208.43,0.0400,53.70,,3146.1001,7.4,27.9,21.5,-12.9,yes,3
+Financial Services,18,HOMEFIRST,Home First Finance Company India Limited,bank_nbfc,64.3,7,0.1570,0.1110,33.00,34.00,-1949.33,2.4300,19.70,,1114.0000,-12.4,-1.6,-11.7,-16.3,no,0
+Financial Services,19,ICICIGI,ICICI Lombard General Insurance Company Limited,bank_nbfc,63.2,7,0.1660,0.2190,14.00,15.00,2378.63,0.0000,35.10,,1717.0000,-6.2,-5.5,-7.8,-17.6,no,0
+Financial Services,20,LICI,Life Insurance Corporation of India,bank_nbfc,62.2,7,0.3780,0.3510,16.00,8.00,-27327.26,0.0000,8.32,,398.0000,-10.2,-0.4,-10.8,-13.4,no,0
+Financial Services,21,GODIGIT,Go Digit General Insurance Limited,bank_nbfc,60.7,7,0.1220,0.1310,148.00,19.00,2008.46,0.0800,52.80,,288.0000,-9.2,-12.4,-22.3,-23.6,no,0
+Financial Services,22,CHOICEIN,Choice International Limited,bank_nbfc,60.3,7,0.1610,0.1790,31.00,30.00,-369.23,0.5400,72.00,,742.0000,-10.0,4.8,-11.2,-14.2,no,1
+Financial Services,23,AADHARHFC,Aadhar Housing Finance Limited,bank_nbfc,60.3,7,0.1590,0.1140,25.00,23.00,-2826.63,2.4900,16.90,,442.0000,-15.3,-6.4,-14.5,-21.0,no,0
+Financial Services,24,MASFIN,MAS Financial Services Limited,bank_nbfc,59.2,7,0.1340,0.1130,22.00,26.00,-1878.43,3.4700,12.30,,267.0000,-16.0,-12.7,-11.0,-23.0,no,0
+Financial Services,25,AUBANK,AU Small Finance Bank Limited,bank_nbfc,59.0,7,0.2230,0.1240,23.00,31.00,1020.28,3.5600,216.00,,1009.0000,-4.9,0.8,28.7,-12.6,no,2
+Financial Services,26,SBILIFE,SBI Life Insurance Company Limited,bank_nbfc,55.8,7,0.1370,0.1500,13.00,12.00,34337.67,0.0000,64.60,,1664.0000,-8.5,-12.0,-7.1,-20.0,no,0
+Financial Services,27,HDFCBANK,HDFC Bank Limited,bank_nbfc,55.1,7,0.1360,0.0702,19.00,24.00,106577.63,6.2100,14.00,,720.0000,-12.1,-9.0,-25.9,-28.3,no,0
+Financial Services,28,IDBI,IDBI Bank Limited,bank_nbfc,54.1,7,0.1410,0.0592,38.00,12.00,16434.32,5.4700,9.57,,84.0000,-5.6,10.7,-12.3,-29.6,no,1
+Financial Services,29,PNBGILTS,PNB Gilts Ltd.,bank_nbfc,52.5,7,0.1290,0.0944,60.00,11.00,-197.87,3.7000,13.60,,73.0000,-17.0,0.4,-24.6,-25.0,no,1
+Financial Services,30,KARURVYSYA,The Karur Vysya Bank Limited,bank_nbfc,51.9,7,0.1910,0.0762,31.00,19.00,-706.09,8.3800,12.30,,340.0000,18.3,26.4,56.9,-0.7,yes,3
+Financial Services,31,MOTILALOFS,Motilal Oswal Financial Services Limited,bank_nbfc,51.6,7,0.1550,0.1270,17.00,21.00,-6159.71,1.6500,32.40,,1054.0000,7.2,36.9,4.1,-4.2,yes,3
+Financial Services,32,IREDA,Indian Renewable Energy Development Agency Limited,bank_nbfc,51.5,7,0.1560,0.0869,29.00,34.00,-14492.01,5.6500,15.40,,109.0000,-12.1,-13.0,-28.1,-30.6,no,0
+Financial Services,33,ICICIBANK,ICICI Bank Limited,bank_nbfc,51.5,7,0.1590,0.0718,16.00,16.00,63595.42,5.5500,17.30,,1362.0000,-3.4,0.7,-1.4,-7.6,yes,1
+Financial Services,34,CANFINHOME,Can Fin Homes Limited,bank_nbfc,51.3,7,0.1970,0.0914,20.00,15.00,-2986.86,6.0900,8.50,,735.0000,-16.6,-10.4,-5.0,-20.5,no,0
+Financial Services,35,AAVAS,Aavas Financiers Limited,bank_nbfc,50.9,7,0.1390,0.0991,15.00,19.00,-1419.22,3.2900,19.60,,1214.0000,-17.3,-6.7,-26.1,-31.0,no,0
+Financial Services,36,PFC,Power Finance Corporation Limited,bank_nbfc,50.5,7,0.2070,0.0971,20.00,14.00,-4841.62,7.0000,4.35,,348.0000,-15.6,-20.3,-11.9,-28.2,no,0
+Financial Services,37,UTIAMC,UTI Asset Management Company Limited,bank_nbfc,50.5,7,0.1030,0.1560,14.00,11.00,338.32,0.0300,21.40,,874.0000,-10.9,-4.8,-33.4,-34.8,no,0
+Financial Services,38,SHRIRAMFIN,Shriram Finance Limited,bank_nbfc,50.0,7,0.1640,0.1150,19.00,17.00,-13477.67,3.8000,20.60,,951.0000,-7.6,-6.1,41.1,-17.8,no,1
+Financial Services,39,FEDFINA,Fedbank Financial Services Limited,bank_nbfc,49.7,7,0.1260,0.0906,22.00,24.00,-1694.17,4.6700,14.80,,157.0000,-3.1,7.6,-6.5,-14.9,yes,1
+Financial Services,40,CHOLAFIN,Cholamandalam Investment and Finance Company Limited,bank_nbfc,49.4,7,0.1940,0.0971,25.00,34.00,-30285.91,6.9300,23.80,,1567.0000,-10.3,5.4,-3.5,-18.1,no,1
+Financial Services,41,ANGELONE,Angel One Limited,bank_nbfc,49.4,7,0.1560,0.1480,5.00,19.00,-4222.58,1.3000,27.50,,312.0000,-8.8,8.4,32.0,-14.3,yes,2
+Financial Services,42,ABCAPITAL,Aditya Birla Capital Limited,bank_nbfc,49.0,7,0.1200,0.0872,180.00,329.00,-36937.67,5.2200,26.20,,383.0000,-4.0,13.6,28.1,-9.8,yes,2
+Financial Services,43,POLICYBZR,PB Fintech Limited,bank_nbfc,48.7,7,0.0975,0.1030,32.00,16.00,-38.41,0.0500,65.90,,1068.0000,-31.2,-25.8,-37.3,-44.9,no,0
+Financial Services,44,SURYODAY,Suryoday Small Finance Bank Limited,bank_nbfc,48.1,7,0.0758,0.0733,25.00,22.00,576.74,8.2400,8.10,,146.0000,-21.6,9.5,-0.4,-25.1,no,1
+Financial Services,45,BAJFINANCE,Bajaj Finance Limited,bank_nbfc,47.8,7,0.1820,0.1090,17.00,26.00,-66750.90,3.8200,29.80,,964.0000,-4.2,8.0,-6.4,-16.8,no,1
+Financial Services,46,SBIN,State Bank of India,bank_nbfc,46.7,7,0.1540,0.0613,17.00,13.00,29734.43,11.1000,10.50,,956.0000,-6.9,-9.5,9.0,-21.6,no,1
+Financial Services,47,SBICARD,SBI Cards and Payment Services Limited,bank_nbfc,45.9,7,0.1470,0.1010,-1.00,13.00,459.39,2.8000,23.90,,574.0000,-11.7,-15.9,-38.5,-39.6,no,0
+Financial Services,48,KOTAKBANK,Kotak Mahindra Bank Limited,bank_nbfc,45.6,7,0.1140,0.0698,9.00,18.00,40668.54,3.6500,21.80,,444.0000,17.1,19.2,3.0,-0.4,yes,3
+Financial Services,49,PNBHOUSING,PNB Housing Finance Limited,bank_nbfc,45.1,7,0.1270,0.0940,30.00,9.00,-9016.61,3.7000,13.80,,1204.0000,10.5,43.0,41.9,0.0,yes,3
+Financial Services,50,HDFCLIFE,HDFC Life Insurance Company Limited,bank_nbfc,44.8,7,0.1130,0.1030,12.00,12.00,22337.97,0.1600,61.60,,551.0000,0.4,-9.6,-25.1,-29.0,no,1
+Financial Services,51,NIVABUPA,Niva Bupa Health Insurance Company Limited,bank_nbfc,44.5,6,0.0346,0.0315,127.00,33.00,856.23,,82.70,,77.0000,-8.1,6.6,2.6,-10.4,no,2
+Financial Services,52,BAJAJHFL,Bajaj Housing Finance Limited,bank_nbfc,44.1,7,0.1210,0.0885,27.00,25.00,-19942.80,4.6000,25.50,,86.0000,-6.1,-3.6,-24.6,-25.9,no,0
+Financial Services,53,MUTHOOTMF,Muthoot Microfin Limited,bank_nbfc,43.6,7,0.0622,0.0931,1.00,18.00,-591.18,3.4000,12.00,,174.0000,-29.0,-2.9,0.7,-33.7,no,1
+Financial Services,54,BAJAJFINSV,Bajaj Finserv Ltd.,bank_nbfc,43.0,7,0.1320,0.1060,25.00,22.00,-56749.59,5.5200,27.50,,1721.0000,-6.7,-2.4,-13.6,-19.8,no,0
+Financial Services,55,EDELWEISS,Edelweiss Financial Services Limited,bank_nbfc,42.7,7,0.1420,0.1410,-43.00,-35.00,827.05,4.0200,20.20,,133.0000,11.1,14.9,20.8,-8.0,yes,3
+Financial Services,56,JIOFIN,Jio Financial Services Limited,bank_nbfc,42.3,7,0.0119,0.0186,179.00,177.00,-15544.10,0.1600,69.50,,221.0000,-9.1,-9.7,-30.4,-31.9,no,0
+Financial Services,57,ICICIPRULI,ICICI Life Insurance Limited,bank_nbfc,41.4,7,0.1260,0.1010,25.00,9.00,-5477.80,0.1900,40.70,,448.0000,-8.5,-15.3,-22.0,-32.8,no,0
+Financial Services,58,STARHEALTH,Star Health and Allied Insurance Company Limited,bank_nbfc,41.3,7,0.0761,0.0969,-3.00,14.00,1795.34,0.0600,39.10,,549.0000,-6.9,18.1,15.9,-8.9,yes,2
+Financial Services,59,M&MFIN,Mahindra & Mahindra Financial Services Limited,bank_nbfc,40.7,7,0.1230,0.0872,12.00,19.00,-13188.45,4.8200,13.50,,318.0000,-0.2,11.7,16.7,-21.3,no,2
+Financial Services,60,UJJIVANSFB,Ujjivan Small Finance Bank Limited,bank_nbfc,39.8,7,0.1080,0.0773,-14.00,19.00,1659.62,7.2500,14.10,,65.0000,-1.7,6.2,31.4,-11.6,yes,2
+Financial Services,61,AXISBANK,Axis Bank Limited,bank_nbfc,39.7,7,0.1310,0.0624,37.00,14.00,-10846.71,7.4700,14.20,,1286.0000,-4.8,-7.2,5.6,-10.5,no,1
+Financial Services,62,UNIONBANK,Union Bank of India,bank_nbfc,38.1,7,0.1570,0.0630,30.00,9.00,-39022.13,9.7400,6.36,,173.0000,-0.3,-5.1,25.2,-13.4,no,1
+Financial Services,63,HDBFS,HDB Financial Services Limited,bank_nbfc,37.7,7,0.1470,0.0979,9.00,14.00,-8749.17,5.5200,23.30,,549.0000,-21.0,-4.1,-20.1,-23.7,no,0
+Financial Services,64,CANHLIFE,Canara HSBC Life Insurance Company Limited,bank_nbfc,37.5,7,0.0811,0.0835,12.00,11.00,3523.13,0.1500,96.90,,134.0000,-6.7,-5.4,,-13.0,no,0
+Financial Services,65,TATACAP,Tata Capital Limited,bank_nbfc,37.1,7,0.1240,0.0858,12.00,31.00,-38960.01,5.1500,25.60,,320.0000,-7.4,2.5,-0.3,-14.0,no,1
+Financial Services,66,CHOLAHLDNG,Cholamandalam Financial Holdings Limited,bank_nbfc,35.3,7,0.1750,0.0975,7.00,2.00,-30392.98,13.6000,9.90,,1381.0000,-11.6,-10.3,-23.7,-30.4,no,0
+Financial Services,67,GICHSGFIN,GIC Housing Finance Limited,bank_nbfc,34.2,7,0.0761,0.0772,-10.00,-1.00,-325.40,4.3300,4.51,,131.0000,-11.3,-9.2,-21.4,-24.7,no,0
+Financial Services,68,TATAINVEST,Tata Investment Corporation Limited,bank_nbfc,33.4,7,0.0144,0.0157,13.00,14.00,279.06,0.0000,72.90,,616.0000,-8.2,-13.5,-37.8,-40.4,no,0
+Financial Services,69,MANAPPURAM,Manappuram Finance Limited,bank_nbfc,33.3,7,0.0697,0.0825,6.00,17.00,-20438.06,3.6000,21.30,,328.0000,-1.7,21.1,13.2,-13.3,yes,2
+Financial Services,70,IDFCFIRSTB,IDFC First Bank Limited,bank_nbfc,33.2,7,0.0376,0.0598,-12.00,21.00,6039.24,7.2900,29.50,,79.0000,0.8,23.2,8.4,-9.3,yes,3
+Financial Services,71,POONAWALLA,Poonawalla Fincorp Limited,bank_nbfc,32.0,7,0.0586,0.0751,-2.00,46.00,-21892.61,4.3100,35.70,,441.0000,-6.5,7.3,-17.0,-19.1,no,1
+Financial Services,72,RBLBANK,RBL Bank Limited,bank_nbfc,31.2,7,0.0543,0.0581,-2.00,14.00,7343.59,3.9200,49.70,,385.0000,3.8,24.1,35.3,-8.6,yes,3
+Financial Services,73,IFCI,IFCI Limited,bank_nbfc,30.6,7,0.0197,0.0490,28.00,6.00,220.68,0.3900,106.00,,68.0000,-6.3,23.2,23.1,-31.9,yes,2
+Financial Services,74,BANDHANBNK,Bandhan Bank Limited,bank_nbfc,27.3,7,0.0488,0.0641,-18.00,11.00,613.91,7.0600,20.50,,173.0000,-18.0,2.2,1.2,-21.4,no,2
+Financial Services,75,EQUITASBNK,Equitas Small Finance Bank Limited,bank_nbfc,26.2,7,0.0168,0.0643,-44.00,18.00,-3509.00,8.5400,15.20,,69.0000,-16.6,6.2,19.7,-19.7,no,2
+Financial Services,76,IRFC,Indian Railway Finance Corporation Limited,bank_nbfc,23.8,7,0.1280,0.0564,3.00,5.00,-27039.81,7.6900,14.50,,80.0000,-11.0,-20.2,-35.9,-40.3,no,0
+Financial Services,77,MFSL,Max Financial Services Limited,bank_nbfc,23.8,7,0.0152,0.0287,-89.00,-24.00,11228.26,0.3500,422.00,,1300.0000,-17.3,-19.0,-17.1,-28.7,no,0
+Financial Services,78,INDUSINDBK,IndusInd Bank Limited,bank_nbfc,16.6,7,0.0136,0.0568,-50.00,8.00,300.98,6.7300,51.60,,888.0000,-13.1,6.0,14.2,-19.0,no,2
+Healthcare,1,PGHL,Procter & Gamble Health Limited,corporate,89.8,5,1.1500,1.5700,,,322.28,0.0000,28.70,38.91,5199.5000,-24.0,5.7,-11.5,-24.0,no,1
+Healthcare,2,ABBOTINDIA,Abbott India Limited,corporate,87.4,5,0.3440,0.4480,,,1278.32,0.0400,33.80,34.97,26135.0000,-4.4,2.2,-12.3,-13.1,no,1
+Healthcare,3,GLAXO,GlaxoSmithKline Pharmaceuticals Limited,corporate,85.5,5,0.4560,0.6140,,,848.02,0.0100,40.70,39.41,2530.0000,1.7,6.4,-6.6,-19.4,yes,2
+Healthcare,4,LUPIN,Lupin Limited,corporate,83.4,5,0.2870,0.2990,,,5279.65,0.2900,15.00,53.17,1983.0000,-20.7,-15.4,-0.7,-22.7,no,0
+Healthcare,5,INDRAMEDCO,Indraprastha Medical Corporation Limited,corporate,82.8,5,0.2740,0.3580,,,107.79,0.0500,16.10,47.62,325.0000,-11.9,-22.5,-41.9,-47.1,no,0
+Healthcare,6,JSLL,Jeena Sikho Lifecare Limited,corporate,78.3,5,0.6130,0.6440,,,219.70,0.2700,20.60,36.84,390.0000,-31.0,-40.8,-49.2,-50.7,no,0
+Healthcare,7,NATCOPHARM,NATCO Pharma Limited,corporate,77.2,5,0.1710,0.1740,,,1377.20,0.0800,13.50,74.30,784.0000,-18.3,-26.2,-5.1,-34.1,no,0
+Healthcare,8,CAPLIPOINT,Caplin Point Laboratories Limited,corporate,75.5,5,0.2090,0.2420,,,275.11,0.0700,27.00,38.74,2353.0000,-11.0,40.6,18.1,-17.6,yes,2
+Healthcare,9,ALKEM,Alkem Laboratories Limited,corporate,75.3,5,0.1890,0.2120,,,1345.77,0.1500,27.50,41.64,5222.0000,-6.4,-2.2,-3.7,-10.2,no,0
+Healthcare,10,IKS,Inventurus Knowledge Solutions Limited,corporate,73.0,5,0.3140,0.3150,,,612.95,0.2700,39.20,44.19,1743.0000,-8.8,13.3,11.9,-11.5,yes,2
+Healthcare,11,THYROCARE,Thyrocare Technologies Limited,corporate,72.6,5,0.2840,0.3540,,,192.36,0.0900,44.00,43.89,493.0000,-5.9,29.5,23.2,-21.7,yes,2
+Healthcare,12,ANTHEM,Anthem Biosciences Limited,corporate,71.9,5,0.2230,0.3040,,,633.32,0.0200,82.70,39.60,833.0000,13.6,17.0,8.9,-11.0,yes,3
+Healthcare,13,AJANTPHARM,Ajanta Pharma Limited,corporate,71.3,7,0.2710,0.3450,20.00,12.00,164.03,0.0600,36.80,42.00,3342.0000,-0.1,17.5,42.3,-9.3,yes,2
+Healthcare,14,SUPRIYA,Supriya Lifescience Limited,corporate,70.0,5,0.1910,0.2520,,,33.53,0.0000,35.70,39.47,872.7500,-1.8,34.1,17.9,-18.8,yes,2
+Healthcare,15,JAGSNPHARM,Jagsonpal Pharmaceuticals Limited,corporate,68.7,5,0.1730,0.2270,,,46.66,0.0300,31.40,34.02,221.0000,1.5,17.7,5.8,-7.6,yes,3
+Healthcare,16,LALPATHLAB,Dr. Lal PathLabs Limited,corporate,67.9,5,0.2230,0.2800,,,462.23,0.0800,57.00,43.78,1898.0000,11.6,41.5,21.7,-3.1,yes,3
+Healthcare,17,MARKSANS,Marksans Pharma Limited,corporate,67.7,5,0.1520,0.1880,,,327.60,0.1100,27.90,39.38,313.0000,15.5,77.7,75.9,-10.2,yes,3
+Healthcare,18,MEDIASSIST,Medi Assist Healthcare Services Limited,corporate,66.5,7,0.1340,0.1320,47.00,52.00,61.80,0.0600,23.00,54.62,310.0000,-15.7,-13.6,-44.5,-47.0,no,0
+Healthcare,19,GLENMARK,Glenmark Pharmaceuticals Limited,corporate,66.5,7,0.2360,0.3980,-16.00,1.00,2087.32,0.0600,20.50,29.59,2268.0000,-1.6,3.4,18.7,-9.9,yes,2
+Healthcare,20,SAGILITY,Sagility Limited,corporate,66.2,7,0.1060,0.1340,121.00,13.00,1010.76,0.1100,20.30,59.09,46.0000,3.1,2.7,-6.7,-21.0,no,2
+Healthcare,21,GAUDIUMIVF,Gaudium IVF and Women Health Limited,corporate,65.5,5,0.2470,0.2930,,,0.53,0.1600,32.60,34.65,105.0000,-21.7,8.6,,-33.9,no,1
+Healthcare,22,LAXMIDENTL,Laxmi Dental Limited,corporate,65.3,7,0.1480,0.1500,247.00,18.00,-23.37,0.0500,31.10,32.25,196.0000,-11.9,2.4,-38.2,-42.9,no,1
+Healthcare,23,EMCURE,Emcure Pharmaceuticals Limited,corporate,65.3,5,0.2010,0.2400,,,395.86,0.3100,34.40,41.98,1858.1000,2.9,14.2,35.9,-7.5,yes,3
+Healthcare,24,RPGLIFE,RPG Life Sciences Limited,corporate,63.8,5,0.1930,0.2570,,,-8.86,0.0300,39.90,39.21,2825.8999,2.2,50.6,23.1,-9.3,yes,3
+Healthcare,25,INDGN,Indegene Limited,corporate,63.1,7,0.1440,0.1880,18.00,7.00,606.40,0.0500,33.60,37.20,597.0000,13.9,19.3,5.2,-6.3,yes,3
+Healthcare,26,WANBURY,Wanbury Limited,corporate,62.8,7,0.7650,0.3660,107.00,9.00,-28.08,3.0200,15.70,28.39,194.0000,-43.0,-24.0,-23.1,-44.5,no,0
+Healthcare,27,IPCALAB,Ipca Laboratories Limited,corporate,61.6,7,0.1570,0.1700,33.00,8.00,486.02,0.1000,35.50,37.35,1928.0000,3.5,31.3,44.0,-5.5,yes,3
+Healthcare,28,CIPLA,Cipla Limited,corporate,61.3,7,0.1160,0.1550,10.00,10.00,860.71,0.0200,30.00,46.41,1332.0000,-7.9,10.4,-14.5,-19.6,no,1
+Healthcare,29,WINDLAS,Windlas Biotech Limited,corporate,60.9,7,0.1220,0.1590,17.00,21.00,37.27,0.0600,29.00,50.00,911.0000,8.9,13.9,1.6,-20.3,yes,3
+Healthcare,30,CORONA,CORONA Remedies Limited,corporate,60.6,5,0.2950,0.3330,,,55.34,0.2200,58.20,36.76,2051.8999,-2.6,27.1,,-10.9,yes,1
+Healthcare,31,VIMTALABS,Vimta Labs Limited,corporate,59.8,5,0.1350,0.1760,,,47.34,0.0300,39.10,24.52,532.0000,-4.7,14.5,-26.0,-27.1,no,1
+Healthcare,32,AMRUTANJAN,Amrutanjan Health Care Limited,corporate,59.8,5,0.2000,0.3140,,,-19.04,0.0200,71.80,28.90,506.0000,-6.8,-4.9,-28.9,-32.4,no,0
+Healthcare,33,DIVISLAB,Divi's Laboratories Limited,corporate,59.2,7,0.1650,0.2200,14.00,11.00,218.00,0.0000,83.10,38.05,9048.0000,28.9,52.7,41.4,-4.1,yes,3
+Healthcare,34,SUNPHARMA,Sun Pharmaceutical Industries Limited,corporate,58.2,7,0.1600,0.2050,-4.00,0.00,8809.81,0.0600,33.60,27.26,1760.0000,-9.5,6.7,6.3,-12.2,no,2
+Healthcare,35,AUROPHARMA,Aurobindo Pharma Limited,corporate,57.7,7,0.1010,0.1290,26.00,10.00,2421.70,0.2100,25.70,55.40,1681.0000,7.8,25.0,47.3,-3.4,yes,3
+Healthcare,36,AHCL,Anlon Healthcare Limited,corporate,57.4,7,0.1840,0.2080,68.00,16.00,-115.91,0.1900,51.40,39.65,28.0000,90.6,115.2,126.5,-21.2,yes,3
+Healthcare,37,MEDPLUS,MedPlus Health Services Limited,corporate,56.9,7,0.1160,0.1260,127.00,59.00,372.55,0.7200,35.30,35.94,614.0000,-23.5,-28.3,-19.9,-34.7,no,0
+Healthcare,38,SAILIFE,Sai Life Sciences Limited,corporate,56.6,7,0.1540,0.1960,142.00,23.00,-83.83,0.1200,84.50,37.52,1416.0000,13.9,45.9,66.5,-13.7,yes,3
+Healthcare,39,NH,Narayana Hrudayalaya Limited,corporate,55.1,7,0.2050,0.1550,27.00,10.00,746.01,1.2900,39.90,35.04,1716.0000,-15.9,-4.5,-4.0,-19.0,no,0
+Healthcare,40,TORNTPHARM,Torrent Pharmaceuticals Limited,corporate,55.1,7,0.2740,0.1520,29.00,12.00,2345.32,1.7900,79.20,45.55,4623.0000,-6.8,11.1,33.0,-9.5,yes,2
+Healthcare,41,APLLTD,Alembic Pharmaceuticals Limited,corporate,54.6,7,0.1340,0.1260,26.00,9.00,287.85,0.2500,21.00,51.10,798.0000,-2.5,11.6,-15.2,-16.7,yes,1
+Healthcare,42,FORTIS,Fortis Healthcare Limited,corporate,54.4,7,0.1120,0.1340,53.00,19.00,656.00,0.3500,53.50,24.95,757.0000,-22.1,-11.2,-31.0,-31.2,no,0
+Healthcare,43,GLAND,Gland Pharma Limited,corporate,54.0,7,0.1070,0.1510,17.00,8.00,536.96,0.0300,44.50,33.76,3051.0000,24.2,79.3,60.3,-2.6,yes,3
+Healthcare,44,ERIS,Eris Lifesciences Limited,corporate,54.0,5,0.1870,0.1410,,,241.13,0.6000,24.30,33.57,1152.0000,-20.7,-16.6,-28.0,-31.9,no,0
+Healthcare,45,NEULANDLAB,Neuland Laboratories Limited,corporate,53.8,5,0.2120,0.2650,,,-50.45,0.1600,52.40,40.37,20075.0000,5.6,38.2,22.9,-16.6,yes,3
+Healthcare,46,SENORES,Senores Pharmaceuticals Limited,corporate,52.4,7,0.1340,0.1510,157.00,105.00,-202.68,0.3700,48.10,31.02,1286.0000,-11.0,54.4,80.2,-16.7,yes,2
+Healthcare,47,APOLLOHOSP,Apollo Hospitals Enterprise Limited,corporate,52.1,5,0.2120,0.1740,,,893.70,0.9000,53.60,35.91,7950.0000,-11.7,4.5,2.5,-13.5,no,2
+Healthcare,48,SURAKSHA,Suraksha Diagnostic Limited,corporate,52.1,7,0.1420,0.1730,59.00,17.00,14.48,0.5300,45.70,36.04,313.0000,19.1,12.2,8.4,-13.2,yes,3
+Healthcare,49,ZYDUSLIFE,Zydus Lifesciences Limited,corporate,51.7,5,0.2120,0.2110,,,-554.90,0.4600,23.10,44.09,1130.0000,-0.2,22.6,13.6,-7.0,yes,2
+Healthcare,50,MANKIND,Mankind Pharma Limited,corporate,51.1,7,0.1310,0.1350,20.00,9.00,2384.05,0.3900,46.00,29.53,2348.0000,-5.8,14.8,-2.4,-8.9,yes,1
+Healthcare,51,RUBICON,Rubicon Research Limited,corporate,50.2,5,0.2700,0.2840,,,-24.13,0.2400,87.50,37.50,1496.0000,0.9,83.5,,-19.2,yes,2
+Healthcare,52,FABTECH,Fabtech Technologies Limited,corporate,50.1,7,0.1250,0.1360,10.00,11.00,-4.23,0.1700,12.50,60.39,134.0000,-11.1,-7.6,-25.4,-45.0,no,0
+Healthcare,53,METROPOLIS,Metropolis Healthcare Limited,corporate,49.9,7,0.1360,0.1780,5.00,9.00,299.51,0.1500,53.40,28.44,536.0000,-4.2,16.1,8.9,-11.0,yes,2
+Healthcare,54,DRREDDY,Dr. Reddy's Laboratories Limited,corporate,49.3,7,0.1120,0.1300,5.00,7.00,1833.00,0.2000,32.10,51.08,1231.0000,0.3,1.8,-0.3,-8.5,yes,2
+Healthcare,55,INNOVACAP,Innova Captab Limited,corporate,49.2,7,0.1370,0.1500,14.00,15.00,48.16,0.3200,39.60,31.06,1042.0000,5.7,51.3,26.9,-19.1,yes,3
+Healthcare,56,CONCORDBIO,Concord Biotech Limited,corporate,49.0,7,0.1250,0.1710,1.00,7.00,171.73,0.0000,51.80,24.81,1377.0000,2.6,30.1,-13.0,-14.7,yes,2
+Healthcare,57,BLISSGVS,Bliss GVS Pharma Limited,corporate,47.8,7,0.1180,0.1690,5.00,7.00,81.89,0.0200,51.80,29.88,671.0000,29.7,159.5,338.6,-8.4,yes,3
+Healthcare,58,RAINBOW,Rainbow Children's Medicare Limited,corporate,46.8,7,0.1590,0.1740,2.00,12.00,203.20,0.5400,43.20,26.64,1240.0000,-17.8,-4.4,-8.4,-23.9,no,0
+Healthcare,59,SUDEEPPHRM,Sudeep Pharma Limited,corporate,46.3,7,0.2520,0.2820,17.00,-6.00,-48.60,0.1700,62.40,33.13,1031.0000,18.9,60.3,,-26.1,yes,2
+Healthcare,60,SAKAR,Sakar Healthcare Limited,corporate,46.0,7,0.0999,0.1240,34.00,24.00,20.91,0.2200,58.70,33.18,1000.0000,3.9,51.8,156.1,-21.0,yes,3
+Healthcare,61,VIJAYA,Vijaya Diagnostic Centre Limited,corporate,46.0,5,0.1830,0.2050,,,87.88,0.4400,77.20,40.22,1393.0000,3.1,43.9,46.6,-9.4,yes,3
+Healthcare,62,LENSKART,Lenskart Solutions Limited,corporate,45.3,7,0.0633,0.0808,48.00,30.00,841.13,0.3500,174.00,19.34,650.0000,21.8,19.3,,-7.3,yes,2
+Healthcare,63,KOVAI,Kovai Medical Center and Hospital Limited,corporate,45.1,5,0.2220,0.2410,,,109.88,0.7000,112.00,39.74,5971.0000,0.8,129.3,129.3,-6.3,yes,3
+Healthcare,64,MAXHEALTH,Max Healthcare Institute Limited,corporate,44.1,7,0.1470,0.1470,2.00,15.00,148.79,0.3200,55.80,23.18,870.0000,-22.2,-10.5,-25.5,-29.7,no,0
+Healthcare,65,AKUMS,Akums Drugs and Pharmaceuticals Limited,corporate,44.1,7,0.0845,0.1490,-20.00,2.00,950.67,0.0500,39.80,40.18,760.0000,9.2,43.7,63.0,-8.9,yes,3
+Healthcare,66,POLYMED,Poly Medicure Limited,corporate,43.8,7,0.0902,0.1250,18.00,16.00,-62.02,0.1100,50.60,21.00,1611.0000,-3.0,11.1,-13.4,-21.8,yes,1
+Healthcare,67,KRSNAA,Krsnaa Diagnostics Limited,corporate,43.1,7,0.1090,0.1270,17.00,14.00,-76.16,0.5500,17.70,54.23,528.0000,-2.0,-10.1,-35.8,-35.8,no,0
+Healthcare,68,ENTERO,Entero Healthcare Solutions Limited,corporate,43.1,7,0.0694,0.1050,63.00,25.00,28.66,0.4000,54.30,35.34,1574.0000,30.0,30.2,43.6,-15.0,yes,3
+Healthcare,69,GKSL,Gujarat Kidney And Super Speciality Limited,corporate,42.9,6,0.1110,0.1450,897.00,,-98.28,0.1200,92.00,21.47,191.0000,39.7,74.5,,-4.5,yes,2
+Healthcare,70,YATHARTH,Yatharth Hospital & Trauma Care Services Limited,corporate,42.3,7,0.1020,0.1290,13.00,21.00,-112.02,0.1500,52.50,23.69,980.0000,16.4,28.1,19.0,-17.0,yes,3
+Healthcare,71,GRANULES,Granules India Limited,corporate,41.4,7,0.1380,0.1550,-6.00,-4.00,235.04,0.3000,34.20,40.23,826.0000,-10.2,27.1,42.5,-11.8,yes,2
+Healthcare,72,AARTIDRUGS,Aarti Drugs Limited,corporate,39.6,7,0.1340,0.1200,3.00,-3.00,80.22,0.3700,19.30,48.83,400.0000,0.4,15.4,-20.0,-22.0,yes,2
+Healthcare,73,ASTERDM,Aster DM Quality Care Limited,corporate,39.2,7,0.1130,0.1160,24.00,19.00,178.40,0.6200,166.00,28.06,692.0000,-14.6,4.2,-0.5,-20.2,no,1
+Healthcare,74,LAURUSLABS,Laurus Labs Limited,corporate,38.3,7,0.1830,0.1780,-1.00,2.00,553.55,0.4800,102.00,27.34,2042.0000,30.3,87.1,133.0,-1.0,yes,3
+Healthcare,75,IOLCP,IOL Chemicals and Pharmaceuticals Limited,corporate,37.8,7,0.0841,0.1130,2.00,2.00,41.33,0.0800,32.50,43.74,197.0000,11.1,130.5,96.0,-12.4,yes,3
+Healthcare,76,SHILPAMED,Shilpa Medicare Limited,corporate,37.8,7,0.0899,0.1090,12.00,34.00,-28.45,0.2500,66.90,24.64,929.0000,57.8,136.8,169.7,-8.3,yes,3
+Healthcare,77,WOCKPHARMA,Wockhardt Limited,corporate,36.2,7,0.0611,0.0755,48.00,18.00,26.00,0.4500,80.80,25.36,1968.0000,5.9,43.8,41.2,-15.8,yes,3
+Healthcare,78,MEDANTA,Global Health Limited,corporate,36.0,5,0.1520,0.1740,,,-264.20,0.3000,60.20,27.31,1298.0000,-2.9,20.8,-5.9,-15.0,yes,1
+Healthcare,79,SYNGENE,Syngene International Limited,corporate,34.8,7,0.0778,0.0999,-9.00,2.00,547.00,0.0900,51.80,35.09,393.0000,-11.7,-7.8,-41.4,-44.0,no,0
+Healthcare,80,BIOCON,Biocon Limited,corporate,30.4,7,0.0140,0.0361,147.00,6.00,82.30,0.4500,78.90,58.71,356.0000,-21.4,-0.3,-1.5,-22.0,no,0
+Healthcare,81,COHANCE,Cohance Lifesciences Limited,corporate,30.2,7,0.0489,0.0581,-16.00,15.00,148.44,0.1000,155.00,18.44,467.0000,-1.4,20.6,-51.1,-51.8,yes,1
+Healthcare,82,BAJAJHCARE,Bajaj HealthCare Limited,corporate,30.0,7,0.0826,0.1150,-1.00,-2.00,14.73,0.4700,19.70,46.11,332.0000,-7.9,-4.4,-30.1,-33.5,no,0
+Healthcare,83,AGARWALEYE,Dr. Agarwal's Health Care Limited,corporate,28.3,7,0.0599,0.1090,-17.00,29.00,58.41,0.5300,101.00,20.42,467.0000,-4.0,8.7,-9.3,-16.0,no,1
+Healthcare,84,MOREPENLAB,Morepen Laboratories Limited,corporate,27.2,7,0.0533,0.0805,12.00,8.00,-127.90,0.1700,57.00,21.33,126.0000,94.4,203.9,148.5,-17.4,yes,3
+Healthcare,85,GUFICBIO,Gufic Biosciences Limited,corporate,26.1,7,0.1010,0.1230,-7.00,11.00,13.96,0.6100,56.80,24.88,413.0000,4.8,36.2,14.5,-6.7,yes,3
+Healthcare,86,AARTIPHARM,Aarti Pharmalabs Limited,corporate,25.8,7,0.0859,0.1070,1.00,6.00,-186.38,0.3600,37.30,29.68,868.0000,20.3,23.4,3.7,-12.7,yes,3
+Healthcare,87,INDSWFTLAB,Ind-Swift Laboratories Limited,corporate,25.0,7,0.0402,0.0486,-3.00,-18.00,-155.89,0.0100,48.30,46.21,363.0000,54.8,155.8,230.5,-13.8,yes,3
+Healthcare,88,SHALBY,Shalby Limited,corporate,24.4,7,0.0245,0.0612,11.00,8.00,-149.06,0.5900,36.30,50.51,132.0000,-21.0,-14.8,-48.6,-48.2,no,0
+Healthcare,89,HCG,HealthCare Global Enterprises Limited,corporate,24.2,7,0.0254,0.0830,15.00,11.00,54.99,1.3000,180.00,17.31,591.0000,-16.9,3.6,-17.8,-26.5,no,1
+Healthcare,90,KOPRAN,Kopran Limited,corporate,23.9,7,0.0491,0.0665,-1.00,4.00,-0.37,0.2900,50.40,46.39,275.0000,22.8,63.2,48.9,-14.0,yes,3
+Healthcare,91,JUBLPHARMA,Jubilant Pharmova Limited,corporate,22.0,7,0.0653,0.0899,13.00,-31.00,-222.30,0.5100,39.10,44.07,927.0000,-4.2,4.6,-15.0,-21.0,no,1
+Healthcare,92,KIMS,Krishna Institute of Medical Sciences Limited,corporate,21.0,7,0.1130,0.0950,2.00,15.00,-917.10,1.8900,143.00,17.38,691.0000,-14.1,5.4,-2.9,-18.5,no,1
+Healthcare,93,DCAL,Dishman Carbogen Amcis Limited,corporate,19.2,7,0.0158,0.0314,9.00,-17.00,224.84,0.4600,131.00,60.27,153.0000,-23.7,-6.5,-49.1,-50.0,no,0
+Healthcare,94,TARSONS,Tarsons Products Limited,corporate,10.0,7,0.0244,0.0459,-33.00,6.00,-7.10,0.6200,151.00,38.05,338.0000,6.8,64.0,10.7,-8.8,yes,3
+Healthcare,95,ZIMLAB,ZIM Laboratories Limited,corporate,10.0,7,0.0159,0.0476,-44.00,-2.00,5.15,0.4300,213.00,43.10,142.0000,22.8,99.6,103.4,-3.5,yes,3
+Industrials,1,GVPIL,GE Power India Limited,corporate,91.5,5,0.6220,0.8200,,,467.23,0.0300,11.60,52.63,633.1000,-19.4,34.6,98.7,-39.6,yes,2
+Industrials,2,SUZLON,Suzlon Energy Limited,corporate,87.8,5,0.3970,0.3420,,,625.08,0.0600,17.40,35.58,41.0000,-24.6,-13.7,-27.2,-34.0,no,0
+Industrials,3,HBLENGINE,HBL Engineering Limited,corporate,87.3,5,0.4530,0.5930,,,588.12,0.0300,24.60,38.24,715.0000,-4.1,-5.2,-22.0,-34.9,no,0
+Industrials,4,HAL,Hindustan Aeronautics Limited,corporate,83.8,5,0.2400,0.3200,,,8357.23,0.0000,35.00,40.09,4928.0000,8.3,17.3,2.2,-5.8,yes,3
+Industrials,5,SHILCTECH,Shilchar Technologies Limited,corporate,83.6,5,0.3780,0.5070,,,168.92,0.0000,32.30,41.18,3888.7000,-12.4,-16.5,,-27.4,no,0
+Industrials,6,BLS,BLS International Services Limited,corporate,83.2,5,0.3210,0.2980,,,765.84,0.1700,12.80,55.07,229.0200,-6.9,-23.2,-27.0,-35.0,no,0
+Industrials,7,ENGINERSIN,Engineers India Limited,corporate,83.1,5,0.2340,0.3040,,,250.07,0.0100,20.70,42.86,284.0000,27.3,33.8,47.7,-8.5,yes,3
+Industrials,8,CUMMINSIND,Cummins India Limited,corporate,82.6,5,0.3020,0.3950,,,1482.55,0.0000,54.60,43.69,4699.0000,-12.2,-3.4,22.4,-20.0,no,1
+Industrials,9,BEL,Bharat Electronics Limited,corporate,82.0,5,0.2740,0.3640,,,556.01,0.0000,45.20,36.57,381.0000,-8.4,-15.0,-7.9,-19.8,no,0
+Industrials,10,GARUDA,Garuda Construction and Engineering Limited,corporate,81.5,7,0.3120,0.4180,45.00,49.00,-36.22,0.0300,11.50,52.53,166.0000,-9.9,-2.8,-15.9,-31.8,no,0
+Industrials,11,WAAREERTL,Waaree Renewable Technologies Limited,corporate,80.9,5,0.6830,0.8320,,,164.45,0.1600,16.60,36.84,810.0000,-19.7,-17.7,-35.0,-39.9,no,0
+Industrials,12,ACE,Action Construction Equipment Limited,corporate,80.6,5,0.2280,0.3160,,,323.99,0.0000,32.40,39.89,1182.1000,22.3,32.8,9.0,-6.1,yes,3
+Industrials,13,POLYCAB,Polycab India Limited,corporate,79.3,5,0.2300,0.3320,,,2330.15,0.0200,43.60,42.23,8352.0000,-14.4,8.6,6.7,-19.1,no,2
+Industrials,14,OSWALPUMPS,Oswal Pumps Limited,corporate,78.3,7,0.3520,0.3640,102.00,67.00,-211.97,0.1400,8.79,71.45,258.0000,-36.5,-31.1,-66.5,-66.9,no,0
+Industrials,15,KIRLPNU,Kirloskar Pneumatic Company Limited,corporate,77.8,5,0.2260,0.2960,,,166.49,0.0000,32.20,39.72,649.0000,-25.3,6.0,12.5,-37.2,no,2
+Industrials,16,MARSONS,Marsons Limited,corporate,76.7,7,0.2620,0.2440,157.00,277.00,-0.03,0.0000,50.70,38.72,128.0000,16.8,-12.5,,-22.6,yes,1
+Industrials,17,AJAXENGG,Ajax Engineering Limited,corporate,76.3,5,0.1780,0.2390,,,349.56,0.0000,28.50,37.56,569.0000,-6.5,21.5,-10.6,-15.3,yes,1
+Industrials,18,TRANSRAILL,Transrail Lighting Limited,corporate,74.9,5,0.2000,0.3360,,,394.17,0.3000,14.80,61.21,476.0000,-7.1,-14.8,-38.3,-38.2,no,0
+Industrials,19,GRSE,Garden Reach Shipbuilders & Engineers Limited,corporate,73.9,7,0.3160,0.4280,50.00,40.00,-366.62,0.0100,30.60,36.99,2131.0000,-18.8,-15.8,-18.1,-31.4,no,0
+Industrials,20,CEINSYS,Ceinsys Tech Limited,corporate,73.9,5,0.2480,0.2770,,,-10.07,0.0800,10.40,71.63,678.7000,-28.5,-40.4,,-46.8,no,0
+Industrials,21,KRISHNADEF,Krishna Defence and Allied Industries Limited,corporate,73.5,5,0.2540,0.3070,,,66.40,0.0100,41.50,43.86,1219.0000,-7.2,27.2,45.1,-13.3,yes,2
+Industrials,22,KPEL,K.P. Energy Limited,corporate,73.0,7,0.4280,0.3900,61.00,51.00,-95.02,0.8400,7.59,61.66,204.0000,-37.3,-34.8,-51.2,-55.8,no,0
+Industrials,23,ABB,ABB India Limited,corporate,72.0,5,0.2240,0.2990,,,979.56,0.0200,95.90,43.50,6855.0000,0.1,1.4,34.6,-11.6,yes,3
+Industrials,24,NBCC,NBCC (India) Limited,corporate,71.8,7,0.2040,0.2930,16.00,13.00,402.10,0.0000,30.50,31.98,76.0000,-22.2,-13.8,-32.4,-37.7,no,0
+Industrials,25,TRITURBINE,Triveni Turbine Limited,corporate,71.6,5,0.2520,0.3410,,,39.35,0.0200,47.90,40.61,517.0000,-14.9,12.5,-1.2,-30.3,no,1
+Industrials,26,ECOSMOBLTY,Ecos (India) Mobility & Hospitality Limited,corporate,71.3,7,0.2050,0.2800,8.00,23.00,33.69,0.0300,11.00,63.26,107.0000,-15.3,-17.7,-51.6,-55.9,no,0
+Industrials,27,GPPL,Gujarat Pipavav Port Limited,corporate,71.0,7,0.2080,0.2810,14.00,8.00,219.84,0.0200,15.30,55.96,170.0000,17.5,18.6,13.8,-8.2,yes,3
+Industrials,28,ESCORTS,Escorts Kubota Limited,corporate,70.9,7,0.1870,0.1390,48.00,11.00,1063.83,0.0100,21.00,56.87,2708.0000,-9.2,-14.2,-24.5,-31.8,no,0
+Industrials,29,PIXTRANS,PIX Transmissions Limited,corporate,70.7,5,0.1640,0.2170,,,145.92,0.0300,19.50,54.24,1844.9000,2.8,31.4,31.4,-4.9,yes,3
+Industrials,30,ATLANTAELE,Atlanta Electricals Limited,corporate,70.5,5,0.3170,0.4530,,,68.21,0.0500,65.10,45.61,1751.0000,3.9,38.1,81.3,-16.5,yes,3
+Industrials,31,POWERINDIA,Hitachi Energy India Limited,corporate,70.2,5,0.2190,0.2940,,,735.00,0.0200,114.00,44.99,29120.0000,-7.7,5.9,68.7,-22.0,yes,2
+Industrials,32,MODISONLTD,Modison Limited,corporate,69.2,7,0.3200,0.3100,83.00,29.00,-79.29,0.6400,15.70,43.50,526.0000,80.0,271.2,234.8,-0.2,yes,3
+Industrials,33,ALLDIGI,Alldigi Tech Limited,corporate,68.3,5,0.3150,0.2790,,,115.65,0.6800,14.00,44.14,828.0000,5.3,4.8,2.0,-9.5,yes,3
+Industrials,34,DYCL,Dynamic Cables Limited,corporate,67.7,5,0.1990,0.2620,,,4.18,0.0900,22.30,44.41,414.0000,6.4,38.1,6.7,-23.6,yes,3
+Industrials,35,TEMBO,Tembo Global Industries Limited,corporate,67.5,7,0.2750,0.2280,138.00,60.00,-186.82,0.8500,9.97,66.19,57.0000,0.5,-6.0,-4.5,-32.3,no,1
+Industrials,36,HAVELLS,Havells India Limited,corporate,67.3,5,0.1900,0.2490,,,87.54,0.0300,40.70,30.56,1115.0000,-11.1,-16.8,-27.8,-29.5,no,0
+Industrials,37,BALUFORGE,Balu Forge Industries Limited,corporate,67.0,7,0.1960,0.2270,69.00,34.00,-175.35,0.1000,22.00,44.14,481.0000,6.5,4.8,-27.0,-27.1,no,2
+Industrials,38,CEMPRO,Cemindia Projects Limited,corporate,66.9,5,0.2780,0.3280,,,235.98,0.4200,32.50,45.61,1242.0000,-27.9,86.6,43.6,-29.8,yes,2
+Industrials,39,RAJOOENG,Rajoo Engineers Limited,corporate,66.8,5,0.1830,0.2410,,,7.16,0.0700,22.50,53.11,59.0000,20.5,-3.5,-32.4,-33.4,yes,1
+Industrials,40,GENUSPOWER,Genus Power Infrastructures Limited,corporate,66.5,7,0.3090,0.2530,159.00,80.00,-515.58,1.0400,13.80,47.51,296.0000,-6.1,7.9,-4.8,-17.2,no,1
+Industrials,41,TDPOWERSYS,TD Power Systems Limited,corporate,66.0,5,0.2470,0.3400,,,18.40,0.0200,91.20,44.70,738.0000,43.4,76.2,171.3,-1.9,yes,3
+Industrials,42,UNIVASTU,Univastu India Limited,corporate,65.8,5,0.2540,0.3000,,,-10.83,0.3200,16.80,46.44,140.0000,29.2,108.3,59.5,-20.9,yes,3
+Industrials,43,SHAKTIPUMP,Shakti Pumps (India) Limited,corporate,65.2,7,0.1800,0.2360,117.00,42.00,-55.96,0.3000,24.60,52.86,423.0000,-25.2,-16.9,-48.7,-49.5,no,0
+Industrials,44,EPACKPEB,EPack Prefab Technologies Limited,corporate,64.7,7,0.1700,0.2170,56.00,32.00,-11.54,0.1600,26.70,54.10,248.0000,-9.0,45.4,26.8,-23.9,yes,2
+Industrials,45,MAZDOCK,Mazagon Dock Shipbuilders Limited,corporate,64.6,7,0.2920,0.3600,31.00,18.00,-2830.06,0.0500,29.90,38.42,2127.0000,-12.3,-17.1,-26.5,-27.1,no,0
+Industrials,46,BLSE,BLS E-Services Limited,corporate,64.5,7,0.1070,0.1640,85.00,62.00,41.87,0.0100,46.90,35.70,152.0000,11.0,85.9,80.6,-8.5,yes,3
+Industrials,47,INOXINDIA,INOX India Limited,corporate,64.5,5,0.2610,0.3350,,,10.73,0.0700,73.60,42.58,2023.0000,10.4,45.0,71.8,-11.0,yes,3
+Industrials,48,KSB,KSB Limited,corporate,64.2,5,0.1840,0.2470,,,-0.94,0.0000,51.80,31.58,779.8500,-16.8,-15.0,-3.5,-22.9,no,0
+Industrials,49,APARINDS,APAR Industries Limited,corporate,63.5,5,0.2030,0.3180,,,230.92,0.1800,62.50,39.18,17520.0000,32.9,62.5,112.3,-5.0,yes,3
+Industrials,50,WABAG,VA Tech Wabag Limited,corporate,62.8,7,0.1590,0.2130,35.00,12.00,201.50,0.0900,30.90,43.00,1924.0000,-9.2,42.1,37.5,-15.7,yes,2
+Industrials,51,VESUVIUS,Vesuvius India Limited,corporate,62.5,7,0.1500,0.2130,26.00,16.00,72.12,0.0100,32.90,33.29,406.0000,-13.4,-12.1,-19.6,-27.4,no,0
+Industrials,52,INTERARCH,Interarch Building Solutions Limited,corporate,62.3,7,0.1680,0.2370,19.00,19.00,-138.27,0.0200,19.80,53.17,1603.0000,-12.7,-16.8,-16.2,-39.7,no,0
+Industrials,53,KIRLOSBROS,Kirloskar Brothers Limited,corporate,61.9,5,0.1730,0.2040,,,198.92,0.1000,33.70,32.01,1719.7000,-11.1,-2.4,-12.3,-17.3,no,0
+Industrials,54,ZENTEC,Zen Technologies Limited,corporate,61.7,7,0.1070,0.1620,59.00,38.00,182.78,0.0100,82.10,32.74,1635.0000,-11.4,4.7,14.6,-20.0,yes,2
+Industrials,55,ELECON,Elecon Engineering Company Limited,corporate,61.5,7,0.1640,0.2090,23.00,19.00,194.70,0.1200,32.60,42.55,480.0000,-13.0,2.4,-23.0,-25.4,no,1
+Industrials,56,GPTINFRA,GPT Infraprojects Limited,corporate,60.8,7,0.1730,0.2140,41.00,16.00,9.55,0.4900,15.70,60.83,125.0000,1.6,9.6,12.3,-10.6,yes,3
+Industrials,57,DATAPATTNS,Data Patterns (India) Limited,corporate,60.7,7,0.1520,0.2190,26.00,27.00,8.09,0.0000,85.70,40.16,4090.0000,-2.2,23.3,51.7,-16.6,yes,2
+Industrials,58,RRKABEL,R R Kabel Limited,corporate,60.6,5,0.2130,0.2810,,,4.26,0.1300,48.30,44.16,2628.0000,13.7,95.2,112.3,-8.9,yes,3
+Industrials,59,POWERMECH,Power Mech Projects Limited,corporate,59.7,5,0.1540,0.2170,,,51.99,0.2600,19.70,53.00,2432.0000,-6.4,9.5,-9.2,-16.3,yes,1
+Industrials,60,KENNAMET,Kennametal India Limited,corporate,59.6,5,0.1840,0.2460,,,-35.30,0.0000,79.50,36.67,4337.7998,49.4,72.6,72.6,-16.1,yes,3
+Industrials,61,MBEL,M & B Engineering Limited,corporate,59.5,7,0.1940,0.2290,26.00,8.00,-64.32,0.1300,16.10,57.07,280.0000,-20.1,-14.7,-28.3,-48.6,no,0
+Industrials,62,EIEL,Enviro Infra Engineers Limited,corporate,59.3,7,0.1680,0.2020,46.00,45.00,-245.19,0.3400,17.50,56.60,192.0000,-21.7,-10.6,-27.8,-29.7,no,0
+Industrials,63,CGPOWER,CG Power and Industrial Solutions Limited,corporate,58.8,7,0.2050,0.2670,22.00,20.00,-75.31,0.0100,106.00,42.63,827.0000,-7.9,17.5,12.9,-13.9,yes,2
+Industrials,64,QPOWER,Quality Power Electrical Equipments Limited,corporate,58.7,5,0.2530,0.3170,,,-48.86,0.0700,87.80,45.61,1454.0000,23.3,48.3,51.3,-10.7,yes,3
+Industrials,65,AWFIS,Awfis Space Solutions Limited,corporate,58.6,7,0.1540,0.1350,54.00,31.00,405.77,2.7200,21.10,54.87,249.0000,-15.9,-23.3,-58.4,-61.2,no,0
+Industrials,66,QUESS,Quess Corp Limited,corporate,58.5,7,0.2130,0.2400,2.00,1.00,221.40,0.1100,19.20,44.85,337.0000,12.9,75.6,43.6,-14.3,yes,3
+Industrials,67,CPPLUS,Aditya Infotech Limited,corporate,58.4,7,0.2540,0.2860,47.00,22.00,-122.85,0.1400,112.00,45.00,4252.0000,14.7,112.6,205.0,-0.8,yes,3
+Industrials,68,SUPREMEIND,The Supreme Industries Limited,corporate,57.8,7,0.1580,0.2070,6.00,7.00,409.78,0.0100,43.20,27.84,3634.0000,1.5,-7.8,-17.6,-17.1,no,1
+Industrials,69,KAJARIACER,Kajaria Ceramics Limited,corporate,57.6,7,0.1790,0.2340,11.00,3.00,536.33,0.0700,33.40,31.27,1221.0000,0.1,10.1,-1.4,-2.0,yes,2
+Industrials,70,VGUARD,V-Guard Industries Limited,corporate,57.4,7,0.1440,0.1840,15.00,12.00,278.70,0.0700,33.40,27.98,290.0000,-4.3,-8.2,-18.4,-24.7,no,0
+Industrials,71,BALMLAWRIE,Balmer Lawrie & Co. Ltd.,corporate,56.8,7,0.1370,0.1460,17.00,5.00,225.45,0.1100,9.63,69.17,159.0000,-9.3,-4.7,-18.2,-19.2,no,0
+Industrials,72,VIDYAWIRES,Vidya Wires Limited,corporate,56.8,7,0.1770,0.2060,41.00,22.00,-111.29,0.1800,31.60,43.53,92.0000,-2.5,39.9,,-18.6,yes,1
+Industrials,73,TARIL,Transformers and Rectifiers (India) Limited,corporate,56.8,7,0.1910,0.2330,80.00,20.00,-214.82,0.3000,35.30,26.04,344.0000,-10.3,3.8,-38.7,-37.9,yes,1
+Industrials,74,CMSINFO,CMS Info Systems Limited,corporate,56.7,7,0.1270,0.1790,0.00,10.00,-19.68,0.0000,11.60,60.37,219.0000,-18.2,-28.7,-38.5,-43.3,no,0
+Industrials,75,LOTUSDEV,Sri Lotus Developers and Realty Limited,corporate,56.6,6,0.1670,0.2120,290.00,,-326.31,0.0700,44.30,37.39,235.0000,66.7,70.6,29.7,-3.2,yes,3
+Industrials,76,EVEREADY,Eveready Industries India Limited,corporate,56.5,5,0.1850,0.1720,,,-11.46,0.3200,14.60,45.40,320.5500,-7.2,8.7,-13.0,-17.1,no,1
+Industrials,77,SIEMENS,Siemens Limited,corporate,56.4,5,0.1920,0.2140,,,-5.70,0.0200,88.30,36.64,3697.0000,4.2,9.4,18.9,-11.5,yes,3
+Industrials,78,TECHNOE,Techno Electric & Engineering Company Limited,corporate,56.4,7,0.1200,0.1490,32.00,50.00,-657.07,0.0200,25.50,51.23,939.0000,-7.3,-13.5,-28.3,-29.8,no,0
+Industrials,79,DENTA,Denta Water and Infra Solutions Limited,corporate,56.3,7,0.1330,0.1840,5.00,13.00,-35.01,0.0300,12.80,62.10,262.0000,-24.1,-7.9,-42.5,-41.2,no,0
+Industrials,80,ELGIEQUIP,Elgi Equipments Limited,corporate,56.2,7,0.1900,0.2210,10.00,10.00,299.10,0.2400,39.90,38.16,572.0000,-0.4,11.4,21.6,-11.0,yes,2
+Industrials,81,RITES,RITES Limited,corporate,55.8,7,0.1540,0.2300,-9.00,-3.00,265.47,0.0000,23.00,40.29,215.0000,-9.4,-1.9,-18.8,-19.6,no,0
+Industrials,82,SHANTIGEAR,Shanthi Gears Limited,corporate,55.6,7,0.1900,0.2560,6.00,5.00,17.12,0.0000,62.60,34.81,538.0000,22.8,15.8,5.2,-25.9,yes,3
+Industrials,83,BFUTILITIE,BF Utilities Limited,corporate,55.5,7,1.1300,0.2990,-24.00,2.00,507.09,4.6200,11.50,30.75,465.0000,-27.8,-3.9,-43.2,-42.5,no,0
+Industrials,84,KSHINTL,KSH International Limited,corporate,55.3,7,0.2010,0.2150,61.00,44.00,-227.77,0.4000,52.80,34.08,1007.0000,15.4,91.5,,-14.9,yes,2
+Industrials,85,LATENTVIEW,Latent View Analytics Limited,corporate,55.0,7,0.1190,0.1580,2.00,15.00,142.05,0.0200,25.30,45.83,243.0000,-21.3,-18.2,-45.5,-52.9,no,0
+Industrials,86,ROLEXRINGS,Rolex Rings Limited,corporate,54.8,7,0.1560,0.2110,-3.00,-1.00,153.85,0.0000,23.00,44.28,171.0000,14.7,28.9,27.6,-14.4,yes,3
+Industrials,87,DIFFNKG,Diffusion Engineers Limited,corporate,54.7,7,0.1240,0.1580,40.00,13.00,-18.20,0.0700,28.70,42.94,419.0000,8.7,51.4,13.0,-12.5,yes,3
+Industrials,88,GESHIP,The Great Eastern Shipping Company Limited,corporate,54.5,7,0.1590,0.1580,-7.00,-9.00,481.41,0.0600,5.87,72.53,1525.0000,8.5,16.1,50.3,-10.4,yes,3
+Industrials,89,TEXRAIL,Texmaco Rail & Engineering Limited,corporate,54.4,7,0.0730,0.1120,112.00,25.00,195.61,0.3800,21.10,57.75,115.0000,-4.4,14.3,-19.9,-21.5,no,1
+Industrials,90,KAPSTON,Kapston Services Limited,corporate,54.1,7,0.2740,0.1510,77.00,28.00,3.30,1.5800,52.80,45.61,526.0000,25.4,83.2,108.6,-11.7,yes,3
+Industrials,91,MSTCLTD,MSTC Limited,corporate,54.1,7,0.2660,0.3030,-3.00,4.00,-50.05,0.1600,20.40,36.85,665.0000,3.5,60.1,29.6,-14.0,yes,3
+Industrials,92,ASTRAL,Astral Limited,corporate,54.0,7,0.1380,0.1920,11.00,9.00,657.90,0.0600,64.70,30.51,1459.0000,5.2,-12.1,0.6,-18.2,no,2
+Industrials,93,JASH,Jash Engineering Limited,corporate,54.0,7,0.1600,0.1770,19.00,22.00,18.93,0.2000,41.00,38.57,538.0000,5.6,45.8,17.0,-6.2,yes,3
+Industrials,94,LLOYDSENGG,Lloyds Engineering Works Limited,corporate,53.5,7,0.1510,0.1610,45.00,50.00,-333.62,0.0600,64.50,31.99,91.0000,4.1,87.0,49.5,-11.0,yes,3
+Industrials,95,THEJO,Thejo Engineering Limited,corporate,53.4,5,0.1570,0.1940,,,4.15,0.1200,38.10,34.36,2016.2000,8.2,19.1,11.9,-9.0,yes,3
+Industrials,96,CAPACITE,Capacit'e Infraprojects Limited,corporate,52.9,7,0.1040,0.1550,21.00,8.00,48.46,0.2500,7.96,59.78,173.0000,-24.8,-27.6,-39.5,-44.3,no,0
+Industrials,97,ADANIPORTS,Adani Ports and Special Economic Zone Limited,corporate,52.6,5,0.1640,0.1410,,,5035.94,0.6600,30.50,46.03,1747.0000,-3.6,20.3,22.6,-6.8,yes,2
+Industrials,98,PROSTARM,Prostarm Info Systems Limited,corporate,52.4,7,0.1690,0.1800,19.00,18.00,-71.71,0.3200,21.20,53.44,132.0000,-2.8,-13.0,-33.7,-34.9,no,0
+Industrials,99,VIKRAN,Vikran Engineering Limited,corporate,52.0,7,0.1080,0.1680,30.00,34.00,-440.19,0.2400,17.80,65.36,59.0000,-13.4,-2.9,-37.1,-43.6,no,0
+Industrials,100,JYOTICNC,Jyoti CNC Automation Limited,corporate,52.0,7,0.1820,0.2130,115.00,33.00,-268.83,0.4300,72.30,31.70,1003.0000,30.1,45.7,8.2,-8.6,yes,3
+Industrials,101,UDS,Updater Services Limited,corporate,51.9,7,0.0883,0.0992,19.00,10.00,124.33,0.0400,15.30,66.20,220.0000,7.4,36.5,-15.5,-14.9,yes,2
+Industrials,102,OLECTRA,Olectra Greentech Limited,corporate,51.9,7,0.1560,0.2100,35.00,26.00,-55.34,0.3100,49.10,28.16,1065.0000,-23.8,-13.4,-28.8,-32.2,no,0
+Industrials,103,RAMRAT,Ram Ratna Wires Limited,corporate,51.9,7,0.2060,0.2360,39.00,30.00,-264.11,1.1700,42.20,42.11,569.0000,38.8,73.1,86.6,-9.8,yes,3
+Industrials,104,PARAS,Paras Defence and Space Technologies Limited,corporate,51.8,7,0.1240,0.1720,32.00,25.00,-13.18,0.0400,112.00,34.92,1269.0000,6.8,81.8,81.4,-16.0,yes,3
+Industrials,105,SCHNEIDER,Schneider Electric Infrastructure Limited,corporate,51.7,5,0.3820,0.2960,,,120.20,0.9200,149.00,47.37,1172.0000,-11.6,16.0,41.2,-21.3,yes,2
+Industrials,106,UNIPARTS,Uniparts India Limited,corporate,51.1,7,0.1830,0.2160,1.00,-8.00,143.50,0.1800,19.00,46.75,729.0000,12.6,54.0,69.1,-16.2,yes,3
+Industrials,107,KEI,KEI Industries Limited,corporate,51.0,7,0.1470,0.2000,24.00,19.00,-413.62,0.0400,44.60,33.51,4707.0000,-11.1,2.1,5.7,-22.5,no,2
+Industrials,108,SGMART,SG Mart Limited,corporate,50.8,7,0.0792,0.1020,824.00,1426.00,26.06,0.1700,79.20,29.66,758.0000,18.1,42.1,125.0,-8.3,yes,3
+Industrials,109,FINCABLES,Finolex Cables Limited,corporate,50.7,7,0.1230,0.1600,7.00,12.00,-105.20,0.0000,28.20,43.98,1438.0000,42.4,73.7,84.3,-1.6,yes,3
+Industrials,110,AEROFLEX,Aeroflex Industries Limited,corporate,50.6,7,0.1410,0.1890,19.00,15.00,-5.25,0.0200,110.00,34.99,526.0000,34.6,91.3,224.0,-3.6,yes,3
+Industrials,111,JNKINDIA,JNK India Limited,corporate,50.5,7,0.1210,0.1740,12.00,23.00,-11.51,0.1600,31.70,40.78,420.0000,-20.6,45.8,44.1,-22.9,yes,2
+Industrials,112,FINPIPE,Finolex Industries Limited,corporate,49.4,7,0.0857,0.1180,34.00,-2.00,126.77,0.0700,15.30,59.71,157.0000,-8.1,-7.3,-19.7,-20.2,no,0
+Industrials,113,LT,Larsen & Toubro Limited,corporate,49.4,7,0.1590,0.1460,10.00,12.00,11931.78,1.1500,28.70,34.08,3652.0000,-5.5,-7.2,-2.6,-16.9,no,0
+Industrials,114,MARINE,Marine Electricals (India) Limited,corporate,49.2,7,0.1310,0.1800,40.00,24.00,-44.34,0.1800,102.00,35.72,462.0000,80.5,140.0,126.2,-3.9,yes,3
+Industrials,115,SHADOWFAX,Shadowfax Technologies Limited,corporate,49.2,7,0.1040,0.1000,41.00,42.00,164.87,0.1400,102.00,25.31,292.0000,40.7,112.3,,-0.4,yes,2
+Industrials,116,SBCL,Shivalik Bimetal Controls Limited,corporate,48.8,7,0.2180,0.2660,4.00,3.00,19.84,0.1500,59.90,39.20,1091.0000,45.1,120.8,116.9,-7.4,yes,3
+Industrials,117,FLAIR,Flair Writing Industries Limited,corporate,48.7,7,0.1290,0.1680,2.00,4.00,-3.96,0.0600,17.60,47.55,235.0000,-12.6,-26.6,-26.8,-32.2,no,0
+Industrials,118,CEIGALL,Ceigall India Limited,corporate,48.7,7,0.1570,0.1730,17.00,23.00,-169.72,0.6100,20.80,56.05,384.0000,0.8,21.4,40.8,-8.6,yes,3
+Industrials,119,NAVA,Nava Limited,corporate,48.5,7,0.0933,0.1280,12.00,6.00,505.14,0.2500,20.30,58.59,544.0000,-8.4,-10.4,-11.9,-25.4,no,0
+Industrials,120,MANAKCOAT,Manaksia Coated Metals & Industries Limited,corporate,48.1,7,0.1100,0.1780,85.00,11.00,-57.24,0.3700,33.30,37.69,128.0000,-1.5,21.1,-21.3,-29.5,yes,1
+Industrials,121,OMNI,Omnitech Engineering Limited,corporate,47.8,7,0.1800,0.1760,34.00,42.00,-128.90,0.6400,77.80,32.11,641.0000,19.5,85.4,,-10.2,yes,2
+Industrials,122,AWHCL,Antony Waste Handling Cell Limited,corporate,47.4,7,0.1090,0.1120,-5.00,126.00,79.56,0.6200,16.30,59.33,335.0000,-28.0,-34.3,-37.8,-44.3,no,0
+Industrials,123,KIRLOSENG,Kirloskar Oil Engines Limited,corporate,47.1,7,0.1750,0.1460,22.00,11.00,592.39,1.4800,55.90,34.72,2105.0000,-8.3,45.9,145.4,-15.5,yes,2
+Industrials,124,EKC,Everest Kanto Cylinder Limited,corporate,46.8,7,0.1130,0.1200,11.00,7.00,-31.54,0.1400,8.73,62.06,103.0000,-10.9,-9.6,-26.8,-32.7,no,0
+Industrials,125,GATEWAY,Gateway Distriparks Limited,corporate,46.1,7,0.1140,0.1080,4.00,4.00,352.73,0.2800,10.40,70.08,51.0000,-12.8,-7.4,-12.8,-16.9,no,0
+Industrials,126,GRAVITA,Gravita India Limited,corporate,45.8,5,0.1550,0.1620,,,-46.40,0.3000,28.30,31.93,1487.0000,-17.2,-3.5,-7.2,-20.0,no,0
+Industrials,127,SERVOTECH,Servotech Renewable Power System Limited,corporate,45.6,7,0.1280,0.1280,49.00,37.00,-105.05,0.7300,41.90,22.29,70.0000,-28.5,-16.0,-46.0,-44.9,no,0
+Industrials,128,CONCOR,Container Corporation of India Limited,corporate,45.2,7,0.0981,0.1260,2.00,4.00,333.21,0.0700,27.70,45.87,451.0000,-9.0,-6.8,-14.4,-18.0,no,0
+Industrials,129,HAPPYFORGE,Happy Forgings Limited,corporate,44.9,7,0.1500,0.1800,13.00,9.00,-16.59,0.1500,56.20,32.52,1902.0000,20.5,47.9,108.4,-20.9,yes,3
+Industrials,130,DCMSHRIRAM,DCM Shriram Limited,corporate,44.4,7,0.1150,0.1150,-4.00,5.00,346.49,0.3800,11.00,51.93,1027.0000,-7.2,-14.7,-17.7,-27.8,no,0
+Industrials,131,SANGHVIMOV,Sanghvi Movers Limited,corporate,44.3,7,0.1390,0.1560,11.00,14.00,-129.50,0.5100,16.20,52.12,362.0000,-11.5,22.7,-0.7,-27.1,yes,1
+Industrials,132,BHEL,Bharat Heavy Electricals Limited,corporate,44.0,7,0.0623,0.0914,38.00,13.00,5248.34,0.3100,63.40,28.23,442.0000,6.6,49.6,83.3,-5.1,yes,3
+Industrials,133,RAMCOIND,Ramco Industries Limited,corporate,43.9,7,0.0675,0.0457,3.00,3.00,161.67,0.0400,8.30,60.32,298.0000,-20.1,9.8,-14.1,-22.6,no,1
+Industrials,134,ASHOKLEY,Ashok Leyland Limited,corporate,43.8,7,0.2740,0.1360,42.00,7.00,-7840.19,4.4900,23.20,30.37,147.0000,-5.9,-13.7,8.8,-29.9,no,1
+Industrials,135,COCHINSHIP,Cochin Shipyard Limited,corporate,43.4,7,0.1250,0.1620,31.00,23.00,-1385.24,0.2800,48.90,24.25,1255.0000,-10.3,-13.1,-28.8,-31.3,no,0
+Industrials,136,UNIMECH,Unimech Aerospace and Manufacturing Limited,corporate,43.3,7,0.0796,0.1120,98.00,16.00,24.66,0.1700,130.00,30.25,1797.0000,47.3,95.2,88.3,-5.5,yes,3
+Industrials,137,INOXWIND,Inox Wind Limited,corporate,43.3,7,0.0750,0.1060,46.00,88.00,-1247.45,0.2500,35.10,50.53,70.0000,-13.2,-21.6,-54.2,-56.4,no,0
+Industrials,138,BLUESTARCO,Blue Star Limited,corporate,42.9,5,0.1720,0.2120,,,-175.22,0.2400,62.10,27.90,1610.0000,-10.4,-9.5,-18.1,-22.4,no,0
+Industrials,139,PITTIENG,Pitti Engineering Limited,corporate,42.7,7,0.1250,0.1480,19.00,13.00,0.14,0.8200,30.80,39.49,1021.0000,6.1,22.8,7.5,-13.5,yes,3
+Industrials,140,ISGEC,Isgec Heavy Engineering Limited,corporate,42.1,7,0.0418,0.1120,26.00,4.00,596.69,0.3500,25.60,53.82,912.0000,1.1,-9.1,-1.7,-17.2,yes,1
+Industrials,141,PENIND,Pennar Industries Limited,corporate,42.0,7,0.1240,0.1520,30.00,6.00,-126.15,1.0000,16.30,52.78,173.0000,-1.6,4.0,-28.2,-38.5,yes,1
+Industrials,142,SCI,The Shipping Corporation of India Limited,corporate,41.9,7,0.1500,0.1390,17.00,0.00,-207.23,0.2900,8.10,69.80,285.0000,-2.2,13.3,24.3,-19.1,yes,2
+Industrials,143,JAYKAY,Jaykay Enterprises Limited,corporate,41.7,6,0.0356,0.0476,,172.00,9.00,0.0600,81.50,16.11,218.0000,25.3,39.6,,-18.5,yes,2
+Industrials,144,CYIENT,Cyient Limited,corporate,41.5,7,0.0861,0.1230,-5.00,2.00,689.50,0.0800,32.10,51.26,1186.0000,34.6,28.1,0.1,-5.0,yes,3
+Industrials,145,SRF,SRF Limited,corporate,41.5,7,0.1430,0.1460,-4.00,1.00,738.25,0.3600,33.20,19.51,2506.0000,-10.0,1.2,-18.8,-22.4,no,1
+Industrials,146,SHREEJISPG,Shreeji Shipping Global Limited,corporate,41.3,7,0.2990,0.2790,10.00,-5.00,-62.88,0.3600,84.10,40.33,829.0000,43.1,135.9,230.1,0.0,yes,3
+Industrials,147,SETL,Standard Engineering Technology Limited,corporate,41.2,7,0.1070,0.1470,27.00,7.00,-16.20,0.1000,88.10,22.52,358.0000,33.0,175.9,103.9,-22.2,yes,3
+Industrials,148,APOLLO,Apollo Micro Systems Limited,corporate,41.1,7,0.1180,0.1450,80.00,37.00,-357.39,0.4100,125.00,26.64,416.0000,-1.5,72.0,26.2,-11.2,yes,2
+Industrials,149,KMEW,Knowledge Marine & Engineering Works Limited,corporate,41.1,7,0.2000,0.1630,19.00,5.00,-44.72,0.3900,63.40,34.12,3256.0000,37.7,85.5,173.1,-1.0,yes,3
+Industrials,150,RITCO,Ritco Logistics Limited,corporate,39.9,7,0.1050,0.1020,27.00,26.00,-125.01,1.3000,24.40,60.14,274.0000,2.9,38.6,5.5,-15.3,yes,3
+Industrials,151,WELENT,Welspun Enterprises Limited,corporate,39.6,7,0.1360,0.1670,11.00,-1.00,78.21,0.6500,28.80,46.40,728.0000,17.5,67.2,37.4,-11.7,yes,3
+Industrials,152,SOMANYCERA,Somany Ceramics Limited,corporate,38.6,7,0.1040,0.1280,5.00,3.00,191.16,0.4400,22.40,52.19,597.0000,14.7,46.5,38.2,-2.1,yes,3
+Industrials,153,AXISCADES,AXISCADES Technologies Limited,corporate,38.6,7,0.1150,0.1540,58.00,17.00,-135.80,0.5300,271.00,30.37,2029.0000,22.5,21.4,25.9,-13.0,yes,3
+Industrials,154,AZAD,Azad Engineering Limited,corporate,38.6,7,0.0909,0.1190,149.00,33.00,-691.45,0.3100,139.00,29.77,2734.0000,23.5,69.7,80.2,-3.5,yes,3
+Industrials,155,DELHIVERY,Delhivery Limited,corporate,38.3,7,-0.0021,0.0101,30.00,14.00,489.33,0.1500,261.00,39.80,412.0000,-20.2,-12.1,-13.7,-21.4,no,0
+Industrials,156,SPMLINFRA,SPML Infra Limited,corporate,38.2,7,0.0828,0.0647,1838.00,0.00,-178.96,0.3800,15.00,51.25,152.0000,-22.1,-19.0,-36.5,-36.0,no,0
+Industrials,157,NAVKARCORP,Navkar Corporation Limited,corporate,38.1,7,0.0618,0.0693,-27.00,16.00,21.61,0.2800,14.20,58.41,85.0000,-23.4,-10.9,-30.4,-34.5,no,0
+Industrials,158,ROTO,Roto Pumps Limited,corporate,38.0,7,0.1070,0.1520,-11.00,5.00,13.97,0.1300,41.30,24.00,61.0000,-10.1,7.3,-16.3,-20.3,no,1
+Industrials,159,HARSHA,Harsha Engineers International Limited,corporate,37.0,7,0.1050,0.1300,5.00,6.00,-51.54,0.2700,26.10,45.98,441.0000,5.9,19.6,13.3,-7.1,yes,3
+Industrials,160,INDOFARM,Indo Farm Equipment Limited,corporate,36.5,7,0.0482,0.0770,21.00,5.00,0.15,0.2700,25.30,57.77,131.0000,-17.1,-10.5,-43.2,-50.9,no,0
+Industrials,161,GREAVESCOT,Greaves Cotton Limited,corporate,36.4,7,0.0810,0.1010,27.00,15.00,-63.09,0.2800,49.00,41.89,206.0000,-20.8,38.0,1.1,-21.1,yes,2
+Industrials,162,EMSLIMITED,EMS Limited,corporate,36.1,7,0.0891,0.1280,-5.00,8.00,-87.74,0.1500,26.50,50.33,322.0000,-25.7,-0.2,-41.3,-40.6,no,0
+Industrials,163,DEEDEV,DEE Development Engineers Limited,corporate,35.7,7,0.0931,0.1070,49.00,22.00,-169.99,0.8700,55.70,31.50,588.0000,-14.8,60.8,113.5,-20.2,yes,2
+Industrials,164,NELCAST,Nelcast Limited,corporate,35.5,7,0.0843,0.1140,17.00,2.00,73.84,0.4300,29.00,59.06,132.0000,3.0,7.8,24.1,-15.0,yes,3
+Industrials,165,MAMATA,Mamata Machinery Limited,corporate,35.4,7,0.0964,0.1260,5.00,5.00,-4.58,0.0500,87.40,20.36,393.0000,1.5,-1.0,-11.6,-14.8,no,1
+Industrials,166,MTARTECH,MTAR Technologies Limited,corporate,35.4,7,0.1240,0.1510,-1.00,15.00,63.30,0.4600,175.00,27.01,7289.0000,15.2,67.8,290.7,-11.9,yes,3
+Industrials,167,TVSSCS,TVS Supply Chain Solutions Limited,corporate,34.7,7,0.0970,0.1010,39.00,3.00,468.17,1.3500,78.40,46.53,124.0000,-10.5,14.2,-0.8,-11.8,yes,1
+Industrials,168,TIINDIA,Tube Investments of India Limited,corporate,34.5,7,0.0995,0.1710,6.00,6.00,-272.00,0.1000,67.70,14.60,2183.0000,-25.7,-20.2,-30.4,-34.5,no,0
+Industrials,169,CARBORUNIV,Carborundum Universal Limited,corporate,34.2,7,0.0692,0.1050,10.00,7.00,56.99,0.1100,90.10,27.93,1142.0000,9.5,32.2,26.1,-10.1,yes,3
+Industrials,170,ROSSTECH,Rossell Techsys Limited,corporate,34.2,6,0.1570,0.1150,395.00,,-105.39,2.6400,220.00,29.71,1553.0000,45.2,60.7,120.0,-7.3,yes,3
+Industrials,171,UNIVCABLES,Universal Cables Limited,corporate,34.0,7,0.0890,0.1170,15.00,11.00,-206.36,0.6200,26.20,51.88,1523.0000,22.8,92.4,117.0,-15.0,yes,3
+Industrials,172,PRINCEPIPE,Prince Pipes and Fittings Limited,corporate,33.9,7,0.0460,0.0603,-15.00,-1.00,311.66,0.0900,27.90,49.95,273.0000,-3.5,7.3,-22.0,-21.2,no,1
+Industrials,173,PRECWIRE,Precision Wires India Limited,corporate,33.4,5,0.0888,0.1690,,,-20.69,0.1400,514.00,34.02,460.0000,24.2,38.0,127.6,-9.0,yes,3
+Industrials,174,ONEPOINT,One Point One Solutions Limited,corporate,33.3,7,0.0717,0.0959,34.00,18.00,-187.76,0.4900,48.50,24.15,85.0000,49.6,60.9,75.8,0.0,yes,3
+Industrials,175,PSPPROJECT,PSP Projects Limited,corporate,33.1,7,0.0455,0.0788,-27.00,16.00,129.85,0.2600,41.40,45.88,782.0000,-29.3,8.6,-1.5,-31.2,no,1
+Industrials,176,PNCINFRA,PNC Infratech Limited,corporate,32.8,7,0.0241,0.0797,-19.00,-13.00,4266.96,0.7600,6.57,59.16,146.0000,-40.7,-22.3,-48.9,-49.7,no,0
+Industrials,177,BHARATFORG,Bharat Forge Limited,corporate,32.1,7,0.1200,0.1260,5.00,4.00,346.15,0.7600,89.30,29.40,1855.0000,-13.8,1.7,49.6,-19.3,no,2
+Industrials,178,CYIENTDLM,Cyient DLM Limited,corporate,31.3,7,0.0749,0.0990,21.00,4.00,9.24,0.1700,97.80,25.09,1013.0000,80.1,202.4,96.5,-3.0,yes,3
+Industrials,179,VISAKAIND,Visaka Industries Limited,corporate,30.7,7,0.0168,0.0682,-35.00,1.00,146.07,0.3700,10.80,65.09,88.0000,0.2,35.8,6.3,-18.7,yes,3
+Industrials,180,TEGA,Tega Industries Limited,corporate,30.6,7,0.0594,0.0814,11.00,3.00,214.40,0.1200,492.61,26.74,1917.0000,12.4,11.0,-2.8,-12.0,yes,2
+Industrials,181,STERTOOLS,Sterling Tools Limited,corporate,30.5,7,0.0309,0.0724,11.00,6.00,1.32,0.2800,41.10,55.13,217.0000,-8.3,-2.3,-27.9,-30.6,no,0
+Industrials,182,ELECTCAST,Electrosteel Castings Limited,corporate,30.1,7,0.0304,0.0500,-24.00,-10.00,1016.54,0.2600,29.60,60.39,78.0000,-0.3,-7.4,-19.4,-21.2,no,0
+Industrials,183,IONEXCHANG,Ion Exchange (India) Limited,corporate,30.0,7,0.1200,0.1420,-7.00,12.00,-282.60,0.3600,51.80,31.03,386.0000,-12.7,0.2,-3.1,-17.9,no,1
+Industrials,184,MMFL,M M Forgings Limited,corporate,29.7,7,0.1050,0.0897,-4.00,3.00,37.73,1.2700,23.80,48.97,529.0000,6.8,25.5,83.1,-19.0,yes,3
+Industrials,185,OMINFRAL,Om Infra Limited,corporate,29.7,7,0.0273,0.0470,-2.00,-13.00,-11.44,0.1100,20.80,53.33,70.0000,-22.1,-24.1,-43.7,-41.8,no,0
+Industrials,186,TITAGARH,Titagarh Rail Systems Limited,corporate,29.4,7,0.0678,0.1090,12.00,4.00,-46.44,0.2500,52.80,24.21,756.0000,-11.3,9.3,-15.1,-18.4,no,1
+Industrials,187,THERMAX,Thermax Limited,corporate,29.0,7,0.1060,0.1390,13.00,8.00,-410.85,0.4200,71.40,23.27,3256.0000,-25.4,-15.2,2.9,-36.4,no,1
+Industrials,188,HGINFRA,H.G. Infra Engineering Limited,corporate,28.3,7,0.0852,0.1130,-11.00,9.00,-704.34,1.5400,10.30,58.34,409.0000,-27.6,-27.1,-56.9,-56.9,no,0
+Industrials,189,JSWINFRA,JSW Infrastructure Limited,corporate,27.6,5,0.1530,0.1360,,,-470.14,0.6300,51.60,31.88,340.0000,-2.8,29.5,10.8,-8.1,yes,2
+Industrials,190,HLEGLAS,HLE Glascoat Limited,corporate,27.5,7,0.1060,0.1210,-8.00,4.00,105.56,0.6500,72.60,17.57,411.0000,3.8,35.7,-22.6,-36.7,yes,2
+Industrials,191,PDSL,PDS Limited,corporate,27.4,7,0.0648,0.1250,-32.00,-18.00,717.99,0.7200,39.90,50.76,342.0000,-13.8,14.1,10.4,-19.1,no,2
+Industrials,192,GMMPFAUDLR,GMM Pfaudler Limited,corporate,27.1,7,0.0669,0.1360,-9.00,-1.00,310.86,0.8600,47.20,22.56,1329.0000,61.7,39.1,19.6,-15.6,yes,3
+Industrials,193,KNRCON,KNR Constructions Limited,corporate,25.0,7,0.0870,0.1040,-36.00,-18.00,-162.74,0.4900,9.32,55.20,113.0000,-11.0,-5.6,-41.4,-41.5,no,0
+Industrials,194,VASCONEQ,Vascon Engineers Limited,corporate,25.0,7,0.0222,0.0468,-34.00,7.00,-126.70,0.2600,24.80,51.75,30.0000,-6.9,-14.9,-55.3,-56.8,no,0
+Industrials,195,WCIL,Western Carriers (India) Limited,corporate,24.9,7,0.0458,0.0683,-18.00,4.00,-102.36,0.2600,26.90,52.57,98.0000,1.8,0.6,-21.4,-28.2,no,2
+Industrials,196,DBL,Dilip Buildcon Limited,corporate,23.8,6,0.0555,0.1310,,-12.00,-2033.64,1.1800,11.50,52.43,394.0000,-4.4,-10.1,-23.7,-23.1,no,0
+Industrials,197,SIMPLEXINF,Simplex Infrastructures Limited,corporate,23.6,7,0.0509,0.0238,27.00,-24.00,17.21,1.6800,43.50,44.85,262.0000,-6.7,15.8,-12.3,-20.9,yes,1
+Industrials,198,PRAJIND,Praj Industries Limited,corporate,22.5,7,0.0148,0.0612,-16.00,-6.00,155.72,0.1300,105.00,24.72,288.0000,-18.3,-16.3,-16.1,-30.9,no,0
+Industrials,199,BEML,BEML Limited,corporate,21.0,7,0.0478,0.0766,-1.00,4.00,-262.75,0.1100,92.20,12.44,1959.0000,4.3,19.4,-11.4,-13.2,yes,2
+Industrials,200,ASIANTILES,Asian Granito India Limited,corporate,20.9,7,0.0127,0.0285,27.00,-7.00,-39.92,0.2900,121.00,57.88,54.0000,4.7,-30.9,-10.7,-34.3,no,1
+Industrials,201,GRAPHITE,Graphite India Limited,corporate,20.4,7,0.0311,0.0458,-8.00,-1.00,-169.78,0.0600,71.00,44.77,780.0000,26.9,23.6,42.2,-8.4,yes,3
+Industrials,202,IRCON,Ircon International Limited,corporate,19.6,7,0.0819,0.0927,-11.00,-5.00,-1150.75,0.8600,19.00,48.79,107.0000,-17.9,-21.3,-38.4,-40.2,no,0
+Industrials,203,GODREJIND,Godrej Industries Limited,corporate,18.6,6,0.0926,0.0817,,2.00,-9883.04,4.6100,28.00,36.75,1031.0000,-25.8,11.6,-5.4,-30.0,no,1
+Industrials,204,AFCONS,Afcons Infrastructure Limited,corporate,17.7,7,0.0561,0.1390,-7.00,-1.00,-499.28,0.6700,43.90,41.97,245.0000,-16.6,-20.4,-47.4,-46.9,no,0
+Industrials,205,RVNL,Rail Vikas Nigam Limited,corporate,17.5,7,0.0902,0.1080,-14.00,0.00,-1950.33,0.4900,45.70,23.16,197.0000,-14.4,-28.4,-42.4,-49.7,no,0
+Industrials,206,RKFORGE,Ramkrishna Forgings Limited,corporate,14.2,7,0.0251,0.0560,-27.00,8.00,-85.35,0.7400,112.00,27.19,689.0000,23.7,28.8,22.9,-9.3,yes,3
+Real Estate,1,EFCIL,EFC (I) Limited,corporate,78.5,7,0.3340,0.1980,450.00,303.00,100.72,1.7400,9.99,53.43,177.0000,-15.9,-13.9,-45.3,-46.1,no,0
+Real Estate,2,RAYMONDREL,Raymond Realty Limited,corporate,71.2,6,0.3630,0.2960,553.00,,-990.32,0.6500,14.80,64.08,666.0000,-6.3,51.8,12.0,-8.7,yes,2
+Real Estate,3,LODHA,Lodha Developers Limited,corporate,70.7,7,0.1550,0.1640,52.00,16.00,709.10,0.4200,26.20,36.27,1068.0000,-6.5,30.7,-7.1,-18.5,yes,1
+Real Estate,4,GANESHHOU,Ganesh Housing Limited,corporate,69.1,5,0.1600,0.1880,,,29.51,0.2500,21.50,59.99,682.7500,-20.1,16.6,-17.0,-21.5,no,1
+Real Estate,5,OBEROIRLTY,Oberoi Realty Limited,corporate,66.7,7,0.1460,0.1730,-6.00,15.00,743.25,0.1600,23.60,46.75,1713.0000,-11.1,1.2,7.7,-12.8,yes,2
+Real Estate,6,ALEMBICLTD,Alembic Limited,corporate,64.1,7,0.1300,0.0607,11.00,23.00,43.41,0.0000,7.87,72.06,98.0000,12.8,18.6,2.1,-12.3,yes,3
+Real Estate,7,AJMERA,Ajmera Realty & Infra India Limited,corporate,63.2,7,0.1150,0.1430,21.00,25.00,39.86,0.5100,15.00,63.73,120.0000,-12.7,-1.8,-43.6,-44.9,no,0
+Real Estate,8,AGIIL,AGI Infra Limited,corporate,61.6,7,0.2500,0.2020,26.00,14.00,-52.02,0.4000,30.60,37.33,248.0000,-28.0,-31.3,-9.8,-41.0,no,0
+Real Estate,9,ANANTRAJ,Anant Raj Limited,corporate,59.2,7,0.1120,0.1210,41.00,32.00,-637.50,0.1200,35.00,40.59,552.0000,-2.6,15.2,-18.5,-15.6,yes,1
+Real Estate,10,ARVSMART,Arvind SmartSpaces Limited,corporate,54.2,7,0.1420,0.1240,3.00,27.00,-217.48,0.9000,15.00,32.20,609.0000,-1.1,2.7,0.8,-13.2,yes,2
+Real Estate,11,MAHLIFE,Mahindra Lifespace Developers Limited,corporate,53.5,7,0.0991,0.0764,32.00,22.00,-563.07,0.1800,24.20,54.79,350.0000,-8.0,2.4,-7.7,-18.0,no,1
+Real Estate,12,DLF,DLF Limited,corporate,49.3,7,0.0950,0.0632,15.00,0.00,6218.19,0.0100,38.20,34.76,671.0000,-1.8,16.0,-11.1,-15.4,yes,1
+Real Estate,13,PHOENIXLTD,The Phoenix Mills Limited,corporate,48.5,7,0.1100,0.1240,6.00,5.00,1028.90,0.4800,52.70,23.20,1925.0000,-12.2,7.0,15.4,-13.0,yes,2
+Real Estate,14,PURVA,Puravankara Limited,corporate,48.1,7,0.0354,0.1120,38.00,53.00,281.38,3.1300,31.30,46.78,204.0000,-9.3,-1.3,-16.4,-24.1,no,0
+Real Estate,15,SOBHA,Sobha Limited,corporate,46.6,7,0.0416,0.0686,46.00,17.00,221.41,0.2200,54.80,47.56,1218.0000,-22.2,-10.2,-19.5,-31.5,no,0
+Real Estate,16,MARATHON,Marathon Nextgen Realty Limited,corporate,44.5,7,0.0469,0.0760,16.00,-27.00,-57.53,0.0400,12.40,56.73,364.0000,-10.4,-23.7,-37.6,-46.5,no,0
+Real Estate,17,SHRIRAMPPS,Shriram Properties Limited,corporate,42.1,7,0.0678,0.0779,-48.00,13.00,-19.62,0.4200,12.60,58.89,69.0000,-23.5,-13.8,-25.7,-31.0,no,0
+Real Estate,18,SUNTECK,Sunteck Realty Limited,corporate,35.8,6,0.0585,0.0748,,-8.00,-589.17,0.2100,18.60,56.06,274.0000,-14.2,-14.4,-38.2,-42.0,no,0
+Real Estate,19,BRIGADE,Brigade Enterprises Limited,corporate,31.9,7,0.1050,0.1050,-7.00,6.00,-1875.66,0.9300,27.90,41.57,592.0000,4.8,4.3,-16.5,-25.4,yes,2
+Real Estate,20,PRESTIGE,Prestige Estates Projects Limited,corporate,29.0,7,0.0753,0.1040,-28.00,-2.00,339.80,1.0900,56.40,24.45,1483.0000,-16.0,9.1,-11.9,-20.3,no,1
+Real Estate,21,GODREJPROP,Godrej Properties Limited,corporate,26.6,7,0.0882,0.0763,-37.00,7.00,-2409.38,0.8300,29.70,37.99,1620.0000,-26.4,-9.1,-26.0,-33.2,no,0
+Real Estate,22,KALPATARU,Kalpataru Limited,corporate,19.8,6,0.0273,0.0127,,-15.00,710.66,2.2300,44.10,59.49,263.0000,-7.6,-14.2,-30.0,-34.6,no,0
+Real Estate,23,PROZONER,Prozone Realty Limited,corporate,17.7,7,0.0222,0.0605,3.00,-1.00,68.76,1.4500,238.73,51.98,54.0000,23.9,-9.1,-12.4,-27.5,yes,1
+Renewable energy,,ORIANA,Oriana Power Limited,corporate,,0,0.3960,0.3970,,,184.36,0.6700,11.10,48.23,2077.8000,-80.7,-85.1,-89.5,-90.4,no,0
+Technology,1,WEBELSOLAR,Websol Energy System Limited,corporate,78.1,5,0.6690,0.6320,,,75.32,0.2100,9.09,36.54,68.0000,-33.5,-17.9,-44.9,-51.7,no,0
+Technology,2,CAMS,Computer Age Management Services Limited,corporate,76.7,5,0.3630,0.4700,,,443.71,0.0500,35.20,36.14,704.0000,-8.8,-0.4,-8.4,-16.0,no,0
+Technology,3,ZENSARTECH,Zensar Technologies Limited,corporate,76.3,5,0.1730,0.2280,,,717.10,0.0200,13.70,62.13,495.0000,-10.3,-13.9,-38.9,-41.2,no,0
+Technology,4,HEXT,Hexaware Technologies Limited,corporate,73.7,5,0.2490,0.3010,,,1571.60,0.1000,24.20,36.84,584.0000,0.2,20.5,-19.4,-28.1,yes,2
+Technology,5,PERSISTENT,Persistent Systems Limited,corporate,72.3,5,0.2720,0.3440,,,1558.55,0.0600,47.60,43.15,5831.0000,16.1,10.8,12.1,-8.9,yes,3
+Technology,6,BORORENEW,Borosil Renewables Limited,corporate,72.1,7,0.2570,0.2530,61.00,31.00,224.56,0.1100,17.10,44.55,433.0000,-33.4,-9.6,-34.2,-39.5,no,0
+Technology,7,OFSS,Oracle Financial Services Software Limited,corporate,71.8,7,0.3260,0.4530,16.00,10.00,2586.60,0.0000,27.00,44.01,10185.0000,-9.4,51.5,19.8,-15.9,yes,2
+Technology,8,TCS,Tata Consultancy Services Limited,corporate,71.4,7,0.5180,0.6300,10.00,5.00,47948.00,0.1000,14.90,34.46,2369.0000,2.0,-8.0,-22.7,-30.4,no,1
+Technology,9,SAKSOFT,Saksoft Limited,corporate,70.5,5,0.1960,0.2550,,,166.83,0.0600,13.90,64.30,143.0000,-21.8,3.5,-27.0,-36.4,no,1
+Technology,10,INFOBEAN,InfoBeans Technologies Limited,corporate,70.0,5,0.2320,0.2920,,,70.67,0.0400,18.00,58.55,161.0000,-3.4,-11.1,30.7,-37.1,no,1
+Technology,11,KERNEX,Kernex Microsystems (India) Limited,corporate,69.8,7,0.4350,0.4780,82.00,497.00,-114.34,0.6500,15.40,44.20,1756.0000,-20.3,50.6,42.5,-31.5,yes,2
+Technology,12,NEWGEN,Newgen Software Technologies Limited,corporate,69.8,5,0.1960,0.2500,,,222.11,0.0200,19.70,45.78,487.0000,-16.3,4.3,-46.4,-53.4,no,1
+Technology,13,EMMVEE,Emmvee Photovoltaic Power Limited,corporate,69.6,7,0.5070,0.4460,152.00,15.00,-452.91,0.1000,16.30,32.06,284.0000,-11.6,24.0,,-19.1,yes,1
+Technology,14,KSOLVES,Ksolves India Limited,corporate,68.9,7,1.3700,1.3200,10.00,28.00,29.18,0.1900,15.70,38.81,249.0000,-16.2,-19.2,-19.1,-29.0,no,0
+Technology,15,STYL,Seshaasai Technologies Limited,corporate,68.6,5,0.2330,0.2770,,,179.23,0.0600,21.20,50.42,342.0000,-11.9,50.0,-19.3,-18.7,yes,1
+Technology,16,IVALUE,iValue Infosolutions Limited,corporate,67.4,5,0.1980,0.2540,,,107.77,0.1200,11.90,67.50,233.0000,-25.5,-6.5,-23.7,-29.9,no,0
+Technology,17,WAAREEENER,Waaree Energies Limited,corporate,66.8,7,0.3250,0.3840,94.00,48.00,-3254.82,0.2200,17.50,38.22,2510.0000,-14.1,-27.4,-28.8,-33.2,no,0
+Technology,18,INFY,Infosys Limited,corporate,66.7,7,0.3190,0.4000,9.00,6.00,373.30,0.1000,13.90,36.70,1116.0000,-4.9,-16.9,-27.8,-37.2,no,0
+Technology,19,KFINTECH,KFin Technologies Limited,corporate,66.5,5,0.2160,0.2920,,,258.68,0.0300,43.80,34.55,893.0000,0.2,-0.1,-21.3,-23.4,no,1
+Technology,20,SONATSOFTW,Sonata Software Limited,corporate,63.5,7,0.2820,0.3070,11.00,14.00,424.43,0.3800,13.80,50.89,250.0000,-18.8,3.2,-30.7,-35.9,no,1
+Technology,21,COFORGE,Coforge Limited,corporate,63.3,5,0.2140,0.2350,,,1049.20,0.0800,44.60,41.64,1936.0000,22.9,53.1,10.4,-6.6,yes,3
+Technology,22,KPITTECH,KPIT Technologies Limited,corporate,62.8,5,0.2090,0.2630,,,1052.20,0.2400,22.60,45.89,532.0000,-9.5,-29.2,-56.4,-60.3,no,0
+Technology,23,ECLERX,eClerx Services Limited,corporate,62.7,7,0.2840,0.3440,6.00,15.00,754.34,0.1500,25.40,38.49,1936.0000,10.0,30.3,-8.8,-23.6,yes,2
+Technology,24,HCLTECH,HCL Technologies Limited,corporate,62.5,7,0.2380,0.3040,3.00,6.00,18553.00,0.0800,18.90,38.14,1371.0000,11.7,-7.0,-9.8,-23.2,no,1
+Technology,25,PACEDIGITK,Pace Digitek Limited,corporate,60.7,7,0.1760,0.2140,234.00,111.00,-932.15,0.4400,11.80,71.24,165.0000,-19.9,3.8,-23.8,-28.2,no,1
+Technology,26,VIKRAMSOLR,Vikram Solar Limited,corporate,60.0,5,0.2140,0.3060,,,-92.55,0.1900,14.40,69.29,143.0000,-25.8,-35.0,-56.0,-59.2,no,0
+Technology,27,SILVERTUC,Silver Touch Technologies Limited,corporate,59.7,7,0.2440,0.2980,61.00,27.00,-10.47,0.1900,38.10,36.04,132.0000,-35.3,1.4,-82.9,-88.5,no,1
+Technology,28,TANLA,Tanla Platforms Limited,corporate,59.2,7,0.2140,0.2630,-7.00,-13.00,476.54,0.0200,13.30,53.32,572.0000,-4.3,15.0,-24.4,-25.0,yes,1
+Technology,29,TATAELXSI,Tata Elxsi Limited,corporate,59.1,7,0.3930,0.6000,-3.00,6.00,653.30,0.0000,209.00,31.50,3674.0000,-8.9,-22.3,-36.0,-41.4,no,0
+Technology,30,BSOFT,Birlasoft Limited,corporate,58.7,7,0.1410,0.2120,18.00,5.00,436.58,0.0300,14.00,63.42,310.0000,0.2,-19.5,-15.2,-36.9,no,1
+Technology,31,DSSL,Dynacons Systems & Solutions Limited,corporate,58.6,5,0.3100,0.3030,,,2.59,0.7500,15.50,53.26,1021.8000,-20.8,-5.7,6.9,-47.0,no,1
+Technology,32,DIXON,Dixon Technologies (India) Limited,corporate,57.2,5,0.1890,0.2920,,,714.78,0.2100,41.50,32.64,12898.0000,-4.4,21.7,-25.7,-24.1,yes,1
+Technology,33,ZAGGLE,Zaggle Prepaid Ocean Services Limited,corporate,56.9,7,0.1040,0.1400,80.00,50.00,-158.58,0.0400,17.40,58.93,171.0000,-21.9,-33.6,-52.9,-58.6,no,0
+Technology,34,AURIONPRO,Aurionpro Solutions Limited,corporate,56.8,7,0.1320,0.1630,41.00,28.00,-114.59,0.0300,16.10,60.93,620.0000,-29.4,-29.8,-48.5,-49.5,no,0
+Technology,35,LGEINDIA,LG Electronics India Limited,corporate,56.8,7,0.2470,0.3230,8.00,7.00,549.01,0.0600,65.40,33.18,1727.0000,12.7,14.7,,-3.3,yes,2
+Technology,36,NPST,Network People Services Technologies Limited,corporate,56.3,7,0.1500,0.1970,84.00,68.00,-92.76,0.0300,85.50,36.26,1831.0000,15.6,48.3,-4.5,-8.6,yes,2
+Technology,37,RSYSTEMS,R Systems International Limited,corporate,53.9,7,0.2440,0.1950,23.00,11.00,175.87,0.3400,14.80,59.75,261.0000,8.9,6.6,-32.0,-34.9,no,2
+Technology,38,SOLARWORLD,Solarworld Energy Solutions Limited,corporate,53.7,5,0.2080,0.2380,,,-109.22,0.3000,9.39,73.21,124.0000,-40.3,-31.6,-62.7,-63.2,no,0
+Technology,39,NETWEB,Netweb Technologies India Limited,corporate,53.3,5,0.3280,0.3750,,,159.51,0.3900,115.00,43.43,4776.0000,12.8,49.9,27.6,-11.5,yes,3
+Technology,40,TECHM,Tech Mahindra Limited,corporate,52.6,7,0.1750,0.2310,2.00,5.00,5476.30,0.0700,28.40,30.91,1629.0000,2.7,8.9,8.9,-11.6,yes,3
+Technology,41,SYRMA,Syrma SGS Technology Limited,corporate,52.5,7,0.1400,0.1680,75.00,57.00,97.81,0.1400,88.00,35.12,1701.0000,18.9,96.3,103.8,-5.2,yes,3
+Technology,42,FRACTAL,Fractal Analytics Limited,corporate,52.3,7,0.1200,0.1260,230.00,23.00,190.30,0.1300,37.40,41.58,726.0000,-14.3,-15.9,,-35.2,no,0
+Technology,43,FSL,Firstsource Solutions Limited,corporate,52.2,7,0.1760,0.1680,27.00,28.00,1018.25,0.6700,25.80,38.82,285.0000,10.2,34.8,-9.4,-19.0,yes,2
+Technology,44,UNIECOM,Unicommerce eSolutions Limited,corporate,52.2,7,0.1550,0.2110,64.00,10.00,44.87,0.0500,44.60,31.65,85.0000,-3.5,-9.3,-38.1,-39.3,no,0
+Technology,45,DCI,DC Infotech and Communication Limited,corporate,52.1,7,0.2360,0.2290,44.00,27.00,-43.24,0.8100,24.60,44.45,332.0000,14.9,-2.6,31.9,-22.3,yes,2
+Technology,46,TATATECH,Tata Technologies Limited,corporate,51.3,7,0.1630,0.2090,37.00,14.00,742.11,0.2400,46.40,38.93,725.0000,-4.4,31.1,4.8,-17.7,yes,2
+Technology,47,ONWARDTEC,Onward Technologies Limited,corporate,51.2,5,0.1660,0.2060,,,45.97,0.1600,21.50,53.76,362.4000,14.1,32.9,8.8,-1.9,yes,3
+Technology,48,WIPRO,Wipro Limited,corporate,50.1,7,0.1550,0.1780,10.00,2.00,13371.30,0.2300,12.70,58.66,174.0000,-5.0,-17.1,-29.5,-36.7,no,0
+Technology,49,PREMIERENE,Premier Energies Limited,corporate,49.5,7,0.4100,0.3270,124.00,3.00,-1736.69,0.8600,24.70,30.78,926.0000,-18.4,-7.7,-12.8,-19.6,no,0
+Technology,50,RATEGAIN,RateGain Travel Technologies Limited,corporate,49.2,7,0.1190,0.1390,118.00,30.00,229.56,0.4700,39.60,35.67,873.0000,-9.4,54.7,30.0,-12.9,yes,2
+Technology,51,XCHANGING,Xchanging Solutions Limited,corporate,48.7,7,0.1580,0.1800,36.00,3.00,-12.08,0.1800,11.20,66.29,61.0000,-4.1,0.3,-27.0,-34.7,no,1
+Technology,52,REDINGTON,Redington Limited,corporate,47.9,7,0.1690,0.1840,5.00,22.00,48.91,0.2800,17.00,62.58,394.0000,37.2,81.4,41.9,-6.0,yes,3
+Technology,53,INTELLECT,Intellect Design Arena Limited,corporate,47.7,7,0.1240,0.1600,17.00,4.00,290.97,0.0500,23.00,48.56,642.0000,-21.7,-9.1,-39.8,-50.5,no,0
+Technology,54,EXCELSOFT,Excelsoft Technologies Limited,corporate,47.7,7,0.0985,0.1360,26.00,12.00,-18.86,0.0100,19.40,65.81,84.0000,2.8,-5.7,,-35.7,no,1
+Technology,55,MAPMYINDIA,C. E. Info Systems Limited,corporate,47.6,7,0.1200,0.1910,2.00,16.00,50.93,0.0100,36.40,24.18,917.0000,-21.8,0.0,-48.5,-52.7,no,0
+Technology,56,RPTECH,Rashi Peripherals Limited,corporate,47.2,7,0.1470,0.1700,29.00,18.00,105.44,0.4900,18.50,59.64,886.0000,12.8,107.1,163.0,-8.7,yes,3
+Technology,57,EBGNG,GNG Electronics Limited,corporate,47.1,7,0.2680,0.2020,65.00,27.00,-238.15,0.5900,55.70,42.97,718.0000,17.0,64.2,115.3,-6.1,yes,3
+Technology,58,ASTRAMICRO,Astra Microwave Products Limited,corporate,46.6,7,0.1600,0.2030,32.00,13.00,304.09,0.2200,84.00,36.49,1641.0000,-2.6,64.4,54.4,-10.0,yes,2
+Technology,59,RELTD,Ravindra Energy Limited,corporate,45.7,7,0.1910,0.1440,183.00,151.00,-281.40,1.3600,46.50,26.31,143.0000,-21.6,1.0,-6.5,-25.6,no,1
+Technology,60,EMUDHRA,eMudhra Limited,corporate,45.4,7,0.1260,0.1570,18.00,18.00,-52.52,0.0300,39.80,18.91,548.0000,17.5,11.3,-19.6,-18.6,yes,2
+Technology,61,MPHASIS,Mphasis Limited,corporate,44.6,7,0.1850,0.2210,0.00,0.00,934.78,0.2400,24.40,31.39,2454.0000,2.0,7.3,-9.7,-15.9,yes,2
+Technology,62,DATAMATICS,Datamatics Global Services Limited,corporate,43.9,7,0.1600,0.2040,-2.00,-3.00,284.42,0.1400,18.10,46.20,798.0000,-11.6,9.2,-11.3,-22.2,no,1
+Technology,63,MOSCHIP,MosChip Technologies Limited,corporate,43.8,7,0.1100,0.1100,77.00,45.00,62.53,0.2200,116.00,25.16,187.0000,-23.1,6.8,-29.0,-32.1,no,1
+Technology,64,AVALON,Avalon Technologies Limited,corporate,43.4,7,0.1650,0.1930,45.00,20.00,3.55,0.3000,114.00,36.49,2133.0000,30.0,117.6,86.5,-10.4,yes,3
+Technology,65,AMAGI,Amagi Media Labs Limited,corporate,42.7,7,0.1030,0.0802,28.00,44.00,-32.45,0.0200,123.00,22.70,572.0000,-1.6,61.9,,-16.1,yes,1
+Technology,66,RISHABH,Rishabh Instruments Limited,corporate,41.4,7,0.1200,0.1450,31.00,11.00,-1.91,0.1100,33.00,47.49,680.0000,5.6,50.8,85.2,-17.1,yes,3
+Technology,67,BBOX,Black Box Limited,corporate,40.2,5,0.2570,0.2160,,,11.80,0.9000,57.40,44.72,906.6000,4.9,75.1,58.9,-15.4,yes,3
+Technology,68,INNOVANA,Innovana Thinklabs Limited,corporate,39.9,7,0.1500,0.1580,24.00,3.00,13.53,0.2100,21.20,55.61,302.0000,-4.8,-18.3,-38.1,-40.1,no,0
+Technology,69,BLACKBUCK,BlackBuck Limited,corporate,39.5,7,0.1220,0.1280,37.00,-1.00,57.51,0.0400,61.40,24.46,604.0000,-0.5,1.9,-18.0,-20.7,no,1
+Technology,70,PINELABS,Pine Labs Limited,corporate,38.5,7,0.0246,0.0415,66.00,15.00,157.01,0.0700,148.00,39.38,169.0000,7.5,-5.8,,-32.8,no,1
+Technology,71,PARACABLES,Paramount Communications Limited,corporate,37.6,7,0.0801,0.1240,8.00,34.00,-90.92,0.1600,30.00,59.28,57.0000,-15.4,48.8,25.8,-25.6,yes,2
+Technology,72,IZMO,IZMO Limited,corporate,36.6,7,0.1240,0.1260,-9.00,6.00,-13.31,0.0400,23.10,37.55,827.0000,-22.3,18.0,-20.3,-25.9,yes,1
+Technology,73,HAPPSTMNDS,Happiest Minds Technologies Limited,corporate,36.3,7,0.1380,0.1330,4.00,9.00,254.25,0.8800,20.80,46.01,337.0000,-19.6,-15.5,-35.6,-39.2,no,0
+Technology,74,ADSL,Allied Digital Services Limited,corporate,35.6,6,0.0482,0.0739,,23.00,-97.76,0.2200,15.70,62.03,108.0000,-12.8,-4.9,-43.0,-42.0,no,0
+Technology,75,PROTEAN,Protean eGov Technologies Limited,corporate,34.4,7,0.1000,0.1270,-3.00,10.00,11.69,0.0800,30.10,48.23,652.0000,7.3,18.7,-25.8,-27.7,yes,2
+Technology,76,KAYNES,Kaynes Technology India Limited,corporate,33.8,7,0.0869,0.1270,33.00,25.00,-1840.71,0.1900,63.60,23.32,3267.0000,-1.5,-16.5,-52.6,-53.9,no,0
+Technology,77,SWELECTES,Swelect Energy Systems Limited,corporate,32.4,7,0.0534,0.0800,47.00,18.00,-146.40,0.8700,22.20,60.20,627.0000,-3.5,3.4,-34.4,-31.4,yes,1
+Technology,78,CAPILLARY,Capillary Technologies India Limited,corporate,28.9,7,0.0295,0.0342,27.00,12.00,-212.71,0.0500,88.60,23.05,544.0000,9.3,0.8,,-24.6,yes,2
+Technology,79,PAYTM,One97 Communications Limited,corporate,24.9,7,0.0464,0.0496,31.00,-1.00,-1222.00,0.0100,136.00,20.00,1695.0000,19.9,49.7,32.6,-10.5,yes,3
+Technology,80,PGEL,PG Electroplast Limited,corporate,24.3,7,0.0670,0.1030,41.00,3.00,-718.65,0.2000,73.40,17.19,527.0000,-13.2,7.2,-10.6,-17.3,no,1
+Technology,81,AVANTEL,Avantel Limited,corporate,23.1,7,0.0529,0.0963,-9.00,13.00,-82.66,0.1000,233.00,16.67,152.0000,-16.9,-0.5,-21.3,-24.4,no,0
+Technology,82,GENESYS,Genesys International Corporation Limited,corporate,22.3,7,0.0572,0.0832,-14.00,15.00,-43.95,0.2500,48.10,37.51,240.0000,-23.4,1.0,-45.1,-55.6,no,1
+Technology,83,IKIO,IKIO Technologies Limited,corporate,21.8,7,0.0713,0.0949,-16.00,-11.00,-65.40,0.1200,30.60,39.72,183.0000,-15.9,26.9,-13.0,-22.3,yes,1
+Technology,84,BIRLACABLE,Birla Cable Limited,corporate,18.2,7,0.0626,0.0896,-21.00,-1.00,-23.42,0.4700,24.30,27.97,370.0000,99.7,159.4,142.9,-7.9,yes,3
+Technology,85,OPTIEMUS,Optiemus Infracom Limited,corporate,14.5,7,0.0915,0.1090,-16.00,7.00,-324.48,0.4800,98.90,16.53,782.0000,32.7,101.6,11.2,-15.6,yes,3
+Technology,86,HFCL,HFCL Limited,corporate,13.9,7,0.0698,0.1080,0.00,1.00,-723.44,0.3900,69.90,17.67,244.0000,20.8,198.9,236.4,-5.6,yes,3
+Technology,87,STLTECH,Sterlite Technologies Limited,corporate,12.3,7,0.0124,0.0765,-72.00,-23.00,327.00,0.8600,210.00,20.66,878.0000,80.5,296.8,715.5,-5.2,yes,3
+Utilities,1,GKENERGY,GK Energy Limited,corporate,88.9,7,0.3730,0.4140,171.00,75.00,-49.04,0.2300,9.77,63.46,108.0000,-23.9,-7.0,-42.4,-54.1,no,0
+Utilities,2,ENRIN,Siemens Energy India Limited,corporate,80.9,5,0.5050,0.6780,,,3454.10,0.0400,73.30,25.86,3055.0000,-9.6,7.5,-3.6,-20.9,no,1
+Utilities,3,GIPCL,Gujarat Industries Power Company Limited,corporate,70.7,7,0.1420,0.1620,29.00,3.00,-1669.77,0.2200,7.34,69.34,170.0000,1.0,17.4,-7.4,-19.3,yes,2
+Utilities,4,KPIGREEN,KPI Green Energy Limited,corporate,67.9,7,0.1690,0.1370,69.00,60.00,-2553.12,1.7100,14.20,53.76,325.0000,-18.9,-22.4,-28.1,-39.8,no,0
+Utilities,5,PTC,PTC India Limited,corporate,62.1,7,0.1020,0.1340,6.00,3.00,2812.75,0.3000,8.75,73.53,150.0000,0.8,3.2,8.3,-23.0,no,3
+Utilities,6,NTPC,NTPC Limited,corporate,60.9,7,0.1510,0.0892,11.00,0.00,6852.03,1.3300,10.90,63.81,315.0000,-10.8,-19.6,-7.6,-24.3,no,0
+Utilities,7,BAJEL,Bajel Projects Limited,corporate,58.9,7,0.0410,0.1100,125.00,61.00,-12.68,0.4900,67.10,49.44,157.0000,-15.5,-8.1,-22.0,-25.8,no,0
+Utilities,8,ADANIPOWER,Adani Power Limited,corporate,58.9,7,0.2110,0.1720,2.00,7.00,-2836.44,0.8400,25.20,34.34,195.0000,-18.6,1.6,19.3,-26.0,no,2
+Utilities,9,TORNTPOWER,Torrent Power Limited,corporate,55.7,7,0.1250,0.1370,6.00,5.00,-2240.46,0.7300,25.80,43.94,1255.0000,-19.8,-20.0,-7.2,-33.5,no,0
+Utilities,10,CESC,CESC Limited,corporate,55.0,7,0.1200,0.1090,2.00,7.00,141.29,1.7300,11.60,60.51,137.0000,-11.2,-12.2,-14.5,-28.9,no,0
+Utilities,11,GAIL,GAIL (India) Limited,corporate,54.3,7,0.0871,0.0967,10.00,-1.00,2442.36,0.2800,11.20,63.34,168.0000,-2.5,8.7,-4.4,-7.9,yes,1
+Utilities,12,POWERGRID,Power Grid Corporation of India Limited,corporate,51.5,7,0.1530,0.0910,-2.00,-2.00,3651.47,1.4700,14.60,52.57,249.0000,-13.0,-17.1,-10.5,-22.4,no,0
+Utilities,13,INOXGREEN,Inox Green Energy Services Limited,corporate,46.7,7,0.0513,0.0811,40.00,-1.00,65.08,0.0500,42.10,37.26,126.0000,-33.5,-22.7,-49.0,-54.6,no,0
+Utilities,14,ADANIENSOL,Adani Energy Solutions Limited,corporate,46.5,7,0.0944,0.0965,50.00,70.00,-3435.12,1.9300,54.40,30.05,1365.0000,-24.0,9.3,37.0,-26.3,no,2
+Utilities,15,ACMESOLAR,ACME Solar Holdings Limited,corporate,44.7,7,0.1040,0.0891,64.00,103.00,-4072.61,3.9300,48.80,29.47,414.0000,5.7,43.1,43.4,-11.4,yes,3
+Utilities,16,NLCINDIA,NLC India Limited,corporate,41.0,7,0.1190,0.0842,-14.00,-6.00,-2778.87,1.3000,10.60,54.85,252.0000,-20.3,-11.0,-9.1,-34.7,no,0
+Utilities,17,NHPC,NHPC Limited,corporate,35.6,7,0.0932,0.0575,10.00,4.00,-8278.66,1.2600,19.70,52.37,73.0000,-7.5,-6.2,-14.2,-14.8,no,0
+Utilities,18,ADANIGREEN,Adani Green Energy Limited,corporate,34.2,7,0.1140,0.0739,73.00,34.00,-15962.00,5.1900,109.00,27.23,1314.0000,-21.0,16.8,20.6,-21.0,yes,2
+Utilities,19,NTPCGREEN,NTPC Green Energy Limited,corporate,30.3,7,0.0279,0.0356,33.00,126.00,-12879.64,1.6700,129.00,28.85,91.0000,-1.8,-11.3,-6.3,-22.2,no,0
+Utilities,20,JSWENERGY,JSW Energy Limited,corporate,30.2,7,0.0751,0.0816,13.00,-19.00,-412.16,2.5000,42.00,35.56,488.0000,-16.8,-8.7,-14.5,-22.7,no,0
+Utilities,21,CLEANMAX,Clean Max Enviro Energy Solutions Limited,corporate,28.2,7,0.0176,0.0616,60.00,29.00,-4023.08,2.7300,97.40,35.56,1259.0000,0.8,44.3,,-14.1,yes,2
+Utilities,22,TATAPOWER,The Tata Power Company Limited,corporate,27.3,7,0.1020,0.1050,-26.00,-9.00,-7701.50,1.9300,28.20,38.81,351.0000,-9.6,-16.1,-12.2,-25.6,no,0
+Utilities,23,SJVN,SJVN Limited,corporate,23.8,7,0.0458,0.0573,-10.00,6.00,-3839.45,2.2700,34.50,45.99,56.0000,-21.8,-24.1,-37.9,-37.9,no,0
